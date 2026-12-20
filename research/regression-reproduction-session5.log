@@ -1,0 +1,9 @@
+results: byte-identical
+discovery-results: byte-identical
+foundation-results: byte-identical
+invention-results: byte-identical
+independence-results: byte-identical
+independence-validation: byte-identical
+dialogue-results: byte-identical
+zero-comparison-results: byte-identical (live separate Zero v10 runtime)
+source-results: byte-identical

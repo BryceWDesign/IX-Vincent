@@ -1,0 +1,16 @@
+{
+ "protocol":"vincent-session8-latent-transfer-20261217",
+ "development_seeds":[8101,8102,8103,8104],
+ "validation_seeds":[8941,8942,8943,8944,8945,8946,8947,8948],
+ "families":["toggle","latch","cycle","gate","random_two","random_three"],
+ "source_traces":8,
+ "target_traces":4,
+ "queries":8,
+ "source_length":8,
+ "target_length":7,
+ "query_length":12,
+ "negative_profiles":["different_machine","unseen_action","misleading_trace_prefix"],
+ "negative_seeds":[8951,8952,8953,8954,8955,8956,8957,8958],
+ "metrics":"Exact entire response sequence. Source model from observed source reset traces; target maps inferred via injective response recoding and action permutation, vocabulary from observed and unlabeled query symbols. Compare same target evidence at one/four traces to fresh minimal machine; fallback only on absent prior fit. Source inference steps, binding attempts, simulated transition steps and fresh search visits reported separately; not wall-clock speed.",
+ "scope":"Authored latent state worlds. No hidden state IDs, transformation map, or heldout output labels supplied to learner."
+}

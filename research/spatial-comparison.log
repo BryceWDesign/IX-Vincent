@@ -1,0 +1,9 @@
+vincent_expanded_full {'correct': 4, 'wrong': 0, 'withheld': 415, 'exact_task': 4}
+vincent_expanded_preferred {'correct': 5, 'wrong': 0, 'withheld': 414, 'exact_task': 5}
+vincent_pixel_full {'correct': 3, 'wrong': 0, 'withheld': 416, 'exact_task': 3}
+vincent_pixel_preferred {'correct': 3, 'wrong': 0, 'withheld': 416, 'exact_task': 3}
+zero_archived_fixed {'correct': 11, 'wrong': 1, 'withheld': 407, 'exact_task': 11}
+zero_archived_geometry {'correct': 11, 'wrong': 0, 'withheld': 408, 'exact_task': 11}
+zero_archived_learned {'correct': 11, 'wrong': 1, 'withheld': 407, 'exact_task': 11}
+zero_archived_learned_without_library {'correct': 11, 'wrong': 1, 'withheld': 407, 'exact_task': 11}
+zero_archived_native {'correct': 9, 'wrong': 1, 'withheld': 409, 'exact_task': 9}

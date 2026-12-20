@@ -1,0 +1,4 @@
+transfer-results: byte-identical
+transfer-historical-results: byte-identical
+history-transfer-results: byte-identical
+transfer-challenge-results: byte-identical

@@ -1,0 +1,88 @@
+test_bad_cost (test_core.CoreTests.test_bad_cost) ... ok
+test_bad_delete (test_core.CoreTests.test_bad_delete) ... ok
+test_bad_status (test_core.CoreTests.test_bad_status) ... ok
+test_composition (test_core.CoreTests.test_composition) ... ok
+test_duplicate_name (test_core.CoreTests.test_duplicate_name) ... ok
+test_goal_already (test_core.CoreTests.test_goal_already) ... ok
+test_goal_at_limit (test_core.CoreTests.test_goal_at_limit) ... ok
+test_limit (test_core.CoreTests.test_limit) ... ok
+test_lower_cost_late (test_core.CoreTests.test_lower_cost_late) ... ok
+test_mountain_available (test_core.CoreTests.test_mountain_available) ... ok
+test_mountain_excluded (test_core.CoreTests.test_mountain_excluded) ... ok
+test_mountain_unknown (test_core.CoreTests.test_mountain_unknown) ... ok
+test_multiple_random_state_spaces (test_core.CoreTests.test_multiple_random_state_spaces) ... ok
+test_no_goal_sacrifice (test_core.CoreTests.test_no_goal_sacrifice) ... ok
+test_no_relaxation (test_core.CoreTests.test_no_relaxation) ... ok
+test_repair_after_deletion (test_core.CoreTests.test_repair_after_deletion) ... ok
+test_replay_excluded (test_core.CoreTests.test_replay_excluded) ... ok
+test_replay_incomplete (test_core.CoreTests.test_replay_incomplete) ... ok
+test_replay_invalid_sequence (test_core.CoreTests.test_replay_invalid_sequence) ... ok
+test_replay_unknown (test_core.CoreTests.test_replay_unknown) ... ok
+test_roundtrip (test_core.CoreTests.test_roundtrip) ... ok
+test_unknown_not_improvement (test_core.CoreTests.test_unknown_not_improvement) ... ok
+test_unknown_prerequisite (test_core.CoreTests.test_unknown_prerequisite) ... ok
+test_unreachable (test_core.CoreTests.test_unreachable) ... ok
+test_absent_action_formed (test_discovery.DiscoveryTests.test_absent_action_formed) ... ok
+test_blocked_pair (test_discovery.DiscoveryTests.test_blocked_pair) ... ok
+test_chat_json_and_switch (test_discovery.DiscoveryTests.test_chat_json_and_switch) ... ok
+test_chat_persistence (test_discovery.DiscoveryTests.test_chat_persistence) ... /mnt/data/vincent_upgrade/IX-Vincent/vincent/discovery.py:38: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f0f4e337b50>
+  return all(row[i] == value for i, value in rule)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/vincent_upgrade/IX-Vincent/vincent/discovery.py:38: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f0f4e337d30>
+  return all(row[i] == value for i, value in rule)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/vincent_upgrade/IX-Vincent/vincent/discovery.py:38: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f0f4e3375b0>
+  return all(row[i] == value for i, value in rule)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_compose_two_novel_actions (test_discovery.DiscoveryTests.test_compose_two_novel_actions) ... ok
+test_excluded_effect_not_renamed (test_discovery.DiscoveryTests.test_excluded_effect_not_renamed) ... ok
+test_http_discovery (test_discovery.DiscoveryTests.test_http_discovery) ... 127.0.0.1 - - [17/Dec/2026 22:02:43] "POST /api/session HTTP/1.1" 201 -
+127.0.0.1 - - [17/Dec/2026 22:02:43] "POST /api/chat HTTP/1.1" 200 -
+127.0.0.1 - - [17/Dec/2026 22:02:43] "POST /api/chat HTTP/1.1" 200 -
+ok
+test_inquiry_and_revision (test_discovery.DiscoveryTests.test_inquiry_and_revision) ... ok
+test_missing_attribute (test_discovery.DiscoveryTests.test_missing_attribute) ... ok
+test_no_evidence (test_discovery.DiscoveryTests.test_no_evidence) ... ok
+test_preserve_goal_and_consumption (test_discovery.DiscoveryTests.test_preserve_goal_and_consumption) ... ok
+test_random_ground_transfer (test_discovery.DiscoveryTests.test_random_ground_transfer) ... /mnt/data/vincent_upgrade/IX-Vincent/vincent/discovery.py:38: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f0f4e3374c0>
+  return all(row[i] == value for i, value in rule)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/vincent_upgrade/IX-Vincent/vincent/discovery.py:38: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f0f4e156a70>
+  return all(row[i] == value for i, value in rule)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/vincent_upgrade/IX-Vincent/vincent/discovery.py:38: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f0f4e156b60>
+  return all(row[i] == value for i, value in rule)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/vincent_upgrade/IX-Vincent/vincent/discovery.py:38: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f0f4e156c50>
+  return all(row[i] == value for i, value in rule)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/vincent_upgrade/IX-Vincent/vincent/discovery.py:38: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f0f4e156d40>
+  return all(row[i] == value for i, value in rule)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_retract_conflict (test_discovery.DiscoveryTests.test_retract_conflict) ... ok
+test_rule_class_limit (test_discovery.DiscoveryTests.test_rule_class_limit) ... ok
+test_validation (test_discovery.DiscoveryTests.test_validation) ... ok
+test_adapter_mock (test_interface.InterfaceTests.test_adapter_mock) ... ok
+test_chat_example (test_interface.InterfaceTests.test_chat_example) ... ok
+test_chat_followup (test_interface.InterfaceTests.test_chat_followup) ... ok
+test_chat_json (test_interface.InterfaceTests.test_chat_json) ... ok
+test_chat_unsupported (test_interface.InterfaceTests.test_chat_unsupported) ... ok
+test_explicit_confirmation_and_exclusion (test_interface.InterfaceTests.test_explicit_confirmation_and_exclusion) ... ok
+test_http (test_interface.InterfaceTests.test_http) ... 127.0.0.1 - - [17/Dec/2026 22:02:43] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [17/Dec/2026 22:02:43] "GET /app.js HTTP/1.1" 200 -
+127.0.0.1 - - [17/Dec/2026 22:02:43] "GET /style.css HTTP/1.1" 200 -
+127.0.0.1 - - [17/Dec/2026 22:02:43] "POST /api/session HTTP/1.1" 201 -
+127.0.0.1 - - [17/Dec/2026 22:02:43] "POST /api/chat HTTP/1.1" 200 -
+127.0.0.1 - - [17/Dec/2026 22:02:43] "GET /api/session/c2b089e0e2034cdfa5f612fb419bca8a HTTP/1.1" 200 -
+127.0.0.1 - - [17/Dec/2026 22:02:43] "POST /api/draft HTTP/1.1" 403 -
+127.0.0.1 - - [17/Dec/2026 22:02:43] "POST /api/session HTTP/1.1" 403 -
+127.0.0.1 - - [17/Dec/2026 22:02:43] "POST /api/chat HTTP/1.1" 400 -
+ok
+test_persistence (test_interface.InterfaceTests.test_persistence) ... ok
+
+----------------------------------------------------------------------
+Ran 47 tests in 1.208s
+
+OK

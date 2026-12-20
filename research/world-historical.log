@@ -1,0 +1,6 @@
+tal {'full': Counter({'correct': 40, 'withheld': 8}), 'preferred': Counter({'correct': 48})} {'correct': 48} audit {'full': Counter({'correct': 12, 'withheld': 4}), 'preferred': Counter({'correct': 16})}
+vrek {'full': Counter({'correct': 48}), 'preferred': Counter({'correct': 48})} {'correct': 48} audit {'full': Counter({'correct': 16}), 'preferred': Counter({'correct': 16})}
+sorn {'full': Counter({'correct': 42, 'withheld': 6}), 'preferred': Counter({'correct': 48})} {'correct': 48} audit {'full': Counter({'correct': 16}), 'preferred': Counter({'correct': 16})}
+first plan {'full': True, 'preferred': True}
+before {'full': Counter({'wrong': 43, 'withheld': 4, 'correct': 1}), 'preferred': Counter({'wrong': 47, 'correct': 1})} {'wrong': 47, 'correct': 1} after {'full': Counter({'withheld': 48}), 'preferred': Counter({'withheld': 48})} {'withheld': 48} challenge {'token': 'tal', 'duplicate': False, 'epoch': 1, 'suspected_change': True, 'active_receipts': 1, 'status': 'fitted'}
+recovery {'full': Counter({'correct': 48}), 'preferred': Counter({'correct': 48})} {'correct': 48} plan {'full': True, 'preferred': True}

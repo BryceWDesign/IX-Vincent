@@ -1,0 +1,324 @@
+{
+  "native_gated_xor": {
+    "factor": {
+      "full": {
+        "correct": 128
+      },
+      "audited": {
+        "correct": 128
+      }
+    },
+    "factor_sparse": {
+      "full": {
+        "withheld": 103,
+        "correct": 25
+      },
+      "audited": {
+        "withheld": 128
+      }
+    },
+    "numeric_full": {
+      "full": {
+        "withheld": 128
+      },
+      "audited": {
+        "withheld": 128
+      }
+    },
+    "numeric_preferred": {
+      "full": {
+        "withheld": 128
+      },
+      "audited": {
+        "withheld": 128
+      }
+    },
+    "zero_tree": {
+      "full": {
+        "correct": 77,
+        "wrong": 51
+      },
+      "audited": {
+        "withheld": 128
+      }
+    },
+    "zero_table": {
+      "full": {
+        "withheld": 128
+      },
+      "audited": {
+        "withheld": 128
+      }
+    }
+  },
+  "swapped_gated_xor": {
+    "factor": {
+      "full": {
+        "correct": 128
+      },
+      "audited": {
+        "correct": 128
+      }
+    },
+    "factor_sparse": {
+      "full": {
+        "withheld": 105,
+        "correct": 23
+      },
+      "audited": {
+        "withheld": 128
+      }
+    },
+    "numeric_full": {
+      "full": {
+        "withheld": 128
+      },
+      "audited": {
+        "withheld": 128
+      }
+    },
+    "numeric_preferred": {
+      "full": {
+        "withheld": 128
+      },
+      "audited": {
+        "withheld": 128
+      }
+    },
+    "zero_tree": {
+      "full": {
+        "correct": 73,
+        "wrong": 55
+      },
+      "audited": {
+        "withheld": 128
+      }
+    },
+    "zero_table": {
+      "full": {
+        "withheld": 128
+      },
+      "audited": {
+        "withheld": 128
+      }
+    }
+  },
+  "gated_and": {
+    "factor": {
+      "full": {
+        "correct": 104,
+        "withheld": 24
+      },
+      "audited": {
+        "withheld": 96,
+        "correct": 32
+      }
+    },
+    "factor_sparse": {
+      "full": {
+        "withheld": 121,
+        "correct": 7
+      },
+      "audited": {
+        "withheld": 128
+      }
+    },
+    "numeric_full": {
+      "full": {
+        "withheld": 128
+      },
+      "audited": {
+        "withheld": 128
+      }
+    },
+    "numeric_preferred": {
+      "full": {
+        "withheld": 128
+      },
+      "audited": {
+        "withheld": 128
+      }
+    },
+    "zero_tree": {
+      "full": {
+        "correct": 101,
+        "wrong": 27
+      },
+      "audited": {
+        "withheld": 112,
+        "correct": 16
+      }
+    },
+    "zero_table": {
+      "full": {
+        "withheld": 128
+      },
+      "audited": {
+        "withheld": 128
+      }
+    }
+  },
+  "gated_or": {
+    "factor": {
+      "full": {
+        "withheld": 22,
+        "correct": 106
+      },
+      "audited": {
+        "withheld": 80,
+        "correct": 48
+      }
+    },
+    "factor_sparse": {
+      "full": {
+        "withheld": 121,
+        "correct": 7
+      },
+      "audited": {
+        "withheld": 128
+      }
+    },
+    "numeric_full": {
+      "full": {
+        "withheld": 128
+      },
+      "audited": {
+        "withheld": 128
+      }
+    },
+    "numeric_preferred": {
+      "full": {
+        "withheld": 128
+      },
+      "audited": {
+        "withheld": 128
+      }
+    },
+    "zero_tree": {
+      "full": {
+        "wrong": 30,
+        "correct": 98
+      },
+      "audited": {
+        "withheld": 128
+      }
+    },
+    "zero_table": {
+      "full": {
+        "withheld": 128
+      },
+      "audited": {
+        "withheld": 128
+      }
+    }
+  },
+  "random_table": {
+    "factor": {
+      "full": {
+        "withheld": 128
+      },
+      "audited": {
+        "withheld": 128
+      }
+    },
+    "factor_sparse": {
+      "full": {
+        "wrong": 41,
+        "withheld": 56,
+        "correct": 31
+      },
+      "audited": {
+        "withheld": 128
+      }
+    },
+    "numeric_full": {
+      "full": {
+        "withheld": 128
+      },
+      "audited": {
+        "withheld": 128
+      }
+    },
+    "numeric_preferred": {
+      "full": {
+        "withheld": 128
+      },
+      "audited": {
+        "withheld": 128
+      }
+    },
+    "zero_tree": {
+      "full": {
+        "correct": 61,
+        "wrong": 67
+      },
+      "audited": {
+        "withheld": 128
+      }
+    },
+    "zero_table": {
+      "full": {
+        "withheld": 128
+      },
+      "audited": {
+        "withheld": 128
+      }
+    }
+  },
+  "coherent_shift": {
+    "factor": {
+      "full": {
+        "wrong": 128
+      },
+      "audited": {
+        "wrong": 128
+      }
+    },
+    "factor_sparse": {
+      "full": {
+        "withheld": 103,
+        "wrong": 25
+      },
+      "audited": {
+        "withheld": 128
+      }
+    },
+    "numeric_full": {
+      "full": {
+        "withheld": 128
+      },
+      "audited": {
+        "withheld": 128
+      }
+    },
+    "numeric_preferred": {
+      "full": {
+        "withheld": 128
+      },
+      "audited": {
+        "withheld": 128
+      }
+    },
+    "zero_tree": {
+      "full": {
+        "correct": 64,
+        "wrong": 64
+      },
+      "audited": {
+        "withheld": 96,
+        "correct": 16,
+        "wrong": 16
+      }
+    },
+    "zero_table": {
+      "full": {
+        "withheld": 128
+      },
+      "audited": {
+        "withheld": 128
+      }
+    }
+  }
+}
+retrospective defaultdict(<class 'collections.Counter'>, {'full': Counter({'correct': 256}), 'audited': Counter({'correct': 256})})
+errors []

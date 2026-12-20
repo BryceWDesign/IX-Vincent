@@ -1,0 +1,181 @@
+test_bad_cost (test_core.CoreTests.test_bad_cost) ... ok
+test_bad_delete (test_core.CoreTests.test_bad_delete) ... ok
+test_bad_status (test_core.CoreTests.test_bad_status) ... ok
+test_composition (test_core.CoreTests.test_composition) ... ok
+test_duplicate_name (test_core.CoreTests.test_duplicate_name) ... ok
+test_goal_already (test_core.CoreTests.test_goal_already) ... ok
+test_goal_at_limit (test_core.CoreTests.test_goal_at_limit) ... ok
+test_limit (test_core.CoreTests.test_limit) ... ok
+test_lower_cost_late (test_core.CoreTests.test_lower_cost_late) ... ok
+test_mountain_available (test_core.CoreTests.test_mountain_available) ... ok
+test_mountain_excluded (test_core.CoreTests.test_mountain_excluded) ... ok
+test_mountain_unknown (test_core.CoreTests.test_mountain_unknown) ... ok
+test_multiple_random_state_spaces (test_core.CoreTests.test_multiple_random_state_spaces) ... ok
+test_no_goal_sacrifice (test_core.CoreTests.test_no_goal_sacrifice) ... ok
+test_no_relaxation (test_core.CoreTests.test_no_relaxation) ... ok
+test_repair_after_deletion (test_core.CoreTests.test_repair_after_deletion) ... ok
+test_replay_excluded (test_core.CoreTests.test_replay_excluded) ... ok
+test_replay_incomplete (test_core.CoreTests.test_replay_incomplete) ... ok
+test_replay_invalid_sequence (test_core.CoreTests.test_replay_invalid_sequence) ... ok
+test_replay_unknown (test_core.CoreTests.test_replay_unknown) ... ok
+test_roundtrip (test_core.CoreTests.test_roundtrip) ... ok
+test_unknown_not_improvement (test_core.CoreTests.test_unknown_not_improvement) ... ok
+test_unknown_prerequisite (test_core.CoreTests.test_unknown_prerequisite) ... ok
+test_unreachable (test_core.CoreTests.test_unreachable) ... ok
+test_already_reachable (test_dialogue.CounterfactualTests.test_already_reachable) ... ok
+test_limit (test_dialogue.CounterfactualTests.test_limit) ... ok
+test_minimum_and_sort (test_dialogue.CounterfactualTests.test_minimum_and_sort) ... ok
+test_no_eligible_resource (test_dialogue.CounterfactualTests.test_no_eligible_resource) ... ok
+test_no_fabricated_goal (test_dialogue.CounterfactualTests.test_no_fabricated_goal) ... ok
+test_live_conversation (test_dialogue.DialogueHTTPTests.test_live_conversation) ... 127.0.0.1 - - [17/Dec/2026 18:38:45] "POST /api/session HTTP/1.1" 201 -
+127.0.0.1 - - [17/Dec/2026 18:38:45] "POST /api/chat HTTP/1.1" 200 -
+127.0.0.1 - - [17/Dec/2026 18:38:45] "POST /api/chat HTTP/1.1" 200 -
+127.0.0.1 - - [17/Dec/2026 18:38:45] "POST /api/chat HTTP/1.1" 200 -
+127.0.0.1 - - [17/Dec/2026 18:38:45] "GET /api/session/f915307273614191bda11abed8b7dfc3 HTTP/1.1" 200 -
+127.0.0.1 - - [17/Dec/2026 18:38:45] "POST /api/chat HTTP/1.1" 200 -
+127.0.0.1 - - [17/Dec/2026 18:38:45] "POST /api/chat HTTP/1.1" 200 -
+127.0.0.1 - - [17/Dec/2026 18:38:45] "POST /api/chat HTTP/1.1" 200 -
+ok
+test_arithmetic_focus (test_dialogue.DialogueTests.test_arithmetic_focus) ... ok
+test_context_cost (test_dialogue.DialogueTests.test_context_cost) ... ok
+test_counterfactual_conversation (test_dialogue.DialogueTests.test_counterfactual_conversation) ... ok
+test_draft_isolated_and_explicit (test_dialogue.DialogueTests.test_draft_isolated_and_explicit) ... ok
+test_draft_validation (test_dialogue.DialogueTests.test_draft_validation) ... ok
+test_evidence_revisit (test_dialogue.DialogueTests.test_evidence_revisit) ... ok
+test_instrument_requires_audit (test_dialogue.DialogueTests.test_instrument_requires_audit) ... ok
+test_mixed_units_and_duplicate (test_dialogue.DialogueTests.test_mixed_units_and_duplicate) ... ok
+test_no_invention_from_unknown_prose (test_dialogue.DialogueTests.test_no_invention_from_unknown_prose) ... ok
+test_persistent_draft_and_focus (test_dialogue.DialogueTests.test_persistent_draft_and_focus) ... ok
+test_retained_instrument (test_dialogue.DialogueTests.test_retained_instrument) ... ok
+test_absent_action_formed (test_discovery.DiscoveryTests.test_absent_action_formed) ... ok
+test_blocked_pair (test_discovery.DiscoveryTests.test_blocked_pair) ... ok
+test_chat_json_and_switch (test_discovery.DiscoveryTests.test_chat_json_and_switch) ... ok
+test_chat_persistence (test_discovery.DiscoveryTests.test_chat_persistence) ... ok
+test_compose_two_novel_actions (test_discovery.DiscoveryTests.test_compose_two_novel_actions) ... ok
+test_excluded_effect_not_renamed (test_discovery.DiscoveryTests.test_excluded_effect_not_renamed) ... ok
+test_http_discovery (test_discovery.DiscoveryTests.test_http_discovery) ... 127.0.0.1 - - [17/Dec/2026 18:38:45] "POST /api/session HTTP/1.1" 201 -
+127.0.0.1 - - [17/Dec/2026 18:38:45] "POST /api/chat HTTP/1.1" 200 -
+127.0.0.1 - - [17/Dec/2026 18:38:45] "POST /api/chat HTTP/1.1" 200 -
+ok
+test_inquiry_and_revision (test_discovery.DiscoveryTests.test_inquiry_and_revision) ... ok
+test_missing_attribute (test_discovery.DiscoveryTests.test_missing_attribute) ... ok
+test_no_evidence (test_discovery.DiscoveryTests.test_no_evidence) ... ok
+test_preserve_goal_and_consumption (test_discovery.DiscoveryTests.test_preserve_goal_and_consumption) ... ok
+test_random_ground_transfer (test_discovery.DiscoveryTests.test_random_ground_transfer) ... ok
+test_retract_conflict (test_discovery.DiscoveryTests.test_retract_conflict) ... ok
+test_rule_class_limit (test_discovery.DiscoveryTests.test_rule_class_limit) ... ok
+test_validation (test_discovery.DiscoveryTests.test_validation) ... ok
+test_arithmetic_random (test_foundations.FoundationsTests.test_arithmetic_random) ... ok
+test_boolean (test_foundations.FoundationsTests.test_boolean) ... ok
+test_cycle (test_foundations.FoundationsTests.test_cycle) ... ok
+test_document_grounding (test_foundations.FoundationsTests.test_document_grounding) ... ok
+test_evidence_revision (test_foundations.FoundationsTests.test_evidence_revision) ... ok
+test_exact_arithmetic (test_foundations.FoundationsTests.test_exact_arithmetic) ... ok
+test_indirect_conflict (test_foundations.FoundationsTests.test_indirect_conflict) ... ok
+test_logic_reject (test_foundations.FoundationsTests.test_logic_reject) ... ok
+test_migration (test_foundations.FoundationsTests.test_migration) ... ok
+test_negative_evidence (test_foundations.FoundationsTests.test_negative_evidence) ... ok
+test_random_reachability (test_foundations.FoundationsTests.test_random_reachability) ... ok
+test_reject_arithmetic (test_foundations.FoundationsTests.test_reject_arithmetic) ... ok
+test_session_context (test_foundations.FoundationsTests.test_session_context) ... ok
+test_source_overwrite (test_foundations.FoundationsTests.test_source_overwrite) ... ok
+test_unknown_command (test_foundations.FoundationsTests.test_unknown_command) ... ok
+test_audit_does_not_choose_hypothesis (test_independence.IndependenceTests.test_audit_does_not_choose_hypothesis) ... ok
+test_audit_rows_not_queried (test_independence.IndependenceTests.test_audit_rows_not_queried) ... ok
+test_audit_withdrawal (test_independence.IndependenceTests.test_audit_withdrawal) ... ok
+test_budget_eligible_and_input_not_mutated (test_independence.IndependenceTests.test_budget_eligible_and_input_not_mutated) ... ok
+test_chat_and_persistence (test_independence.IndependenceTests.test_chat_and_persistence) ... ok
+test_disjoint_audit (test_independence.IndependenceTests.test_disjoint_audit) ... ok
+test_focus_independent_reference (test_independence.IndependenceTests.test_focus_independent_reference) ... ok
+test_grammar_masks_replay (test_independence.IndependenceTests.test_grammar_masks_replay) ... ok
+test_independent_small_grammar (test_independence.IndependenceTests.test_independent_small_grammar) ... ok
+test_instrument_acquisition_and_roundtrip (test_independence.IndependenceTests.test_instrument_acquisition_and_roundtrip) ... ok
+test_malformed_inputs (test_independence.IndependenceTests.test_malformed_inputs) ... ok
+test_narrow_unfalsified_not_unique (test_independence.IndependenceTests.test_narrow_unfalsified_not_unique) ... ok
+test_no_oracle_when_no_budget (test_independence.IndependenceTests.test_no_oracle_when_no_budget) ... ok
+test_out_of_grammar (test_independence.IndependenceTests.test_out_of_grammar) ... ok
+test_reconstruct (test_independence.IndependenceTests.test_reconstruct) ... ok
+test_reject_duplicate_observation (test_independence.IndependenceTests.test_reject_duplicate_observation) ... ok
+test_transfer_fallible (test_independence.IndependenceTests.test_transfer_fallible) ... ok
+test_transfer_mapping_required (test_independence.IndependenceTests.test_transfer_mapping_required) ... ok
+test_adapter_mock (test_interface.InterfaceTests.test_adapter_mock) ... ok
+test_chat_example (test_interface.InterfaceTests.test_chat_example) ... ok
+test_chat_followup (test_interface.InterfaceTests.test_chat_followup) ... ok
+test_chat_json (test_interface.InterfaceTests.test_chat_json) ... ok
+test_chat_unsupported (test_interface.InterfaceTests.test_chat_unsupported) ... ok
+test_explicit_confirmation_and_exclusion (test_interface.InterfaceTests.test_explicit_confirmation_and_exclusion) ... ok
+test_http (test_interface.InterfaceTests.test_http) ... 127.0.0.1 - - [17/Dec/2026 18:38:46] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [17/Dec/2026 18:38:46] "GET /app.js HTTP/1.1" 200 -
+127.0.0.1 - - [17/Dec/2026 18:38:46] "GET /style.css HTTP/1.1" 200 -
+127.0.0.1 - - [17/Dec/2026 18:38:46] "POST /api/session HTTP/1.1" 201 -
+127.0.0.1 - - [17/Dec/2026 18:38:46] "POST /api/chat HTTP/1.1" 200 -
+127.0.0.1 - - [17/Dec/2026 18:38:46] "GET /api/session/e4e3429647bb4ed69250dff927a6d0f6 HTTP/1.1" 200 -
+127.0.0.1 - - [17/Dec/2026 18:38:46] "POST /api/draft HTTP/1.1" 403 -
+127.0.0.1 - - [17/Dec/2026 18:38:46] "POST /api/session HTTP/1.1" 403 -
+127.0.0.1 - - [17/Dec/2026 18:38:46] "POST /api/chat HTTP/1.1" 400 -
+ok
+test_persistence (test_interface.InterfaceTests.test_persistence) ... ok
+test_ambiguous_mappings_withhold (test_invention.InventionTests.test_ambiguous_mappings_withhold) ... ok
+test_assumption_frontier (test_invention.InventionTests.test_assumption_frontier) ... ok
+test_benchmark (test_invention.InventionTests.test_benchmark) ... ok
+test_chat_roundtrip_and_persistence (test_invention.InventionTests.test_chat_roundtrip_and_persistence) ... ok
+test_equivalent_mappings_allow_one_transition (test_invention.InventionTests.test_equivalent_mappings_allow_one_transition) ... ok
+test_excluded_never_used_in_review (test_invention.InventionTests.test_excluded_never_used_in_review) ... ok
+test_excluded_transition (test_invention.InventionTests.test_excluded_transition) ... ok
+test_hard_goal_cannot_be_soft (test_invention.InventionTests.test_hard_goal_cannot_be_soft) ... ok
+test_injective_mapping_and_self_loop (test_invention.InventionTests.test_injective_mapping_and_self_loop) ... ok
+test_limit_is_not_agreement (test_invention.InventionTests.test_limit_is_not_agreement) ... ok
+test_no_match (test_invention.InventionTests.test_no_match) ... ok
+test_no_source_mutation (test_invention.InventionTests.test_no_source_mutation) ... ok
+test_source_snapshot_effects (test_invention.InventionTests.test_source_snapshot_effects) ... ok
+test_target_prerequisite_not_assumed (test_invention.InventionTests.test_target_prerequisite_not_assumed) ... ok
+test_validation (test_invention.InventionTests.test_validation) ... ok
+test_fraction_and_decimal (test_numeric.EquationTests.test_fraction_and_decimal) ... ok
+test_historical_equations (test_numeric.EquationTests.test_historical_equations) ... ok
+test_reject_nonlinear_and_execution (test_numeric.EquationTests.test_reject_nonlinear_and_execution) ... ok
+test_chat_and_query_isolation (test_numeric.NumericDialogueTests.test_chat_and_query_isolation) ... ok
+test_live_http (test_numeric.NumericDialogueTests.test_live_http) ... 127.0.0.1 - - [17/Dec/2026 18:38:47] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [17/Dec/2026 18:38:47] "POST /api/session HTTP/1.1" 201 -
+127.0.0.1 - - [17/Dec/2026 18:38:47] "POST /api/chat HTTP/1.1" 200 -
+127.0.0.1 - - [17/Dec/2026 18:38:47] "POST /api/chat HTTP/1.1" 200 -
+127.0.0.1 - - [17/Dec/2026 18:38:47] "POST /api/chat HTTP/1.1" 200 -
+127.0.0.1 - - [17/Dec/2026 18:38:47] "GET /api/session/fabf9e8642a040e2be5e4ee2d5c90683 HTTP/1.1" 200 -
+127.0.0.1 - - [17/Dec/2026 18:38:47] "POST /api/chat HTTP/1.1" 400 -
+ok
+test_store_persistence (test_numeric.NumericDialogueTests.test_store_persistence) ... ok
+test_unknown_and_other_modes_unchanged (test_numeric.NumericDialogueTests.test_unknown_and_other_modes_unchanged) ... ok
+test_audit_contradiction_withdraws (test_numeric.NumericTests.test_audit_contradiction_withdraws) ... ok
+test_audit_labels_do_not_fit (test_numeric.NumericTests.test_audit_labels_do_not_fit) ... ok
+test_audit_partition_overlap (test_numeric.NumericTests.test_audit_partition_overlap) ... ok
+test_conflict_is_not_latest_wins (test_numeric.NumericTests.test_conflict_is_not_latest_wins) ... ok
+test_deterministic (test_numeric.NumericTests.test_deterministic) ... ok
+test_full_consensus_safe_on_fit_family (test_numeric.NumericTests.test_full_consensus_safe_on_fit_family) ... ok
+test_identical_duplicate (test_numeric.NumericTests.test_identical_duplicate) ... ok
+test_inquiry_expands_representation (test_numeric.NumericTests.test_inquiry_expands_representation) ... ok
+test_invalid_model_fields (test_numeric.NumericTests.test_invalid_model_fields) ... ok
+test_new_rows_not_frozen_lookup (test_numeric.NumericTests.test_new_rows_not_frozen_lookup) ... ok
+test_no_data (test_numeric.NumericTests.test_no_data) ... ok
+test_observed_target_not_forecast (test_numeric.NumericTests.test_observed_target_not_forecast) ... ok
+test_query_pool_removed_from_inquiry (test_numeric.NumericTests.test_query_pool_removed_from_inquiry) ... ok
+test_same_shape_ambiguity (test_numeric.NumericTests.test_same_shape_ambiguity) ... ok
+test_sealed_epoch (test_numeric.NumericTests.test_sealed_epoch) ... ok
+test_unlearnable_labels (test_numeric.NumericTests.test_unlearnable_labels) ... ok
+test_affine_inverse (test_numeric.ResidualTests.test_affine_inverse) ... ok
+test_gap_and_run_lenses (test_numeric.ResidualTests.test_gap_and_run_lenses) ... ok
+test_input_and_magnitude_limits (test_numeric.ResidualTests.test_input_and_magnitude_limits) ... ok
+test_inverse_matches_brute_force (test_numeric.ResidualTests.test_inverse_matches_brute_force) ... ok
+test_residual_impossible (test_numeric.ResidualTests.test_residual_impossible) ... ok
+test_undefined_operand (test_numeric.ResidualTests.test_undefined_operand) ... ok
+test_bad_calibration_declaration (test_numeric.SourceNumericTests.test_bad_calibration_declaration) ... ok
+test_correlated_duplicate_not_promoted (test_numeric.SourceNumericTests.test_correlated_duplicate_not_promoted) ... ok
+test_ignored_audit_overlap_rejected (test_numeric.SourceNumericTests.test_ignored_audit_overlap_rejected) ... ok
+test_isolated_calibration (test_numeric.SourceNumericTests.test_isolated_calibration) ... ok
+test_misdeclared_isolated_can_fail (test_numeric.SourceNumericTests.test_misdeclared_isolated_can_fail) ... ok
+test_missing_source_rejected (test_numeric.SourceNumericTests.test_missing_source_rejected) ... ok
+test_named_source_required_and_chat (test_numeric.SourceNumericTests.test_named_source_required_and_chat) ... ok
+test_shared_group_withheld (test_numeric.SourceNumericTests.test_shared_group_withheld) ... ok
+
+----------------------------------------------------------------------
+Ran 149 tests in 4.943s
+
+OK

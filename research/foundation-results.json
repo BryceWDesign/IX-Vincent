@@ -1,0 +1,6789 @@
+{
+  "records": [
+    {
+      "actual": "809/276",
+      "expected": "809/276",
+      "group": "arithmetic",
+      "outcome": "pass",
+      "request": {
+        "command": "task",
+        "text": "calculate (38/24)+(31/23)"
+      }
+    },
+    {
+      "actual": "1061/1140",
+      "expected": "1061/1140",
+      "group": "arithmetic",
+      "outcome": "pass",
+      "request": {
+        "command": "task",
+        "text": "calculate (16/57)+(13/20)"
+      }
+    },
+    {
+      "actual": "535/52",
+      "expected": "535/52",
+      "group": "arithmetic",
+      "outcome": "pass",
+      "request": {
+        "command": "task",
+        "text": "calculate (41/52)+(19/2)"
+      }
+    },
+    {
+      "actual": "117/44",
+      "expected": "117/44",
+      "group": "arithmetic",
+      "outcome": "pass",
+      "request": {
+        "command": "task",
+        "text": "calculate (28/16)+(50/55)"
+      }
+    },
+    {
+      "actual": "209/120",
+      "expected": "209/120",
+      "group": "arithmetic",
+      "outcome": "pass",
+      "request": {
+        "command": "task",
+        "text": "calculate (10/48)+(23/15)"
+      }
+    },
+    {
+      "actual": "1843/945",
+      "expected": "1843/945",
+      "group": "arithmetic",
+      "outcome": "pass",
+      "request": {
+        "command": "task",
+        "text": "calculate (54/35)+(11/27)"
+      }
+    },
+    {
+      "actual": "3183/784",
+      "expected": "3183/784",
+      "group": "arithmetic",
+      "outcome": "pass",
+      "request": {
+        "command": "task",
+        "text": "calculate (55/49)+(47/16)"
+      }
+    },
+    {
+      "actual": "8/9",
+      "expected": "8/9",
+      "group": "arithmetic",
+      "outcome": "pass",
+      "request": {
+        "command": "task",
+        "text": "calculate (8/16)+(7/18)"
+      }
+    },
+    {
+      "actual": "19/5",
+      "expected": "19/5",
+      "group": "arithmetic",
+      "outcome": "pass",
+      "request": {
+        "command": "task",
+        "text": "calculate (18/45)+(34/10)"
+      }
+    },
+    {
+      "actual": "2159/2650",
+      "expected": "2159/2650",
+      "group": "arithmetic",
+      "outcome": "pass",
+      "request": {
+        "command": "task",
+        "text": "calculate (3/50)+(40/53)"
+      }
+    },
+    {
+      "actual": "1364/49",
+      "expected": "1364/49",
+      "group": "arithmetic",
+      "outcome": "pass",
+      "request": {
+        "command": "task",
+        "text": "calculate (54/2)+(41/49)"
+      }
+    },
+    {
+      "actual": "247/200",
+      "expected": "247/200",
+      "group": "arithmetic",
+      "outcome": "pass",
+      "request": {
+        "command": "task",
+        "text": "calculate (19/40)+(38/50)"
+      }
+    },
+    {
+      "actual": "2095/812",
+      "expected": "2095/812",
+      "group": "arithmetic",
+      "outcome": "pass",
+      "request": {
+        "command": "task",
+        "text": "calculate (51/28)+(22/29)"
+      }
+    },
+    {
+      "actual": "485/168",
+      "expected": "485/168",
+      "group": "arithmetic",
+      "outcome": "pass",
+      "request": {
+        "command": "task",
+        "text": "calculate (11/24)+(51/21)"
+      }
+    },
+    {
+      "actual": "199/96",
+      "expected": "199/96",
+      "group": "arithmetic",
+      "outcome": "pass",
+      "request": {
+        "command": "task",
+        "text": "calculate (45/32)+(20/30)"
+      }
+    },
+    {
+      "actual": "283/36",
+      "expected": "283/36",
+      "group": "arithmetic",
+      "outcome": "pass",
+      "request": {
+        "command": "task",
+        "text": "calculate (13/2)+(49/36)"
+      }
+    },
+    {
+      "actual": "1387/246",
+      "expected": "1387/246",
+      "group": "arithmetic",
+      "outcome": "pass",
+      "request": {
+        "command": "task",
+        "text": "calculate (58/12)+(33/41)"
+      }
+    },
+    {
+      "actual": "878/825",
+      "expected": "878/825",
+      "group": "arithmetic",
+      "outcome": "pass",
+      "request": {
+        "command": "task",
+        "text": "calculate (14/33)+(32/50)"
+      }
+    },
+    {
+      "actual": "193/266",
+      "expected": "193/266",
+      "group": "arithmetic",
+      "outcome": "pass",
+      "request": {
+        "command": "task",
+        "text": "calculate (10/28)+(14/38)"
+      }
+    },
+    {
+      "actual": "65/46",
+      "expected": "65/46",
+      "group": "arithmetic",
+      "outcome": "pass",
+      "request": {
+        "command": "task",
+        "text": "calculate (24/46)+(41/46)"
+      }
+    },
+    {
+      "actual": "337/68",
+      "expected": "337/68",
+      "group": "arithmetic",
+      "outcome": "pass",
+      "request": {
+        "command": "task",
+        "text": "calculate (41/34)+(15/4)"
+      }
+    },
+    {
+      "actual": "86/55",
+      "expected": "86/55",
+      "group": "arithmetic",
+      "outcome": "pass",
+      "request": {
+        "command": "task",
+        "text": "calculate (36/30)+(20/55)"
+      }
+    },
+    {
+      "actual": "1133/874",
+      "expected": "1133/874",
+      "group": "arithmetic",
+      "outcome": "pass",
+      "request": {
+        "command": "task",
+        "text": "calculate (5/23)+(41/38)"
+      }
+    },
+    {
+      "actual": "155/99",
+      "expected": "155/99",
+      "group": "arithmetic",
+      "outcome": "pass",
+      "request": {
+        "command": "task",
+        "text": "calculate (16/11)+(2/18)"
+      }
+    },
+    {
+      "actual": "1600/2679",
+      "expected": "1600/2679",
+      "group": "arithmetic",
+      "outcome": "pass",
+      "request": {
+        "command": "task",
+        "text": "calculate (11/57)+(19/47)"
+      }
+    },
+    {
+      "actual": "889/272",
+      "expected": "889/272",
+      "group": "arithmetic",
+      "outcome": "pass",
+      "request": {
+        "command": "task",
+        "text": "calculate (58/34)+(50/32)"
+      }
+    },
+    {
+      "actual": "1654/1265",
+      "expected": "1654/1265",
+      "group": "arithmetic",
+      "outcome": "pass",
+      "request": {
+        "command": "task",
+        "text": "calculate (10/23)+(48/55)"
+      }
+    },
+    {
+      "actual": "2843/984",
+      "expected": "2843/984",
+      "group": "arithmetic",
+      "outcome": "pass",
+      "request": {
+        "command": "task",
+        "text": "calculate (43/24)+(45/41)"
+      }
+    },
+    {
+      "actual": "37/68",
+      "expected": "37/68",
+      "group": "arithmetic",
+      "outcome": "pass",
+      "request": {
+        "command": "task",
+        "text": "calculate (10/40)+(5/17)"
+      }
+    },
+    {
+      "actual": "731/144",
+      "expected": "731/144",
+      "group": "arithmetic",
+      "outcome": "pass",
+      "request": {
+        "command": "task",
+        "text": "calculate (55/16)+(59/36)"
+      }
+    },
+    {
+      "actual": "921/52",
+      "expected": "921/52",
+      "group": "arithmetic",
+      "outcome": "pass",
+      "request": {
+        "command": "task",
+        "text": "calculate (37/52)+(34/2)"
+      }
+    },
+    {
+      "actual": "635/189",
+      "expected": "635/189",
+      "group": "arithmetic",
+      "outcome": "pass",
+      "request": {
+        "command": "task",
+        "text": "calculate (56/27)+(27/21)"
+      }
+    },
+    {
+      "actual": "823/390",
+      "expected": "823/390",
+      "group": "arithmetic",
+      "outcome": "pass",
+      "request": {
+        "command": "task",
+        "text": "calculate (41/26)+(24/45)"
+      }
+    },
+    {
+      "actual": "615/176",
+      "expected": "615/176",
+      "group": "arithmetic",
+      "outcome": "pass",
+      "request": {
+        "command": "task",
+        "text": "calculate (4/22)+(53/16)"
+      }
+    },
+    {
+      "actual": "16/9",
+      "expected": "16/9",
+      "group": "arithmetic",
+      "outcome": "pass",
+      "request": {
+        "command": "task",
+        "text": "calculate (26/27)+(22/27)"
+      }
+    },
+    {
+      "actual": "37/18",
+      "expected": "37/18",
+      "group": "arithmetic",
+      "outcome": "pass",
+      "request": {
+        "command": "task",
+        "text": "calculate (21/42)+(28/18)"
+      }
+    },
+    {
+      "actual": "178/165",
+      "expected": "178/165",
+      "group": "arithmetic",
+      "outcome": "pass",
+      "request": {
+        "command": "task",
+        "text": "calculate (2/15)+(52/55)"
+      }
+    },
+    {
+      "actual": "65/14",
+      "expected": "65/14",
+      "group": "arithmetic",
+      "outcome": "pass",
+      "request": {
+        "command": "task",
+        "text": "calculate (27/9)+(46/28)"
+      }
+    },
+    {
+      "actual": "1962/2183",
+      "expected": "1962/2183",
+      "group": "arithmetic",
+      "outcome": "pass",
+      "request": {
+        "command": "task",
+        "text": "calculate (2/59)+(32/37)"
+      }
+    },
+    {
+      "actual": "358/85",
+      "expected": "358/85",
+      "group": "arithmetic",
+      "outcome": "pass",
+      "request": {
+        "command": "task",
+        "text": "calculate (7/17)+(57/15)"
+      }
+    },
+    {
+      "actual": "answer",
+      "expected": "answer",
+      "group": "evidence_question",
+      "outcome": "pass",
+      "request": {
+        "command": "task",
+        "text": "is q0a inside q0c?"
+      }
+    },
+    {
+      "actual": "unknown",
+      "expected": "unknown",
+      "group": "evidence_question",
+      "outcome": "pass",
+      "request": {
+        "command": "task",
+        "text": "is q0a inside q0c?"
+      }
+    },
+    {
+      "actual": "answer",
+      "expected": "answer",
+      "group": "evidence_question",
+      "outcome": "pass",
+      "request": {
+        "command": "task",
+        "text": "is q0a inside q0c?"
+      }
+    },
+    {
+      "actual": "unknown",
+      "expected": "unknown",
+      "group": "evidence_question",
+      "outcome": "pass",
+      "request": {
+        "command": "task",
+        "text": "is q0a inside q0c?"
+      }
+    },
+    {
+      "actual": "answer",
+      "expected": "answer",
+      "group": "evidence_question",
+      "outcome": "pass",
+      "request": {
+        "command": "task",
+        "text": "is q1a inside q1c?"
+      }
+    },
+    {
+      "actual": "unknown",
+      "expected": "unknown",
+      "group": "evidence_question",
+      "outcome": "pass",
+      "request": {
+        "command": "task",
+        "text": "is q1a inside q1c?"
+      }
+    },
+    {
+      "actual": "answer",
+      "expected": "answer",
+      "group": "evidence_question",
+      "outcome": "pass",
+      "request": {
+        "command": "task",
+        "text": "is q1a inside q1c?"
+      }
+    },
+    {
+      "actual": "unknown",
+      "expected": "unknown",
+      "group": "evidence_question",
+      "outcome": "pass",
+      "request": {
+        "command": "task",
+        "text": "is q1a inside q1c?"
+      }
+    },
+    {
+      "actual": "answer",
+      "expected": "answer",
+      "group": "evidence_question",
+      "outcome": "pass",
+      "request": {
+        "command": "task",
+        "text": "is q2a inside q2c?"
+      }
+    },
+    {
+      "actual": "unknown",
+      "expected": "unknown",
+      "group": "evidence_question",
+      "outcome": "pass",
+      "request": {
+        "command": "task",
+        "text": "is q2a inside q2c?"
+      }
+    },
+    {
+      "actual": "answer",
+      "expected": "answer",
+      "group": "evidence_question",
+      "outcome": "pass",
+      "request": {
+        "command": "task",
+        "text": "is q2a inside q2c?"
+      }
+    },
+    {
+      "actual": "unknown",
+      "expected": "unknown",
+      "group": "evidence_question",
+      "outcome": "pass",
+      "request": {
+        "command": "task",
+        "text": "is q2a inside q2c?"
+      }
+    },
+    {
+      "actual": "answer",
+      "expected": "answer",
+      "group": "evidence_question",
+      "outcome": "pass",
+      "request": {
+        "command": "task",
+        "text": "is q3a inside q3c?"
+      }
+    },
+    {
+      "actual": "unknown",
+      "expected": "unknown",
+      "group": "evidence_question",
+      "outcome": "pass",
+      "request": {
+        "command": "task",
+        "text": "is q3a inside q3c?"
+      }
+    },
+    {
+      "actual": "answer",
+      "expected": "answer",
+      "group": "evidence_question",
+      "outcome": "pass",
+      "request": {
+        "command": "task",
+        "text": "is q3a inside q3c?"
+      }
+    },
+    {
+      "actual": "unknown",
+      "expected": "unknown",
+      "group": "evidence_question",
+      "outcome": "pass",
+      "request": {
+        "command": "task",
+        "text": "is q3a inside q3c?"
+      }
+    },
+    {
+      "actual": "answer",
+      "expected": "answer",
+      "group": "evidence_question",
+      "outcome": "pass",
+      "request": {
+        "command": "task",
+        "text": "is q4a inside q4c?"
+      }
+    },
+    {
+      "actual": "unknown",
+      "expected": "unknown",
+      "group": "evidence_question",
+      "outcome": "pass",
+      "request": {
+        "command": "task",
+        "text": "is q4a inside q4c?"
+      }
+    },
+    {
+      "actual": "answer",
+      "expected": "answer",
+      "group": "evidence_question",
+      "outcome": "pass",
+      "request": {
+        "command": "task",
+        "text": "is q4a inside q4c?"
+      }
+    },
+    {
+      "actual": "unknown",
+      "expected": "unknown",
+      "group": "evidence_question",
+      "outcome": "pass",
+      "request": {
+        "command": "task",
+        "text": "is q4a inside q4c?"
+      }
+    },
+    {
+      "actual": "answer",
+      "expected": "answer",
+      "group": "evidence_question",
+      "outcome": "pass",
+      "request": {
+        "command": "task",
+        "text": "is q5a inside q5c?"
+      }
+    },
+    {
+      "actual": "unknown",
+      "expected": "unknown",
+      "group": "evidence_question",
+      "outcome": "pass",
+      "request": {
+        "command": "task",
+        "text": "is q5a inside q5c?"
+      }
+    },
+    {
+      "actual": "answer",
+      "expected": "answer",
+      "group": "evidence_question",
+      "outcome": "pass",
+      "request": {
+        "command": "task",
+        "text": "is q5a inside q5c?"
+      }
+    },
+    {
+      "actual": "unknown",
+      "expected": "unknown",
+      "group": "evidence_question",
+      "outcome": "pass",
+      "request": {
+        "command": "task",
+        "text": "is q5a inside q5c?"
+      }
+    },
+    {
+      "actual": "answer",
+      "expected": "answer",
+      "group": "evidence_question",
+      "outcome": "pass",
+      "request": {
+        "command": "task",
+        "text": "is q6a inside q6c?"
+      }
+    },
+    {
+      "actual": "unknown",
+      "expected": "unknown",
+      "group": "evidence_question",
+      "outcome": "pass",
+      "request": {
+        "command": "task",
+        "text": "is q6a inside q6c?"
+      }
+    },
+    {
+      "actual": "answer",
+      "expected": "answer",
+      "group": "evidence_question",
+      "outcome": "pass",
+      "request": {
+        "command": "task",
+        "text": "is q6a inside q6c?"
+      }
+    },
+    {
+      "actual": "unknown",
+      "expected": "unknown",
+      "group": "evidence_question",
+      "outcome": "pass",
+      "request": {
+        "command": "task",
+        "text": "is q6a inside q6c?"
+      }
+    },
+    {
+      "actual": "answer",
+      "expected": "answer",
+      "group": "evidence_question",
+      "outcome": "pass",
+      "request": {
+        "command": "task",
+        "text": "is q7a inside q7c?"
+      }
+    },
+    {
+      "actual": "unknown",
+      "expected": "unknown",
+      "group": "evidence_question",
+      "outcome": "pass",
+      "request": {
+        "command": "task",
+        "text": "is q7a inside q7c?"
+      }
+    },
+    {
+      "actual": "answer",
+      "expected": "answer",
+      "group": "evidence_question",
+      "outcome": "pass",
+      "request": {
+        "command": "task",
+        "text": "is q7a inside q7c?"
+      }
+    },
+    {
+      "actual": "unknown",
+      "expected": "unknown",
+      "group": "evidence_question",
+      "outcome": "pass",
+      "request": {
+        "command": "task",
+        "text": "is q7a inside q7c?"
+      }
+    },
+    {
+      "actual": "answer",
+      "expected": "answer",
+      "group": "evidence_question",
+      "outcome": "pass",
+      "request": {
+        "command": "task",
+        "text": "is q8a inside q8c?"
+      }
+    },
+    {
+      "actual": "unknown",
+      "expected": "unknown",
+      "group": "evidence_question",
+      "outcome": "pass",
+      "request": {
+        "command": "task",
+        "text": "is q8a inside q8c?"
+      }
+    },
+    {
+      "actual": "answer",
+      "expected": "answer",
+      "group": "evidence_question",
+      "outcome": "pass",
+      "request": {
+        "command": "task",
+        "text": "is q8a inside q8c?"
+      }
+    },
+    {
+      "actual": "unknown",
+      "expected": "unknown",
+      "group": "evidence_question",
+      "outcome": "pass",
+      "request": {
+        "command": "task",
+        "text": "is q8a inside q8c?"
+      }
+    },
+    {
+      "actual": "answer",
+      "expected": "answer",
+      "group": "evidence_question",
+      "outcome": "pass",
+      "request": {
+        "command": "task",
+        "text": "is q9a inside q9c?"
+      }
+    },
+    {
+      "actual": "unknown",
+      "expected": "unknown",
+      "group": "evidence_question",
+      "outcome": "pass",
+      "request": {
+        "command": "task",
+        "text": "is q9a inside q9c?"
+      }
+    },
+    {
+      "actual": "answer",
+      "expected": "answer",
+      "group": "evidence_question",
+      "outcome": "pass",
+      "request": {
+        "command": "task",
+        "text": "is q9a inside q9c?"
+      }
+    },
+    {
+      "actual": "unknown",
+      "expected": "unknown",
+      "group": "evidence_question",
+      "outcome": "pass",
+      "request": {
+        "command": "task",
+        "text": "is q9a inside q9c?"
+      }
+    },
+    {
+      "actual": "answer",
+      "expected": "answer",
+      "group": "evidence_question",
+      "outcome": "pass",
+      "request": {
+        "command": "task",
+        "text": "is q10a inside q10c?"
+      }
+    },
+    {
+      "actual": "unknown",
+      "expected": "unknown",
+      "group": "evidence_question",
+      "outcome": "pass",
+      "request": {
+        "command": "task",
+        "text": "is q10a inside q10c?"
+      }
+    },
+    {
+      "actual": "answer",
+      "expected": "answer",
+      "group": "evidence_question",
+      "outcome": "pass",
+      "request": {
+        "command": "task",
+        "text": "is q10a inside q10c?"
+      }
+    },
+    {
+      "actual": "unknown",
+      "expected": "unknown",
+      "group": "evidence_question",
+      "outcome": "pass",
+      "request": {
+        "command": "task",
+        "text": "is q10a inside q10c?"
+      }
+    },
+    {
+      "actual": "answer",
+      "expected": "answer",
+      "group": "evidence_question",
+      "outcome": "pass",
+      "request": {
+        "command": "task",
+        "text": "is q11a inside q11c?"
+      }
+    },
+    {
+      "actual": "unknown",
+      "expected": "unknown",
+      "group": "evidence_question",
+      "outcome": "pass",
+      "request": {
+        "command": "task",
+        "text": "is q11a inside q11c?"
+      }
+    },
+    {
+      "actual": "answer",
+      "expected": "answer",
+      "group": "evidence_question",
+      "outcome": "pass",
+      "request": {
+        "command": "task",
+        "text": "is q11a inside q11c?"
+      }
+    },
+    {
+      "actual": "unknown",
+      "expected": "unknown",
+      "group": "evidence_question",
+      "outcome": "pass",
+      "request": {
+        "command": "task",
+        "text": "is q11a inside q11c?"
+      }
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "group": "route",
+      "outcome": "pass",
+      "request": {
+        "assumed": [
+          "bc"
+        ],
+        "command": "task",
+        "edges": [
+          [
+            "n0_0",
+            "ab",
+            "n0_1"
+          ],
+          [
+            "n0_1",
+            "bc",
+            "n0_2"
+          ],
+          [
+            "n0_2",
+            "cd",
+            "n0_3"
+          ],
+          [
+            "n0_0",
+            "shortcut",
+            "n0_3"
+          ],
+          [
+            "n0_0",
+            "dead",
+            "n0_4"
+          ]
+        ],
+        "forbidden": [
+          "shortcut"
+        ],
+        "goal": "n0_3",
+        "start": "n0_0"
+      }
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "group": "route",
+      "outcome": "pass",
+      "request": {
+        "assumed": [
+          "bc"
+        ],
+        "command": "task",
+        "edges": [
+          [
+            "n1_0",
+            "ab",
+            "n1_1"
+          ],
+          [
+            "n1_1",
+            "bc",
+            "n1_2"
+          ],
+          [
+            "n1_2",
+            "cd",
+            "n1_3"
+          ],
+          [
+            "n1_0",
+            "shortcut",
+            "n1_3"
+          ],
+          [
+            "n1_0",
+            "dead",
+            "n1_4"
+          ]
+        ],
+        "forbidden": [
+          "shortcut"
+        ],
+        "goal": "n1_3",
+        "start": "n1_0"
+      }
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "group": "route",
+      "outcome": "pass",
+      "request": {
+        "assumed": [
+          "bc"
+        ],
+        "command": "task",
+        "edges": [
+          [
+            "n2_0",
+            "ab",
+            "n2_1"
+          ],
+          [
+            "n2_1",
+            "bc",
+            "n2_2"
+          ],
+          [
+            "n2_2",
+            "cd",
+            "n2_3"
+          ],
+          [
+            "n2_0",
+            "shortcut",
+            "n2_3"
+          ],
+          [
+            "n2_0",
+            "dead",
+            "n2_4"
+          ]
+        ],
+        "forbidden": [
+          "shortcut"
+        ],
+        "goal": "n2_3",
+        "start": "n2_0"
+      }
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "group": "route",
+      "outcome": "pass",
+      "request": {
+        "assumed": [
+          "bc"
+        ],
+        "command": "task",
+        "edges": [
+          [
+            "n3_0",
+            "ab",
+            "n3_1"
+          ],
+          [
+            "n3_1",
+            "bc",
+            "n3_2"
+          ],
+          [
+            "n3_2",
+            "cd",
+            "n3_3"
+          ],
+          [
+            "n3_0",
+            "shortcut",
+            "n3_3"
+          ],
+          [
+            "n3_0",
+            "dead",
+            "n3_4"
+          ]
+        ],
+        "forbidden": [
+          "shortcut"
+        ],
+        "goal": "n3_3",
+        "start": "n3_0"
+      }
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "group": "route",
+      "outcome": "pass",
+      "request": {
+        "assumed": [
+          "bc"
+        ],
+        "command": "task",
+        "edges": [
+          [
+            "n4_0",
+            "ab",
+            "n4_1"
+          ],
+          [
+            "n4_1",
+            "bc",
+            "n4_2"
+          ],
+          [
+            "n4_2",
+            "cd",
+            "n4_3"
+          ],
+          [
+            "n4_0",
+            "shortcut",
+            "n4_3"
+          ],
+          [
+            "n4_0",
+            "dead",
+            "n4_4"
+          ]
+        ],
+        "forbidden": [
+          "shortcut"
+        ],
+        "goal": "n4_3",
+        "start": "n4_0"
+      }
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "group": "route",
+      "outcome": "pass",
+      "request": {
+        "assumed": [
+          "bc"
+        ],
+        "command": "task",
+        "edges": [
+          [
+            "n5_0",
+            "ab",
+            "n5_1"
+          ],
+          [
+            "n5_1",
+            "bc",
+            "n5_2"
+          ],
+          [
+            "n5_2",
+            "cd",
+            "n5_3"
+          ],
+          [
+            "n5_0",
+            "shortcut",
+            "n5_3"
+          ],
+          [
+            "n5_0",
+            "dead",
+            "n5_4"
+          ]
+        ],
+        "forbidden": [
+          "shortcut"
+        ],
+        "goal": "n5_3",
+        "start": "n5_0"
+      }
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "group": "route",
+      "outcome": "pass",
+      "request": {
+        "assumed": [
+          "bc"
+        ],
+        "command": "task",
+        "edges": [
+          [
+            "n6_0",
+            "ab",
+            "n6_1"
+          ],
+          [
+            "n6_1",
+            "bc",
+            "n6_2"
+          ],
+          [
+            "n6_2",
+            "cd",
+            "n6_3"
+          ],
+          [
+            "n6_0",
+            "shortcut",
+            "n6_3"
+          ],
+          [
+            "n6_0",
+            "dead",
+            "n6_4"
+          ]
+        ],
+        "forbidden": [
+          "shortcut"
+        ],
+        "goal": "n6_3",
+        "start": "n6_0"
+      }
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "group": "route",
+      "outcome": "pass",
+      "request": {
+        "assumed": [
+          "bc"
+        ],
+        "command": "task",
+        "edges": [
+          [
+            "n7_0",
+            "ab",
+            "n7_1"
+          ],
+          [
+            "n7_1",
+            "bc",
+            "n7_2"
+          ],
+          [
+            "n7_2",
+            "cd",
+            "n7_3"
+          ],
+          [
+            "n7_0",
+            "shortcut",
+            "n7_3"
+          ],
+          [
+            "n7_0",
+            "dead",
+            "n7_4"
+          ]
+        ],
+        "forbidden": [
+          "shortcut"
+        ],
+        "goal": "n7_3",
+        "start": "n7_0"
+      }
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "group": "route",
+      "outcome": "pass",
+      "request": {
+        "assumed": [
+          "bc"
+        ],
+        "command": "task",
+        "edges": [
+          [
+            "n8_0",
+            "ab",
+            "n8_1"
+          ],
+          [
+            "n8_1",
+            "bc",
+            "n8_2"
+          ],
+          [
+            "n8_2",
+            "cd",
+            "n8_3"
+          ],
+          [
+            "n8_0",
+            "shortcut",
+            "n8_3"
+          ],
+          [
+            "n8_0",
+            "dead",
+            "n8_4"
+          ]
+        ],
+        "forbidden": [
+          "shortcut"
+        ],
+        "goal": "n8_3",
+        "start": "n8_0"
+      }
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "group": "route",
+      "outcome": "pass",
+      "request": {
+        "assumed": [
+          "bc"
+        ],
+        "command": "task",
+        "edges": [
+          [
+            "n9_0",
+            "ab",
+            "n9_1"
+          ],
+          [
+            "n9_1",
+            "bc",
+            "n9_2"
+          ],
+          [
+            "n9_2",
+            "cd",
+            "n9_3"
+          ],
+          [
+            "n9_0",
+            "shortcut",
+            "n9_3"
+          ],
+          [
+            "n9_0",
+            "dead",
+            "n9_4"
+          ]
+        ],
+        "forbidden": [
+          "shortcut"
+        ],
+        "goal": "n9_3",
+        "start": "n9_0"
+      }
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "group": "route",
+      "outcome": "pass",
+      "request": {
+        "assumed": [
+          "bc"
+        ],
+        "command": "task",
+        "edges": [
+          [
+            "n10_0",
+            "ab",
+            "n10_1"
+          ],
+          [
+            "n10_1",
+            "bc",
+            "n10_2"
+          ],
+          [
+            "n10_2",
+            "cd",
+            "n10_3"
+          ],
+          [
+            "n10_0",
+            "shortcut",
+            "n10_3"
+          ],
+          [
+            "n10_0",
+            "dead",
+            "n10_4"
+          ]
+        ],
+        "forbidden": [
+          "shortcut"
+        ],
+        "goal": "n10_3",
+        "start": "n10_0"
+      }
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "group": "route",
+      "outcome": "pass",
+      "request": {
+        "assumed": [
+          "bc"
+        ],
+        "command": "task",
+        "edges": [
+          [
+            "n11_0",
+            "ab",
+            "n11_1"
+          ],
+          [
+            "n11_1",
+            "bc",
+            "n11_2"
+          ],
+          [
+            "n11_2",
+            "cd",
+            "n11_3"
+          ],
+          [
+            "n11_0",
+            "shortcut",
+            "n11_3"
+          ],
+          [
+            "n11_0",
+            "dead",
+            "n11_4"
+          ]
+        ],
+        "forbidden": [
+          "shortcut"
+        ],
+        "goal": "n11_3",
+        "start": "n11_0"
+      }
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "group": "route",
+      "outcome": "pass",
+      "request": {
+        "assumed": [
+          "bc"
+        ],
+        "command": "task",
+        "edges": [
+          [
+            "n12_0",
+            "ab",
+            "n12_1"
+          ],
+          [
+            "n12_1",
+            "bc",
+            "n12_2"
+          ],
+          [
+            "n12_2",
+            "cd",
+            "n12_3"
+          ],
+          [
+            "n12_0",
+            "shortcut",
+            "n12_3"
+          ],
+          [
+            "n12_0",
+            "dead",
+            "n12_4"
+          ]
+        ],
+        "forbidden": [
+          "shortcut"
+        ],
+        "goal": "n12_3",
+        "start": "n12_0"
+      }
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "group": "route",
+      "outcome": "pass",
+      "request": {
+        "assumed": [
+          "bc"
+        ],
+        "command": "task",
+        "edges": [
+          [
+            "n13_0",
+            "ab",
+            "n13_1"
+          ],
+          [
+            "n13_1",
+            "bc",
+            "n13_2"
+          ],
+          [
+            "n13_2",
+            "cd",
+            "n13_3"
+          ],
+          [
+            "n13_0",
+            "shortcut",
+            "n13_3"
+          ],
+          [
+            "n13_0",
+            "dead",
+            "n13_4"
+          ]
+        ],
+        "forbidden": [
+          "shortcut"
+        ],
+        "goal": "n13_3",
+        "start": "n13_0"
+      }
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "group": "route",
+      "outcome": "pass",
+      "request": {
+        "assumed": [
+          "bc"
+        ],
+        "command": "task",
+        "edges": [
+          [
+            "n14_0",
+            "ab",
+            "n14_1"
+          ],
+          [
+            "n14_1",
+            "bc",
+            "n14_2"
+          ],
+          [
+            "n14_2",
+            "cd",
+            "n14_3"
+          ],
+          [
+            "n14_0",
+            "shortcut",
+            "n14_3"
+          ],
+          [
+            "n14_0",
+            "dead",
+            "n14_4"
+          ]
+        ],
+        "forbidden": [
+          "shortcut"
+        ],
+        "goal": "n14_3",
+        "start": "n14_0"
+      }
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "group": "route",
+      "outcome": "pass",
+      "request": {
+        "assumed": [
+          "bc"
+        ],
+        "command": "task",
+        "edges": [
+          [
+            "n15_0",
+            "ab",
+            "n15_1"
+          ],
+          [
+            "n15_1",
+            "bc",
+            "n15_2"
+          ],
+          [
+            "n15_2",
+            "cd",
+            "n15_3"
+          ],
+          [
+            "n15_0",
+            "shortcut",
+            "n15_3"
+          ],
+          [
+            "n15_0",
+            "dead",
+            "n15_4"
+          ]
+        ],
+        "forbidden": [
+          "shortcut"
+        ],
+        "goal": "n15_3",
+        "start": "n15_0"
+      }
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "group": "route",
+      "outcome": "pass",
+      "request": {
+        "assumed": [
+          "bc"
+        ],
+        "command": "task",
+        "edges": [
+          [
+            "n16_0",
+            "ab",
+            "n16_1"
+          ],
+          [
+            "n16_1",
+            "bc",
+            "n16_2"
+          ],
+          [
+            "n16_2",
+            "cd",
+            "n16_3"
+          ],
+          [
+            "n16_0",
+            "shortcut",
+            "n16_3"
+          ],
+          [
+            "n16_0",
+            "dead",
+            "n16_4"
+          ]
+        ],
+        "forbidden": [
+          "shortcut"
+        ],
+        "goal": "n16_3",
+        "start": "n16_0"
+      }
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "group": "route",
+      "outcome": "pass",
+      "request": {
+        "assumed": [
+          "bc"
+        ],
+        "command": "task",
+        "edges": [
+          [
+            "n17_0",
+            "ab",
+            "n17_1"
+          ],
+          [
+            "n17_1",
+            "bc",
+            "n17_2"
+          ],
+          [
+            "n17_2",
+            "cd",
+            "n17_3"
+          ],
+          [
+            "n17_0",
+            "shortcut",
+            "n17_3"
+          ],
+          [
+            "n17_0",
+            "dead",
+            "n17_4"
+          ]
+        ],
+        "forbidden": [
+          "shortcut"
+        ],
+        "goal": "n17_3",
+        "start": "n17_0"
+      }
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "group": "route",
+      "outcome": "pass",
+      "request": {
+        "assumed": [
+          "bc"
+        ],
+        "command": "task",
+        "edges": [
+          [
+            "n18_0",
+            "ab",
+            "n18_1"
+          ],
+          [
+            "n18_1",
+            "bc",
+            "n18_2"
+          ],
+          [
+            "n18_2",
+            "cd",
+            "n18_3"
+          ],
+          [
+            "n18_0",
+            "shortcut",
+            "n18_3"
+          ],
+          [
+            "n18_0",
+            "dead",
+            "n18_4"
+          ]
+        ],
+        "forbidden": [
+          "shortcut"
+        ],
+        "goal": "n18_3",
+        "start": "n18_0"
+      }
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "group": "route",
+      "outcome": "pass",
+      "request": {
+        "assumed": [
+          "bc"
+        ],
+        "command": "task",
+        "edges": [
+          [
+            "n19_0",
+            "ab",
+            "n19_1"
+          ],
+          [
+            "n19_1",
+            "bc",
+            "n19_2"
+          ],
+          [
+            "n19_2",
+            "cd",
+            "n19_3"
+          ],
+          [
+            "n19_0",
+            "shortcut",
+            "n19_3"
+          ],
+          [
+            "n19_0",
+            "dead",
+            "n19_4"
+          ]
+        ],
+        "forbidden": [
+          "shortcut"
+        ],
+        "goal": "n19_3",
+        "start": "n19_0"
+      }
+    },
+    {
+      "actual": "-96859/750",
+      "expected": "-96859/750",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(137/25) / (120/172) - 137"
+    },
+    {
+      "actual": "-3851/552",
+      "expected": "-3851/552",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(7/168) / (161/91) - 7"
+    },
+    {
+      "actual": "-20559/125",
+      "expected": "-20559/125",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(168/48) / (125/126) - 168"
+    },
+    {
+      "actual": "-12484/85",
+      "expected": "-12484/85",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(148/51) / (185/72) - 148"
+    },
+    {
+      "actual": "-4131/163",
+      "expected": "-4131/163",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(27/16) / (163/160) - 27"
+    },
+    {
+      "actual": "-512785/3193",
+      "expected": "-512785/3193",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(161/103) / (155/40) - 161"
+    },
+    {
+      "actual": "-723175/28952",
+      "expected": "-723175/28952",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(25/188) / (154/25) - 25"
+    },
+    {
+      "actual": "-68452/549",
+      "expected": "-68452/549",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(157/61) / (9/113) - 157"
+    },
+    {
+      "actual": "-860112/5977",
+      "expected": "-860112/5977",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(144/139) / (129/12) - 144"
+    },
+    {
+      "actual": "-167832/895",
+      "expected": "-167832/895",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(189/115) / (179/161) - 189"
+    },
+    {
+      "actual": "-460/3",
+      "expected": "-460/3",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(161/35) / (21/35) - 161"
+    },
+    {
+      "actual": "-1863/16",
+      "expected": "-1863/16",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(125/100) / (20/137) - 125"
+    },
+    {
+      "actual": "-74326/5311",
+      "expected": "-74326/5311",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(14/188) / (113/8) - 14"
+    },
+    {
+      "actual": "-16025/178",
+      "expected": "-16025/178",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(95/38) / (89/177) - 95"
+    },
+    {
+      "actual": "-41943/305",
+      "expected": "-41943/305",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(138/122) / (115/49) - 138"
+    },
+    {
+      "actual": "-8375/126",
+      "expected": "-8375/126",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(67/14) / (135/15) - 67"
+    },
+    {
+      "actual": "-439679/6191",
+      "expected": "-439679/6191",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(73/151) / (41/168) - 73"
+    },
+    {
+      "actual": "-2187897/12403",
+      "expected": "-2187897/12403",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(177/79) / (157/42) - 177"
+    },
+    {
+      "actual": "-909/164",
+      "expected": "-909/164",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(6/82) / (8/50) - 6"
+    },
+    {
+      "actual": "-132195/6346",
+      "expected": "-132195/6346",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(21/167) / (38/51) - 21"
+    },
+    {
+      "actual": "-19107/152",
+      "expected": "-19107/152",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(132/20) / (152/145) - 132"
+    },
+    {
+      "actual": "-3647/93",
+      "expected": "-3647/93",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(40/62) / (60/73) - 40"
+    },
+    {
+      "actual": "-104308/1173",
+      "expected": "-104308/1173",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(89/51) / (184/8) - 89"
+    },
+    {
+      "actual": "-10089/94",
+      "expected": "-10089/94",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(114/16) / (188/176) - 114"
+    },
+    {
+      "actual": "-1009998/5191",
+      "expected": "-1009998/5191",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(198/29) / (179/90) - 198"
+    },
+    {
+      "actual": "-795200/3977",
+      "expected": "-795200/3977",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(200/194) / (41/2) - 200"
+    },
+    {
+      "actual": "-41391/568",
+      "expected": "-41391/568",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(73/142) / (80/20) - 73"
+    },
+    {
+      "actual": "-6442/1295",
+      "expected": "-6442/1295",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(5/35) / (185/33) - 5"
+    },
+    {
+      "actual": "-1256053/12960",
+      "expected": "-1256053/12960",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(97/80) / (162/11) - 97"
+    },
+    {
+      "actual": "-966655/9434",
+      "expected": "-966655/9434",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(103/89) / (106/49) - 103"
+    },
+    {
+      "actual": "-93381/616",
+      "expected": "-93381/616",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(153/154) / (108/153) - 153"
+    },
+    {
+      "actual": "-106/3",
+      "expected": "-106/3",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(40/20) / (54/126) - 40"
+    },
+    {
+      "actual": "-254734/1905",
+      "expected": "-254734/1905",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(134/127) / (75/20) - 134"
+    },
+    {
+      "actual": "-775260/4309",
+      "expected": "-775260/4309",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(180/93) / (139/6) - 180"
+    },
+    {
+      "actual": "-196209/1760",
+      "expected": "-196209/1760",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(117/20) / (176/166) - 117"
+    },
+    {
+      "actual": "-85635/676",
+      "expected": "-85635/676",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(165/4) / (169/157) - 165"
+    },
+    {
+      "actual": "-1118/7",
+      "expected": "-1118/7",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(160/112) / (180/36) - 160"
+    },
+    {
+      "actual": "-10991/81",
+      "expected": "-10991/81",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(136/102) / (108/25) - 136"
+    },
+    {
+      "actual": "-272/175",
+      "expected": "-272/175",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(2/15) / (35/117) - 2"
+    },
+    {
+      "actual": "-970870/5781",
+      "expected": "-970870/5781",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(170/123) / (47/70) - 170"
+    },
+    {
+      "actual": "-100339/5456",
+      "expected": "-100339/5456",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(19/44) / (124/175) - 19"
+    },
+    {
+      "actual": "-118749/884",
+      "expected": "-118749/884",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(138/34) / (104/94) - 138"
+    },
+    {
+      "actual": "-32227/896",
+      "expected": "-32227/896",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(37/56) / (16/25) - 37"
+    },
+    {
+      "actual": "-83325/713",
+      "expected": "-83325/713",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(120/184) / (31/149) - 120"
+    },
+    {
+      "actual": "-378784/2249",
+      "expected": "-378784/2249",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(178/13) / (173/121) - 178"
+    },
+    {
+      "actual": "-890931/6844",
+      "expected": "-890931/6844",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(131/118) / (116/86) - 131"
+    },
+    {
+      "actual": "-128843/854",
+      "expected": "-128843/854",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(187/122) / (7/165) - 187"
+    },
+    {
+      "actual": "-571337/8235",
+      "expected": "-571337/8235",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(71/61) / (135/188) - 71"
+    },
+    {
+      "actual": "-42688/1551",
+      "expected": "-42688/1551",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(29/141) / (11/79) - 29"
+    },
+    {
+      "actual": "-31537/194",
+      "expected": "-31537/194",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(183/18) / (97/195) - 183"
+    },
+    {
+      "actual": "-696492/12901",
+      "expected": "-696492/12901",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(54/133) / (97/3) - 54"
+    },
+    {
+      "actual": "-148835/1456",
+      "expected": "-148835/1456",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(103/136) / (182/187) - 103"
+    },
+    {
+      "actual": "-4169/81",
+      "expected": "-4169/81",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(52/108) / (156/172) - 52"
+    },
+    {
+      "actual": "-188996/2583",
+      "expected": "-188996/2583",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(74/41) / (189/87) - 74"
+    },
+    {
+      "actual": "-6240/79",
+      "expected": "-6240/79",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(80/79) / (172/172) - 80"
+    },
+    {
+      "actual": "-49377/3302",
+      "expected": "-49377/3302",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(15/127) / (130/51) - 15"
+    },
+    {
+      "actual": "0",
+      "expected": "0",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(147/156) / (1/156) - 147"
+    },
+    {
+      "actual": "-89677/1984",
+      "expected": "-89677/1984",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(46/62) / (64/69) - 46"
+    },
+    {
+      "actual": "-3800/27",
+      "expected": "-3800/27",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(150/18) / (180/200) - 150"
+    },
+    {
+      "actual": "-150016/795",
+      "expected": "-150016/795",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(192/45) / (106/82) - 192"
+    },
+    {
+      "actual": "-153783/785",
+      "expected": "-153783/785",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(196/140) / (157/11) - 196"
+    },
+    {
+      "actual": "-7467/184",
+      "expected": "-7467/184",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(57/92) / (6/159) - 57"
+    },
+    {
+      "actual": "-938877/7210",
+      "expected": "-938877/7210",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(131/103) / (140/86) - 131"
+    },
+    {
+      "actual": "-666/19",
+      "expected": "-666/19",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(37/57) / (28/84) - 37"
+    },
+    {
+      "actual": "-8357/147",
+      "expected": "-8357/147",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(122/14) / (21/157) - 122"
+    },
+    {
+      "actual": "-23005/136",
+      "expected": "-23005/136",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(172/80) / (136/180) - 172"
+    },
+    {
+      "actual": "-6146/295",
+      "expected": "-6146/295",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(21/177) / (135/189) - 21"
+    },
+    {
+      "actual": "-29203/390",
+      "expected": "-29203/390",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(76/65) / (168/161) - 76"
+    },
+    {
+      "actual": "-125173/1026",
+      "expected": "-125173/1026",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(123/152) / (162/200) - 123"
+    },
+    {
+      "actual": "-44490/377",
+      "expected": "-44490/377",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(120/52) / (116/100) - 120"
+    },
+    {
+      "actual": "-25472/399",
+      "expected": "-25472/399",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(64/133) / (21/7) - 64"
+    },
+    {
+      "actual": "-8716/47",
+      "expected": "-8716/47",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(188/94) / (47/60) - 188"
+    },
+    {
+      "actual": "-590/27",
+      "expected": "-590/27",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(22/117) / (66/52) - 22"
+    },
+    {
+      "actual": "-199170/1909",
+      "expected": "-199170/1909",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(105/161) / (166/170) - 105"
+    },
+    {
+      "actual": "-3523233/29747",
+      "expected": "-3523233/29747",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(119/151) / (197/140) - 119"
+    },
+    {
+      "actual": "-593717/10286",
+      "expected": "-593717/10286",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(58/148) / (139/99) - 58"
+    },
+    {
+      "actual": "-7991/45",
+      "expected": "-7991/45",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(183/15) / (27/12) - 183"
+    },
+    {
+      "actual": "-203684/1961",
+      "expected": "-203684/1961",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(104/74) / (159/15) - 104"
+    },
+    {
+      "actual": "-19124/171",
+      "expected": "-19124/171",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(112/36) / (133/7) - 112"
+    },
+    {
+      "actual": "-503401/11764",
+      "expected": "-503401/11764",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(43/173) / (68/57) - 43"
+    },
+    {
+      "actual": "-1003184/5973",
+      "expected": "-1003184/5973",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(168/198) / (181/10) - 168"
+    },
+    {
+      "actual": "-488269/3980",
+      "expected": "-488269/3980",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(123/60) / (199/31) - 123"
+    },
+    {
+      "actual": "-2504409/15872",
+      "expected": "-2504409/15872",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(159/128) / (124/121) - 159"
+    },
+    {
+      "actual": "-125077/1122",
+      "expected": "-125077/1122",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(116/66) / (68/175) - 116"
+    },
+    {
+      "actual": "-2008/33",
+      "expected": "-2008/33",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(64/143) / (24/169) - 64"
+    },
+    {
+      "actual": "2759/60",
+      "expected": "2759/60",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(89/12) / (10/182) - 89"
+    },
+    {
+      "actual": "-2660399/20200",
+      "expected": "-2660399/20200",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(133/101) / (200/197) - 133"
+    },
+    {
+      "actual": "-166692/1463",
+      "expected": "-166692/1463",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(116/77) / (133/182) - 116"
+    },
+    {
+      "actual": "-10483/329",
+      "expected": "-10483/329",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(32/112) / (188/90) - 32"
+    },
+    {
+      "actual": "-62817/2992",
+      "expected": "-62817/2992",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(21/136) / (154/5) - 21"
+    },
+    {
+      "actual": "-3801/550",
+      "expected": "-3801/550",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(7/77) / (200/196) - 7"
+    },
+    {
+      "actual": "-23651/364",
+      "expected": "-23651/364",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(67/56) / (39/66) - 67"
+    },
+    {
+      "actual": "-1195508/17625",
+      "expected": "-1195508/17625",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(68/125) / (141/44) - 68"
+    },
+    {
+      "actual": "-943371/9632",
+      "expected": "-943371/9632",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(99/86) / (112/103) - 99"
+    },
+    {
+      "actual": "-1213/610",
+      "expected": "-1213/610",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(2/120) / (122/84) - 2"
+    },
+    {
+      "actual": "-3212/49",
+      "expected": "-3212/49",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(66/98) / (192/128) - 66"
+    },
+    {
+      "actual": "-857616/6391",
+      "expected": "-857616/6391",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(136/166) / (77/170) - 136"
+    },
+    {
+      "actual": "-170667/2000",
+      "expected": "-170667/2000",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(86/160) / (125/155) - 86"
+    },
+    {
+      "actual": "-91679/1891",
+      "expected": "-91679/1891",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(49/31) / (61/20) - 49"
+    },
+    {
+      "actual": "-413837/5757",
+      "expected": "-413837/5757",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(73/101) / (57/88) - 73"
+    },
+    {
+      "actual": "-11858/1695",
+      "expected": "-11858/1695",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(7/135) / (113/9) - 7"
+    },
+    {
+      "actual": "-302133/1792",
+      "expected": "-302133/1792",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(183/128) / (14/141) - 183"
+    },
+    {
+      "actual": "-309515/3058",
+      "expected": "-309515/3058",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(103/139) / (66/159) - 103"
+    },
+    {
+      "actual": "-2527718/20815",
+      "expected": "-2527718/20815",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(122/181) / (115/96) - 122"
+    },
+    {
+      "actual": "-7825/99",
+      "expected": "-7825/99",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(100/66) / (12/166) - 100"
+    },
+    {
+      "actual": "-337568/2587",
+      "expected": "-337568/2587",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(132/78) / (199/178) - 132"
+    },
+    {
+      "actual": "-131598/2599",
+      "expected": "-131598/2599",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(54/113) / (23/162) - 54"
+    },
+    {
+      "actual": "-21287/127",
+      "expected": "-21287/127",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(168/127) / (168/49) - 168"
+    },
+    {
+      "actual": "-801769/5460",
+      "expected": "-801769/5460",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(149/91) / (120/158) - 149"
+    },
+    {
+      "actual": "-882/5",
+      "expected": "-882/5",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(182/72) / (65/144) - 182"
+    },
+    {
+      "actual": "-883608/20083",
+      "expected": "-883608/20083",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(44/151) / (133/1) - 44"
+    },
+    {
+      "actual": "-1066462/6435",
+      "expected": "-1066462/6435",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(167/110) / (117/98) - 167"
+    },
+    {
+      "actual": "-21689/308",
+      "expected": "-21689/308",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(71/142) / (154/179) - 71"
+    },
+    {
+      "actual": "-966/71",
+      "expected": "-966/71",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(14/142) / (9/36) - 14"
+    },
+    {
+      "actual": "-179451/1144",
+      "expected": "-179451/1144",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(157/176) / (130/20) - 157"
+    },
+    {
+      "actual": "-72283/576",
+      "expected": "-72283/576",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(129/144) / (12/47) - 129"
+    },
+    {
+      "actual": "-37900/2387",
+      "expected": "-37900/2387",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(16/124) / (154/146) - 16"
+    },
+    {
+      "actual": "-237710/4773",
+      "expected": "-237710/4773",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(50/185) / (129/94) - 50"
+    },
+    {
+      "actual": "-166257/5735",
+      "expected": "-166257/5735",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(29/148) / (155/8) - 29"
+    },
+    {
+      "actual": "-2768031/17473",
+      "expected": "-2768031/17473",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(159/101) / (173/64) - 159"
+    },
+    {
+      "actual": "-205380/1147",
+      "expected": "-205380/1147",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(180/111) / (93/54) - 180"
+    },
+    {
+      "actual": "-1170870/7567",
+      "expected": "-1170870/7567",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(155/161) / (141/39) - 155"
+    },
+    {
+      "actual": "-106191/1363",
+      "expected": "-106191/1363",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(81/141) / (29/156) - 81"
+    },
+    {
+      "actual": "-1634/13",
+      "expected": "-1634/13",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(129/65) / (30/50) - 129"
+    },
+    {
+      "actual": "-1713/16",
+      "expected": "-1713/16",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(108/96) / (78/65) - 108"
+    },
+    {
+      "actual": "7735/38",
+      "expected": "7735/38",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(170/38) / (2/167) - 170"
+    },
+    {
+      "actual": "-6808/59",
+      "expected": "-6808/59",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(148/2) / (177/78) - 148"
+    },
+    {
+      "actual": "-5353/55",
+      "expected": "-5353/55",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(101/55) / (52/104) - 101"
+    },
+    {
+      "actual": "-671739/3616",
+      "expected": "-671739/3616",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(186/113) / (128/18) - 186"
+    },
+    {
+      "actual": "-1683328/13317",
+      "expected": "-1683328/13317",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(128/69) / (193/166) - 128"
+    },
+    {
+      "actual": "-593939/12705",
+      "expected": "-593939/12705",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(47/77) / (165/68) - 47"
+    },
+    {
+      "actual": "-2321200/11623",
+      "expected": "-2321200/11623",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(200/197) / (59/17) - 200"
+    },
+    {
+      "actual": "-58125/1892",
+      "expected": "-58125/1892",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(31/55) / (172/85) - 31"
+    },
+    {
+      "actual": "-59725/12087",
+      "expected": "-59725/12087",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(5/79) / (153/142) - 5"
+    },
+    {
+      "actual": "-2801152/22035",
+      "expected": "-2801152/22035",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(128/195) / (113/151) - 128"
+    },
+    {
+      "actual": "-4744/83",
+      "expected": "-4744/83",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(64/166) / (8/142) - 64"
+    },
+    {
+      "actual": "-3479/25",
+      "expected": "-3479/25",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(142/150) / (25/75) - 142"
+    },
+    {
+      "actual": "-18116/1525",
+      "expected": "-18116/1525",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(12/25) / (183/46) - 12"
+    },
+    {
+      "actual": "-24273/935",
+      "expected": "-24273/935",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(27/33) / (85/108) - 27"
+    },
+    {
+      "actual": "-1499223/8366",
+      "expected": "-1499223/8366",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(181/94) / (178/166) - 181"
+    },
+    {
+      "actual": "-1397480/15369",
+      "expected": "-1397480/15369",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(92/141) / (109/179) - 92"
+    },
+    {
+      "actual": "-8989/99",
+      "expected": "-8989/99",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(101/13) / (99/130) - 101"
+    },
+    {
+      "actual": "-297976/4387",
+      "expected": "-297976/4387",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(68/107) / (41/5) - 68"
+    },
+    {
+      "actual": "-13269/79",
+      "expected": "-13269/79",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(174/79) / (58/159) - 174"
+    },
+    {
+      "actual": "-209304/3763",
+      "expected": "-209304/3763",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(57/53) / (71/91) - 57"
+    },
+    {
+      "actual": "-1275/134",
+      "expected": "-1275/134",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(10/67) / (8/26) - 10"
+    },
+    {
+      "actual": "-102237/1960",
+      "expected": "-102237/1960",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(53/56) / (140/124) - 53"
+    },
+    {
+      "actual": "-6409/38",
+      "expected": "-6409/38",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(174/38) / (126/147) - 174"
+    },
+    {
+      "actual": "-15852/85",
+      "expected": "-15852/85",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(192/136) / (30/117) - 192"
+    },
+    {
+      "actual": "-61370/341",
+      "expected": "-61370/341",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(190/31) / (33/54) - 190"
+    },
+    {
+      "actual": "-421000/7049",
+      "expected": "-421000/7049",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(60/133) / (159/97) - 60"
+    },
+    {
+      "actual": "-167385/931",
+      "expected": "-167385/931",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(180/133) / (84/13) - 180"
+    },
+    {
+      "actual": "-2303/18",
+      "expected": "-2303/18",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(141/27) / (66/165) - 141"
+    },
+    {
+      "actual": "-57879/323",
+      "expected": "-57879/323",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(180/152) / (85/58) - 180"
+    },
+    {
+      "actual": "-191845/1596",
+      "expected": "-191845/1596",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(122/112) / (57/94) - 122"
+    },
+    {
+      "actual": "-1218/19",
+      "expected": "-1218/19",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(84/95) / (8/180) - 84"
+    },
+    {
+      "actual": "-145495/4234",
+      "expected": "-145495/4234",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(35/116) / (73/154) - 35"
+    },
+    {
+      "actual": "-189/52",
+      "expected": "-189/52",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(6/4) / (26/41) - 6"
+    },
+    {
+      "actual": "-141933/817",
+      "expected": "-141933/817",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(187/43) / (38/116) - 187"
+    },
+    {
+      "actual": "-3949/60",
+      "expected": "-3949/60",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(77/105) / (8/122) - 77"
+    },
+    {
+      "actual": "-1338776/18997",
+      "expected": "-1338776/18997",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(71/157) / (121/141) - 71"
+    },
+    {
+      "actual": "-16533/1840",
+      "expected": "-16533/1840",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(9/184) / (30/9) - 9"
+    },
+    {
+      "actual": "-6127/70",
+      "expected": "-6127/70",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(88/70) / (120/45) - 88"
+    },
+    {
+      "actual": "-155205/1166",
+      "expected": "-155205/1166",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(135/66) / (159/147) - 135"
+    },
+    {
+      "actual": "-548734/3729",
+      "expected": "-548734/3729",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(151/113) / (66/190) - 151"
+    },
+    {
+      "actual": "-18414/95",
+      "expected": "-18414/95",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(198/95) / (49/98) - 198"
+    },
+    {
+      "actual": "-119547/2666",
+      "expected": "-119547/2666",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(45/172) / (155/94) - 45"
+    },
+    {
+      "actual": "-1595136/8639",
+      "expected": "-1595136/8639",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(186/106) / (163/126) - 186"
+    },
+    {
+      "actual": "-14649/616",
+      "expected": "-14649/616",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(24/154) / (128/180) - 24"
+    },
+    {
+      "actual": "-191683/2000",
+      "expected": "-191683/2000",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(103/16) / (125/139) - 103"
+    },
+    {
+      "actual": "-18052/1155",
+      "expected": "-18052/1155",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(16/140) / (33/107) - 16"
+    },
+    {
+      "actual": "-128783/728",
+      "expected": "-128783/728",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(178/130) / (112/90) - 178"
+    },
+    {
+      "actual": "-201877/3888",
+      "expected": "-201877/3888",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(53/144) / (27/79) - 53"
+    },
+    {
+      "actual": "-391860/4387",
+      "expected": "-391860/4387",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(90/107) / (82/66) - 90"
+    },
+    {
+      "actual": "-87694/585",
+      "expected": "-87694/585",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(163/117) / (15/141) - 163"
+    },
+    {
+      "actual": "-174819/1568",
+      "expected": "-174819/1568",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(114/28) / (112/69) - 114"
+    },
+    {
+      "actual": "-181529/1098",
+      "expected": "-181529/1098",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(167/84) / (183/154) - 167"
+    },
+    {
+      "actual": "-272560/3477",
+      "expected": "-272560/3477",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(80/57) / (122/140) - 80"
+    },
+    {
+      "actual": "-883151/4524",
+      "expected": "-883151/4524",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(197/52) / (174/82) - 197"
+    },
+    {
+      "actual": "-10735/352",
+      "expected": "-10735/352",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(38/4) / (176/139) - 38"
+    },
+    {
+      "actual": "-1806/625",
+      "expected": "-1806/625",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(3/50) / (100/184) - 3"
+    },
+    {
+      "actual": "-65263/360",
+      "expected": "-65263/360",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(187/72) / (45/99) - 187"
+    },
+    {
+      "actual": "-42041/310",
+      "expected": "-42041/310",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(136/124) / (180/63) - 136"
+    },
+    {
+      "actual": "-1248227/17195",
+      "expected": "-1248227/17195",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(73/190) / (181/192) - 73"
+    },
+    {
+      "actual": "-352313/5425",
+      "expected": "-352313/5425",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(65/175) / (155/24) - 65"
+    },
+    {
+      "actual": "-6336/73",
+      "expected": "-6336/73",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(108/73) / (3/43) - 108"
+    },
+    {
+      "actual": "-11487/68",
+      "expected": "-11487/68",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(177/34) / (118/183) - 177"
+    },
+    {
+      "actual": "-27401/13775",
+      "expected": "-27401/13775",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(2/145) / (190/149) - 2"
+    },
+    {
+      "actual": "-1465183/20178",
+      "expected": "-1465183/20178",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(73/177) / (114/107) - 73"
+    },
+    {
+      "actual": "-23505/182",
+      "expected": "-23505/182",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(130/28) / (169/31) - 130"
+    },
+    {
+      "actual": "-1571/54",
+      "expected": "-1571/54",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(31/18) / (93/103) - 31"
+    },
+    {
+      "actual": "-13515/173",
+      "expected": "-13515/173",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(80/173) / (16/65) - 80"
+    },
+    {
+      "actual": "-1495/51",
+      "expected": "-1495/51",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(30/3) / (102/7) - 30"
+    },
+    {
+      "actual": "-346419/2875",
+      "expected": "-346419/2875",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(122/125) / (46/71) - 122"
+    },
+    {
+      "actual": "-145175/5824",
+      "expected": "-145175/5824",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(25/160) / (182/85) - 25"
+    },
+    {
+      "actual": "-480245/3542",
+      "expected": "-480245/3542",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(139/46) / (154/174) - 139"
+    },
+    {
+      "actual": "-5814/35",
+      "expected": "-5814/35",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(171/50) / (77/110) - 171"
+    },
+    {
+      "actual": "-78754/783",
+      "expected": "-78754/783",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(104/116) / (27/103) - 104"
+    },
+    {
+      "actual": "-165217/992",
+      "expected": "-165217/992",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(179/62) / (32/138) - 179"
+    },
+    {
+      "actual": "-10476/125",
+      "expected": "-10476/125",
+      "group": "fresh_arithmetic",
+      "outcome": "pass",
+      "request": "(84/200) / (175/80) - 84"
+    },
+    {
+      "actual": "entailed",
+      "expected": "entailed",
+      "group": "fresh_logic",
+      "outcome": "pass",
+      "request": {
+        "conclusion": "p0_2",
+        "premises": [
+          "p0_0",
+          "not p0_0 or p0_1",
+          "not p0_1 or p0_2"
+        ]
+      }
+    },
+    {
+      "actual": "underdetermined",
+      "expected": "underdetermined",
+      "group": "fresh_logic",
+      "outcome": "pass",
+      "request": {
+        "conclusion": "p0_0",
+        "premises": [
+          "p0_0 or p0_1"
+        ]
+      }
+    },
+    {
+      "actual": "inconsistent",
+      "expected": "inconsistent",
+      "group": "fresh_logic",
+      "outcome": "pass",
+      "request": {
+        "conclusion": "p0_1",
+        "premises": [
+          "p0_0",
+          "not p0_0"
+        ]
+      }
+    },
+    {
+      "actual": "refuted",
+      "expected": "refuted",
+      "group": "fresh_logic",
+      "outcome": "pass",
+      "request": {
+        "conclusion": "p0_1",
+        "premises": [
+          "not p0_1"
+        ]
+      }
+    },
+    {
+      "actual": "entailed",
+      "expected": "entailed",
+      "group": "fresh_logic",
+      "outcome": "pass",
+      "request": {
+        "conclusion": "p1_2",
+        "premises": [
+          "p1_0",
+          "not p1_0 or p1_1",
+          "not p1_1 or p1_2"
+        ]
+      }
+    },
+    {
+      "actual": "underdetermined",
+      "expected": "underdetermined",
+      "group": "fresh_logic",
+      "outcome": "pass",
+      "request": {
+        "conclusion": "p1_0",
+        "premises": [
+          "p1_0 or p1_1"
+        ]
+      }
+    },
+    {
+      "actual": "inconsistent",
+      "expected": "inconsistent",
+      "group": "fresh_logic",
+      "outcome": "pass",
+      "request": {
+        "conclusion": "p1_1",
+        "premises": [
+          "p1_0",
+          "not p1_0"
+        ]
+      }
+    },
+    {
+      "actual": "refuted",
+      "expected": "refuted",
+      "group": "fresh_logic",
+      "outcome": "pass",
+      "request": {
+        "conclusion": "p1_1",
+        "premises": [
+          "not p1_1"
+        ]
+      }
+    },
+    {
+      "actual": "entailed",
+      "expected": "entailed",
+      "group": "fresh_logic",
+      "outcome": "pass",
+      "request": {
+        "conclusion": "p2_2",
+        "premises": [
+          "p2_0",
+          "not p2_0 or p2_1",
+          "not p2_1 or p2_2"
+        ]
+      }
+    },
+    {
+      "actual": "underdetermined",
+      "expected": "underdetermined",
+      "group": "fresh_logic",
+      "outcome": "pass",
+      "request": {
+        "conclusion": "p2_0",
+        "premises": [
+          "p2_0 or p2_1"
+        ]
+      }
+    },
+    {
+      "actual": "inconsistent",
+      "expected": "inconsistent",
+      "group": "fresh_logic",
+      "outcome": "pass",
+      "request": {
+        "conclusion": "p2_1",
+        "premises": [
+          "p2_0",
+          "not p2_0"
+        ]
+      }
+    },
+    {
+      "actual": "refuted",
+      "expected": "refuted",
+      "group": "fresh_logic",
+      "outcome": "pass",
+      "request": {
+        "conclusion": "p2_1",
+        "premises": [
+          "not p2_1"
+        ]
+      }
+    },
+    {
+      "actual": "entailed",
+      "expected": "entailed",
+      "group": "fresh_logic",
+      "outcome": "pass",
+      "request": {
+        "conclusion": "p3_2",
+        "premises": [
+          "p3_0",
+          "not p3_0 or p3_1",
+          "not p3_1 or p3_2"
+        ]
+      }
+    },
+    {
+      "actual": "underdetermined",
+      "expected": "underdetermined",
+      "group": "fresh_logic",
+      "outcome": "pass",
+      "request": {
+        "conclusion": "p3_0",
+        "premises": [
+          "p3_0 or p3_1"
+        ]
+      }
+    },
+    {
+      "actual": "inconsistent",
+      "expected": "inconsistent",
+      "group": "fresh_logic",
+      "outcome": "pass",
+      "request": {
+        "conclusion": "p3_1",
+        "premises": [
+          "p3_0",
+          "not p3_0"
+        ]
+      }
+    },
+    {
+      "actual": "refuted",
+      "expected": "refuted",
+      "group": "fresh_logic",
+      "outcome": "pass",
+      "request": {
+        "conclusion": "p3_1",
+        "premises": [
+          "not p3_1"
+        ]
+      }
+    },
+    {
+      "actual": "entailed",
+      "expected": "entailed",
+      "group": "fresh_logic",
+      "outcome": "pass",
+      "request": {
+        "conclusion": "p4_2",
+        "premises": [
+          "p4_0",
+          "not p4_0 or p4_1",
+          "not p4_1 or p4_2"
+        ]
+      }
+    },
+    {
+      "actual": "underdetermined",
+      "expected": "underdetermined",
+      "group": "fresh_logic",
+      "outcome": "pass",
+      "request": {
+        "conclusion": "p4_0",
+        "premises": [
+          "p4_0 or p4_1"
+        ]
+      }
+    },
+    {
+      "actual": "inconsistent",
+      "expected": "inconsistent",
+      "group": "fresh_logic",
+      "outcome": "pass",
+      "request": {
+        "conclusion": "p4_1",
+        "premises": [
+          "p4_0",
+          "not p4_0"
+        ]
+      }
+    },
+    {
+      "actual": "refuted",
+      "expected": "refuted",
+      "group": "fresh_logic",
+      "outcome": "pass",
+      "request": {
+        "conclusion": "p4_1",
+        "premises": [
+          "not p4_1"
+        ]
+      }
+    },
+    {
+      "actual": "entailed",
+      "expected": "entailed",
+      "group": "fresh_logic",
+      "outcome": "pass",
+      "request": {
+        "conclusion": "p5_2",
+        "premises": [
+          "p5_0",
+          "not p5_0 or p5_1",
+          "not p5_1 or p5_2"
+        ]
+      }
+    },
+    {
+      "actual": "underdetermined",
+      "expected": "underdetermined",
+      "group": "fresh_logic",
+      "outcome": "pass",
+      "request": {
+        "conclusion": "p5_0",
+        "premises": [
+          "p5_0 or p5_1"
+        ]
+      }
+    },
+    {
+      "actual": "inconsistent",
+      "expected": "inconsistent",
+      "group": "fresh_logic",
+      "outcome": "pass",
+      "request": {
+        "conclusion": "p5_1",
+        "premises": [
+          "p5_0",
+          "not p5_0"
+        ]
+      }
+    },
+    {
+      "actual": "refuted",
+      "expected": "refuted",
+      "group": "fresh_logic",
+      "outcome": "pass",
+      "request": {
+        "conclusion": "p5_1",
+        "premises": [
+          "not p5_1"
+        ]
+      }
+    },
+    {
+      "actual": "entailed",
+      "expected": "entailed",
+      "group": "fresh_logic",
+      "outcome": "pass",
+      "request": {
+        "conclusion": "p6_2",
+        "premises": [
+          "p6_0",
+          "not p6_0 or p6_1",
+          "not p6_1 or p6_2"
+        ]
+      }
+    },
+    {
+      "actual": "underdetermined",
+      "expected": "underdetermined",
+      "group": "fresh_logic",
+      "outcome": "pass",
+      "request": {
+        "conclusion": "p6_0",
+        "premises": [
+          "p6_0 or p6_1"
+        ]
+      }
+    },
+    {
+      "actual": "inconsistent",
+      "expected": "inconsistent",
+      "group": "fresh_logic",
+      "outcome": "pass",
+      "request": {
+        "conclusion": "p6_1",
+        "premises": [
+          "p6_0",
+          "not p6_0"
+        ]
+      }
+    },
+    {
+      "actual": "refuted",
+      "expected": "refuted",
+      "group": "fresh_logic",
+      "outcome": "pass",
+      "request": {
+        "conclusion": "p6_1",
+        "premises": [
+          "not p6_1"
+        ]
+      }
+    },
+    {
+      "actual": "entailed",
+      "expected": "entailed",
+      "group": "fresh_logic",
+      "outcome": "pass",
+      "request": {
+        "conclusion": "p7_2",
+        "premises": [
+          "p7_0",
+          "not p7_0 or p7_1",
+          "not p7_1 or p7_2"
+        ]
+      }
+    },
+    {
+      "actual": "underdetermined",
+      "expected": "underdetermined",
+      "group": "fresh_logic",
+      "outcome": "pass",
+      "request": {
+        "conclusion": "p7_0",
+        "premises": [
+          "p7_0 or p7_1"
+        ]
+      }
+    },
+    {
+      "actual": "inconsistent",
+      "expected": "inconsistent",
+      "group": "fresh_logic",
+      "outcome": "pass",
+      "request": {
+        "conclusion": "p7_1",
+        "premises": [
+          "p7_0",
+          "not p7_0"
+        ]
+      }
+    },
+    {
+      "actual": "refuted",
+      "expected": "refuted",
+      "group": "fresh_logic",
+      "outcome": "pass",
+      "request": {
+        "conclusion": "p7_1",
+        "premises": [
+          "not p7_1"
+        ]
+      }
+    },
+    {
+      "actual": "entailed",
+      "expected": "entailed",
+      "group": "fresh_logic",
+      "outcome": "pass",
+      "request": {
+        "conclusion": "p8_2",
+        "premises": [
+          "p8_0",
+          "not p8_0 or p8_1",
+          "not p8_1 or p8_2"
+        ]
+      }
+    },
+    {
+      "actual": "underdetermined",
+      "expected": "underdetermined",
+      "group": "fresh_logic",
+      "outcome": "pass",
+      "request": {
+        "conclusion": "p8_0",
+        "premises": [
+          "p8_0 or p8_1"
+        ]
+      }
+    },
+    {
+      "actual": "inconsistent",
+      "expected": "inconsistent",
+      "group": "fresh_logic",
+      "outcome": "pass",
+      "request": {
+        "conclusion": "p8_1",
+        "premises": [
+          "p8_0",
+          "not p8_0"
+        ]
+      }
+    },
+    {
+      "actual": "refuted",
+      "expected": "refuted",
+      "group": "fresh_logic",
+      "outcome": "pass",
+      "request": {
+        "conclusion": "p8_1",
+        "premises": [
+          "not p8_1"
+        ]
+      }
+    },
+    {
+      "actual": "entailed",
+      "expected": "entailed",
+      "group": "fresh_logic",
+      "outcome": "pass",
+      "request": {
+        "conclusion": "p9_2",
+        "premises": [
+          "p9_0",
+          "not p9_0 or p9_1",
+          "not p9_1 or p9_2"
+        ]
+      }
+    },
+    {
+      "actual": "underdetermined",
+      "expected": "underdetermined",
+      "group": "fresh_logic",
+      "outcome": "pass",
+      "request": {
+        "conclusion": "p9_0",
+        "premises": [
+          "p9_0 or p9_1"
+        ]
+      }
+    },
+    {
+      "actual": "inconsistent",
+      "expected": "inconsistent",
+      "group": "fresh_logic",
+      "outcome": "pass",
+      "request": {
+        "conclusion": "p9_1",
+        "premises": [
+          "p9_0",
+          "not p9_0"
+        ]
+      }
+    },
+    {
+      "actual": "refuted",
+      "expected": "refuted",
+      "group": "fresh_logic",
+      "outcome": "pass",
+      "request": {
+        "conclusion": "p9_1",
+        "premises": [
+          "not p9_1"
+        ]
+      }
+    },
+    {
+      "actual": "entailed",
+      "expected": "entailed",
+      "group": "fresh_logic",
+      "outcome": "pass",
+      "request": {
+        "conclusion": "p10_2",
+        "premises": [
+          "p10_0",
+          "not p10_0 or p10_1",
+          "not p10_1 or p10_2"
+        ]
+      }
+    },
+    {
+      "actual": "underdetermined",
+      "expected": "underdetermined",
+      "group": "fresh_logic",
+      "outcome": "pass",
+      "request": {
+        "conclusion": "p10_0",
+        "premises": [
+          "p10_0 or p10_1"
+        ]
+      }
+    },
+    {
+      "actual": "inconsistent",
+      "expected": "inconsistent",
+      "group": "fresh_logic",
+      "outcome": "pass",
+      "request": {
+        "conclusion": "p10_1",
+        "premises": [
+          "p10_0",
+          "not p10_0"
+        ]
+      }
+    },
+    {
+      "actual": "refuted",
+      "expected": "refuted",
+      "group": "fresh_logic",
+      "outcome": "pass",
+      "request": {
+        "conclusion": "p10_1",
+        "premises": [
+          "not p10_1"
+        ]
+      }
+    },
+    {
+      "actual": "entailed",
+      "expected": "entailed",
+      "group": "fresh_logic",
+      "outcome": "pass",
+      "request": {
+        "conclusion": "p11_2",
+        "premises": [
+          "p11_0",
+          "not p11_0 or p11_1",
+          "not p11_1 or p11_2"
+        ]
+      }
+    },
+    {
+      "actual": "underdetermined",
+      "expected": "underdetermined",
+      "group": "fresh_logic",
+      "outcome": "pass",
+      "request": {
+        "conclusion": "p11_0",
+        "premises": [
+          "p11_0 or p11_1"
+        ]
+      }
+    },
+    {
+      "actual": "inconsistent",
+      "expected": "inconsistent",
+      "group": "fresh_logic",
+      "outcome": "pass",
+      "request": {
+        "conclusion": "p11_1",
+        "premises": [
+          "p11_0",
+          "not p11_0"
+        ]
+      }
+    },
+    {
+      "actual": "refuted",
+      "expected": "refuted",
+      "group": "fresh_logic",
+      "outcome": "pass",
+      "request": {
+        "conclusion": "p11_1",
+        "premises": [
+          "not p11_1"
+        ]
+      }
+    },
+    {
+      "actual": "entailed",
+      "expected": "entailed",
+      "group": "fresh_logic",
+      "outcome": "pass",
+      "request": {
+        "conclusion": "p12_2",
+        "premises": [
+          "p12_0",
+          "not p12_0 or p12_1",
+          "not p12_1 or p12_2"
+        ]
+      }
+    },
+    {
+      "actual": "underdetermined",
+      "expected": "underdetermined",
+      "group": "fresh_logic",
+      "outcome": "pass",
+      "request": {
+        "conclusion": "p12_0",
+        "premises": [
+          "p12_0 or p12_1"
+        ]
+      }
+    },
+    {
+      "actual": "inconsistent",
+      "expected": "inconsistent",
+      "group": "fresh_logic",
+      "outcome": "pass",
+      "request": {
+        "conclusion": "p12_1",
+        "premises": [
+          "p12_0",
+          "not p12_0"
+        ]
+      }
+    },
+    {
+      "actual": "refuted",
+      "expected": "refuted",
+      "group": "fresh_logic",
+      "outcome": "pass",
+      "request": {
+        "conclusion": "p12_1",
+        "premises": [
+          "not p12_1"
+        ]
+      }
+    },
+    {
+      "actual": "entailed",
+      "expected": "entailed",
+      "group": "fresh_logic",
+      "outcome": "pass",
+      "request": {
+        "conclusion": "p13_2",
+        "premises": [
+          "p13_0",
+          "not p13_0 or p13_1",
+          "not p13_1 or p13_2"
+        ]
+      }
+    },
+    {
+      "actual": "underdetermined",
+      "expected": "underdetermined",
+      "group": "fresh_logic",
+      "outcome": "pass",
+      "request": {
+        "conclusion": "p13_0",
+        "premises": [
+          "p13_0 or p13_1"
+        ]
+      }
+    },
+    {
+      "actual": "inconsistent",
+      "expected": "inconsistent",
+      "group": "fresh_logic",
+      "outcome": "pass",
+      "request": {
+        "conclusion": "p13_1",
+        "premises": [
+          "p13_0",
+          "not p13_0"
+        ]
+      }
+    },
+    {
+      "actual": "refuted",
+      "expected": "refuted",
+      "group": "fresh_logic",
+      "outcome": "pass",
+      "request": {
+        "conclusion": "p13_1",
+        "premises": [
+          "not p13_1"
+        ]
+      }
+    },
+    {
+      "actual": "entailed",
+      "expected": "entailed",
+      "group": "fresh_logic",
+      "outcome": "pass",
+      "request": {
+        "conclusion": "p14_2",
+        "premises": [
+          "p14_0",
+          "not p14_0 or p14_1",
+          "not p14_1 or p14_2"
+        ]
+      }
+    },
+    {
+      "actual": "underdetermined",
+      "expected": "underdetermined",
+      "group": "fresh_logic",
+      "outcome": "pass",
+      "request": {
+        "conclusion": "p14_0",
+        "premises": [
+          "p14_0 or p14_1"
+        ]
+      }
+    },
+    {
+      "actual": "inconsistent",
+      "expected": "inconsistent",
+      "group": "fresh_logic",
+      "outcome": "pass",
+      "request": {
+        "conclusion": "p14_1",
+        "premises": [
+          "p14_0",
+          "not p14_0"
+        ]
+      }
+    },
+    {
+      "actual": "refuted",
+      "expected": "refuted",
+      "group": "fresh_logic",
+      "outcome": "pass",
+      "request": {
+        "conclusion": "p14_1",
+        "premises": [
+          "not p14_1"
+        ]
+      }
+    },
+    {
+      "actual": "entailed",
+      "expected": "entailed",
+      "group": "fresh_logic",
+      "outcome": "pass",
+      "request": {
+        "conclusion": "p15_2",
+        "premises": [
+          "p15_0",
+          "not p15_0 or p15_1",
+          "not p15_1 or p15_2"
+        ]
+      }
+    },
+    {
+      "actual": "underdetermined",
+      "expected": "underdetermined",
+      "group": "fresh_logic",
+      "outcome": "pass",
+      "request": {
+        "conclusion": "p15_0",
+        "premises": [
+          "p15_0 or p15_1"
+        ]
+      }
+    },
+    {
+      "actual": "inconsistent",
+      "expected": "inconsistent",
+      "group": "fresh_logic",
+      "outcome": "pass",
+      "request": {
+        "conclusion": "p15_1",
+        "premises": [
+          "p15_0",
+          "not p15_0"
+        ]
+      }
+    },
+    {
+      "actual": "refuted",
+      "expected": "refuted",
+      "group": "fresh_logic",
+      "outcome": "pass",
+      "request": {
+        "conclusion": "p15_1",
+        "premises": [
+          "not p15_1"
+        ]
+      }
+    },
+    {
+      "actual": "entailed",
+      "expected": "entailed",
+      "group": "fresh_logic",
+      "outcome": "pass",
+      "request": {
+        "conclusion": "p16_2",
+        "premises": [
+          "p16_0",
+          "not p16_0 or p16_1",
+          "not p16_1 or p16_2"
+        ]
+      }
+    },
+    {
+      "actual": "underdetermined",
+      "expected": "underdetermined",
+      "group": "fresh_logic",
+      "outcome": "pass",
+      "request": {
+        "conclusion": "p16_0",
+        "premises": [
+          "p16_0 or p16_1"
+        ]
+      }
+    },
+    {
+      "actual": "inconsistent",
+      "expected": "inconsistent",
+      "group": "fresh_logic",
+      "outcome": "pass",
+      "request": {
+        "conclusion": "p16_1",
+        "premises": [
+          "p16_0",
+          "not p16_0"
+        ]
+      }
+    },
+    {
+      "actual": "refuted",
+      "expected": "refuted",
+      "group": "fresh_logic",
+      "outcome": "pass",
+      "request": {
+        "conclusion": "p16_1",
+        "premises": [
+          "not p16_1"
+        ]
+      }
+    },
+    {
+      "actual": "entailed",
+      "expected": "entailed",
+      "group": "fresh_logic",
+      "outcome": "pass",
+      "request": {
+        "conclusion": "p17_2",
+        "premises": [
+          "p17_0",
+          "not p17_0 or p17_1",
+          "not p17_1 or p17_2"
+        ]
+      }
+    },
+    {
+      "actual": "underdetermined",
+      "expected": "underdetermined",
+      "group": "fresh_logic",
+      "outcome": "pass",
+      "request": {
+        "conclusion": "p17_0",
+        "premises": [
+          "p17_0 or p17_1"
+        ]
+      }
+    },
+    {
+      "actual": "inconsistent",
+      "expected": "inconsistent",
+      "group": "fresh_logic",
+      "outcome": "pass",
+      "request": {
+        "conclusion": "p17_1",
+        "premises": [
+          "p17_0",
+          "not p17_0"
+        ]
+      }
+    },
+    {
+      "actual": "refuted",
+      "expected": "refuted",
+      "group": "fresh_logic",
+      "outcome": "pass",
+      "request": {
+        "conclusion": "p17_1",
+        "premises": [
+          "not p17_1"
+        ]
+      }
+    },
+    {
+      "actual": "entailed",
+      "expected": "entailed",
+      "group": "fresh_logic",
+      "outcome": "pass",
+      "request": {
+        "conclusion": "p18_2",
+        "premises": [
+          "p18_0",
+          "not p18_0 or p18_1",
+          "not p18_1 or p18_2"
+        ]
+      }
+    },
+    {
+      "actual": "underdetermined",
+      "expected": "underdetermined",
+      "group": "fresh_logic",
+      "outcome": "pass",
+      "request": {
+        "conclusion": "p18_0",
+        "premises": [
+          "p18_0 or p18_1"
+        ]
+      }
+    },
+    {
+      "actual": "inconsistent",
+      "expected": "inconsistent",
+      "group": "fresh_logic",
+      "outcome": "pass",
+      "request": {
+        "conclusion": "p18_1",
+        "premises": [
+          "p18_0",
+          "not p18_0"
+        ]
+      }
+    },
+    {
+      "actual": "refuted",
+      "expected": "refuted",
+      "group": "fresh_logic",
+      "outcome": "pass",
+      "request": {
+        "conclusion": "p18_1",
+        "premises": [
+          "not p18_1"
+        ]
+      }
+    },
+    {
+      "actual": "entailed",
+      "expected": "entailed",
+      "group": "fresh_logic",
+      "outcome": "pass",
+      "request": {
+        "conclusion": "p19_2",
+        "premises": [
+          "p19_0",
+          "not p19_0 or p19_1",
+          "not p19_1 or p19_2"
+        ]
+      }
+    },
+    {
+      "actual": "underdetermined",
+      "expected": "underdetermined",
+      "group": "fresh_logic",
+      "outcome": "pass",
+      "request": {
+        "conclusion": "p19_0",
+        "premises": [
+          "p19_0 or p19_1"
+        ]
+      }
+    },
+    {
+      "actual": "inconsistent",
+      "expected": "inconsistent",
+      "group": "fresh_logic",
+      "outcome": "pass",
+      "request": {
+        "conclusion": "p19_1",
+        "premises": [
+          "p19_0",
+          "not p19_0"
+        ]
+      }
+    },
+    {
+      "actual": "refuted",
+      "expected": "refuted",
+      "group": "fresh_logic",
+      "outcome": "pass",
+      "request": {
+        "conclusion": "p19_1",
+        "premises": [
+          "not p19_1"
+        ]
+      }
+    },
+    {
+      "actual": "entailed",
+      "expected": "entailed",
+      "group": "fresh_logic",
+      "outcome": "pass",
+      "request": {
+        "conclusion": "p20_2",
+        "premises": [
+          "p20_0",
+          "not p20_0 or p20_1",
+          "not p20_1 or p20_2"
+        ]
+      }
+    },
+    {
+      "actual": "underdetermined",
+      "expected": "underdetermined",
+      "group": "fresh_logic",
+      "outcome": "pass",
+      "request": {
+        "conclusion": "p20_0",
+        "premises": [
+          "p20_0 or p20_1"
+        ]
+      }
+    },
+    {
+      "actual": "inconsistent",
+      "expected": "inconsistent",
+      "group": "fresh_logic",
+      "outcome": "pass",
+      "request": {
+        "conclusion": "p20_1",
+        "premises": [
+          "p20_0",
+          "not p20_0"
+        ]
+      }
+    },
+    {
+      "actual": "refuted",
+      "expected": "refuted",
+      "group": "fresh_logic",
+      "outcome": "pass",
+      "request": {
+        "conclusion": "p20_1",
+        "premises": [
+          "not p20_1"
+        ]
+      }
+    },
+    {
+      "actual": "entailed",
+      "expected": "entailed",
+      "group": "fresh_logic",
+      "outcome": "pass",
+      "request": {
+        "conclusion": "p21_2",
+        "premises": [
+          "p21_0",
+          "not p21_0 or p21_1",
+          "not p21_1 or p21_2"
+        ]
+      }
+    },
+    {
+      "actual": "underdetermined",
+      "expected": "underdetermined",
+      "group": "fresh_logic",
+      "outcome": "pass",
+      "request": {
+        "conclusion": "p21_0",
+        "premises": [
+          "p21_0 or p21_1"
+        ]
+      }
+    },
+    {
+      "actual": "inconsistent",
+      "expected": "inconsistent",
+      "group": "fresh_logic",
+      "outcome": "pass",
+      "request": {
+        "conclusion": "p21_1",
+        "premises": [
+          "p21_0",
+          "not p21_0"
+        ]
+      }
+    },
+    {
+      "actual": "refuted",
+      "expected": "refuted",
+      "group": "fresh_logic",
+      "outcome": "pass",
+      "request": {
+        "conclusion": "p21_1",
+        "premises": [
+          "not p21_1"
+        ]
+      }
+    },
+    {
+      "actual": "entailed",
+      "expected": "entailed",
+      "group": "fresh_logic",
+      "outcome": "pass",
+      "request": {
+        "conclusion": "p22_2",
+        "premises": [
+          "p22_0",
+          "not p22_0 or p22_1",
+          "not p22_1 or p22_2"
+        ]
+      }
+    },
+    {
+      "actual": "underdetermined",
+      "expected": "underdetermined",
+      "group": "fresh_logic",
+      "outcome": "pass",
+      "request": {
+        "conclusion": "p22_0",
+        "premises": [
+          "p22_0 or p22_1"
+        ]
+      }
+    },
+    {
+      "actual": "inconsistent",
+      "expected": "inconsistent",
+      "group": "fresh_logic",
+      "outcome": "pass",
+      "request": {
+        "conclusion": "p22_1",
+        "premises": [
+          "p22_0",
+          "not p22_0"
+        ]
+      }
+    },
+    {
+      "actual": "refuted",
+      "expected": "refuted",
+      "group": "fresh_logic",
+      "outcome": "pass",
+      "request": {
+        "conclusion": "p22_1",
+        "premises": [
+          "not p22_1"
+        ]
+      }
+    },
+    {
+      "actual": "entailed",
+      "expected": "entailed",
+      "group": "fresh_logic",
+      "outcome": "pass",
+      "request": {
+        "conclusion": "p23_2",
+        "premises": [
+          "p23_0",
+          "not p23_0 or p23_1",
+          "not p23_1 or p23_2"
+        ]
+      }
+    },
+    {
+      "actual": "underdetermined",
+      "expected": "underdetermined",
+      "group": "fresh_logic",
+      "outcome": "pass",
+      "request": {
+        "conclusion": "p23_0",
+        "premises": [
+          "p23_0 or p23_1"
+        ]
+      }
+    },
+    {
+      "actual": "inconsistent",
+      "expected": "inconsistent",
+      "group": "fresh_logic",
+      "outcome": "pass",
+      "request": {
+        "conclusion": "p23_1",
+        "premises": [
+          "p23_0",
+          "not p23_0"
+        ]
+      }
+    },
+    {
+      "actual": "refuted",
+      "expected": "refuted",
+      "group": "fresh_logic",
+      "outcome": "pass",
+      "request": {
+        "conclusion": "p23_1",
+        "premises": [
+          "not p23_1"
+        ]
+      }
+    },
+    {
+      "actual": "entailed",
+      "expected": "entailed",
+      "group": "fresh_logic",
+      "outcome": "pass",
+      "request": {
+        "conclusion": "p24_2",
+        "premises": [
+          "p24_0",
+          "not p24_0 or p24_1",
+          "not p24_1 or p24_2"
+        ]
+      }
+    },
+    {
+      "actual": "underdetermined",
+      "expected": "underdetermined",
+      "group": "fresh_logic",
+      "outcome": "pass",
+      "request": {
+        "conclusion": "p24_0",
+        "premises": [
+          "p24_0 or p24_1"
+        ]
+      }
+    },
+    {
+      "actual": "inconsistent",
+      "expected": "inconsistent",
+      "group": "fresh_logic",
+      "outcome": "pass",
+      "request": {
+        "conclusion": "p24_1",
+        "premises": [
+          "p24_0",
+          "not p24_0"
+        ]
+      }
+    },
+    {
+      "actual": "refuted",
+      "expected": "refuted",
+      "group": "fresh_logic",
+      "outcome": "pass",
+      "request": {
+        "conclusion": "p24_1",
+        "premises": [
+          "not p24_1"
+        ]
+      }
+    },
+    {
+      "actual": "entailed",
+      "expected": "entailed",
+      "group": "fresh_logic",
+      "outcome": "pass",
+      "request": {
+        "conclusion": "p25_2",
+        "premises": [
+          "p25_0",
+          "not p25_0 or p25_1",
+          "not p25_1 or p25_2"
+        ]
+      }
+    },
+    {
+      "actual": "underdetermined",
+      "expected": "underdetermined",
+      "group": "fresh_logic",
+      "outcome": "pass",
+      "request": {
+        "conclusion": "p25_0",
+        "premises": [
+          "p25_0 or p25_1"
+        ]
+      }
+    },
+    {
+      "actual": "inconsistent",
+      "expected": "inconsistent",
+      "group": "fresh_logic",
+      "outcome": "pass",
+      "request": {
+        "conclusion": "p25_1",
+        "premises": [
+          "p25_0",
+          "not p25_0"
+        ]
+      }
+    },
+    {
+      "actual": "refuted",
+      "expected": "refuted",
+      "group": "fresh_logic",
+      "outcome": "pass",
+      "request": {
+        "conclusion": "p25_1",
+        "premises": [
+          "not p25_1"
+        ]
+      }
+    },
+    {
+      "actual": "entailed",
+      "expected": "entailed",
+      "group": "fresh_logic",
+      "outcome": "pass",
+      "request": {
+        "conclusion": "p26_2",
+        "premises": [
+          "p26_0",
+          "not p26_0 or p26_1",
+          "not p26_1 or p26_2"
+        ]
+      }
+    },
+    {
+      "actual": "underdetermined",
+      "expected": "underdetermined",
+      "group": "fresh_logic",
+      "outcome": "pass",
+      "request": {
+        "conclusion": "p26_0",
+        "premises": [
+          "p26_0 or p26_1"
+        ]
+      }
+    },
+    {
+      "actual": "inconsistent",
+      "expected": "inconsistent",
+      "group": "fresh_logic",
+      "outcome": "pass",
+      "request": {
+        "conclusion": "p26_1",
+        "premises": [
+          "p26_0",
+          "not p26_0"
+        ]
+      }
+    },
+    {
+      "actual": "refuted",
+      "expected": "refuted",
+      "group": "fresh_logic",
+      "outcome": "pass",
+      "request": {
+        "conclusion": "p26_1",
+        "premises": [
+          "not p26_1"
+        ]
+      }
+    },
+    {
+      "actual": "entailed",
+      "expected": "entailed",
+      "group": "fresh_logic",
+      "outcome": "pass",
+      "request": {
+        "conclusion": "p27_2",
+        "premises": [
+          "p27_0",
+          "not p27_0 or p27_1",
+          "not p27_1 or p27_2"
+        ]
+      }
+    },
+    {
+      "actual": "underdetermined",
+      "expected": "underdetermined",
+      "group": "fresh_logic",
+      "outcome": "pass",
+      "request": {
+        "conclusion": "p27_0",
+        "premises": [
+          "p27_0 or p27_1"
+        ]
+      }
+    },
+    {
+      "actual": "inconsistent",
+      "expected": "inconsistent",
+      "group": "fresh_logic",
+      "outcome": "pass",
+      "request": {
+        "conclusion": "p27_1",
+        "premises": [
+          "p27_0",
+          "not p27_0"
+        ]
+      }
+    },
+    {
+      "actual": "refuted",
+      "expected": "refuted",
+      "group": "fresh_logic",
+      "outcome": "pass",
+      "request": {
+        "conclusion": "p27_1",
+        "premises": [
+          "not p27_1"
+        ]
+      }
+    },
+    {
+      "actual": "entailed",
+      "expected": "entailed",
+      "group": "fresh_logic",
+      "outcome": "pass",
+      "request": {
+        "conclusion": "p28_2",
+        "premises": [
+          "p28_0",
+          "not p28_0 or p28_1",
+          "not p28_1 or p28_2"
+        ]
+      }
+    },
+    {
+      "actual": "underdetermined",
+      "expected": "underdetermined",
+      "group": "fresh_logic",
+      "outcome": "pass",
+      "request": {
+        "conclusion": "p28_0",
+        "premises": [
+          "p28_0 or p28_1"
+        ]
+      }
+    },
+    {
+      "actual": "inconsistent",
+      "expected": "inconsistent",
+      "group": "fresh_logic",
+      "outcome": "pass",
+      "request": {
+        "conclusion": "p28_1",
+        "premises": [
+          "p28_0",
+          "not p28_0"
+        ]
+      }
+    },
+    {
+      "actual": "refuted",
+      "expected": "refuted",
+      "group": "fresh_logic",
+      "outcome": "pass",
+      "request": {
+        "conclusion": "p28_1",
+        "premises": [
+          "not p28_1"
+        ]
+      }
+    },
+    {
+      "actual": "entailed",
+      "expected": "entailed",
+      "group": "fresh_logic",
+      "outcome": "pass",
+      "request": {
+        "conclusion": "p29_2",
+        "premises": [
+          "p29_0",
+          "not p29_0 or p29_1",
+          "not p29_1 or p29_2"
+        ]
+      }
+    },
+    {
+      "actual": "underdetermined",
+      "expected": "underdetermined",
+      "group": "fresh_logic",
+      "outcome": "pass",
+      "request": {
+        "conclusion": "p29_0",
+        "premises": [
+          "p29_0 or p29_1"
+        ]
+      }
+    },
+    {
+      "actual": "inconsistent",
+      "expected": "inconsistent",
+      "group": "fresh_logic",
+      "outcome": "pass",
+      "request": {
+        "conclusion": "p29_1",
+        "premises": [
+          "p29_0",
+          "not p29_0"
+        ]
+      }
+    },
+    {
+      "actual": "refuted",
+      "expected": "refuted",
+      "group": "fresh_logic",
+      "outcome": "pass",
+      "request": {
+        "conclusion": "p29_1",
+        "premises": [
+          "not p29_1"
+        ]
+      }
+    },
+    {
+      "actual": "entailed",
+      "expected": "entailed",
+      "group": "fresh_logic",
+      "outcome": "pass",
+      "request": {
+        "conclusion": "p30_2",
+        "premises": [
+          "p30_0",
+          "not p30_0 or p30_1",
+          "not p30_1 or p30_2"
+        ]
+      }
+    },
+    {
+      "actual": "underdetermined",
+      "expected": "underdetermined",
+      "group": "fresh_logic",
+      "outcome": "pass",
+      "request": {
+        "conclusion": "p30_0",
+        "premises": [
+          "p30_0 or p30_1"
+        ]
+      }
+    },
+    {
+      "actual": "inconsistent",
+      "expected": "inconsistent",
+      "group": "fresh_logic",
+      "outcome": "pass",
+      "request": {
+        "conclusion": "p30_1",
+        "premises": [
+          "p30_0",
+          "not p30_0"
+        ]
+      }
+    },
+    {
+      "actual": "refuted",
+      "expected": "refuted",
+      "group": "fresh_logic",
+      "outcome": "pass",
+      "request": {
+        "conclusion": "p30_1",
+        "premises": [
+          "not p30_1"
+        ]
+      }
+    },
+    {
+      "actual": "entailed",
+      "expected": "entailed",
+      "group": "fresh_logic",
+      "outcome": "pass",
+      "request": {
+        "conclusion": "p31_2",
+        "premises": [
+          "p31_0",
+          "not p31_0 or p31_1",
+          "not p31_1 or p31_2"
+        ]
+      }
+    },
+    {
+      "actual": "underdetermined",
+      "expected": "underdetermined",
+      "group": "fresh_logic",
+      "outcome": "pass",
+      "request": {
+        "conclusion": "p31_0",
+        "premises": [
+          "p31_0 or p31_1"
+        ]
+      }
+    },
+    {
+      "actual": "inconsistent",
+      "expected": "inconsistent",
+      "group": "fresh_logic",
+      "outcome": "pass",
+      "request": {
+        "conclusion": "p31_1",
+        "premises": [
+          "p31_0",
+          "not p31_0"
+        ]
+      }
+    },
+    {
+      "actual": "refuted",
+      "expected": "refuted",
+      "group": "fresh_logic",
+      "outcome": "pass",
+      "request": {
+        "conclusion": "p31_1",
+        "premises": [
+          "not p31_1"
+        ]
+      }
+    },
+    {
+      "actual": "entailed",
+      "expected": "entailed",
+      "group": "fresh_logic",
+      "outcome": "pass",
+      "request": {
+        "conclusion": "p32_2",
+        "premises": [
+          "p32_0",
+          "not p32_0 or p32_1",
+          "not p32_1 or p32_2"
+        ]
+      }
+    },
+    {
+      "actual": "underdetermined",
+      "expected": "underdetermined",
+      "group": "fresh_logic",
+      "outcome": "pass",
+      "request": {
+        "conclusion": "p32_0",
+        "premises": [
+          "p32_0 or p32_1"
+        ]
+      }
+    },
+    {
+      "actual": "inconsistent",
+      "expected": "inconsistent",
+      "group": "fresh_logic",
+      "outcome": "pass",
+      "request": {
+        "conclusion": "p32_1",
+        "premises": [
+          "p32_0",
+          "not p32_0"
+        ]
+      }
+    },
+    {
+      "actual": "refuted",
+      "expected": "refuted",
+      "group": "fresh_logic",
+      "outcome": "pass",
+      "request": {
+        "conclusion": "p32_1",
+        "premises": [
+          "not p32_1"
+        ]
+      }
+    },
+    {
+      "actual": "entailed",
+      "expected": "entailed",
+      "group": "fresh_logic",
+      "outcome": "pass",
+      "request": {
+        "conclusion": "p33_2",
+        "premises": [
+          "p33_0",
+          "not p33_0 or p33_1",
+          "not p33_1 or p33_2"
+        ]
+      }
+    },
+    {
+      "actual": "underdetermined",
+      "expected": "underdetermined",
+      "group": "fresh_logic",
+      "outcome": "pass",
+      "request": {
+        "conclusion": "p33_0",
+        "premises": [
+          "p33_0 or p33_1"
+        ]
+      }
+    },
+    {
+      "actual": "inconsistent",
+      "expected": "inconsistent",
+      "group": "fresh_logic",
+      "outcome": "pass",
+      "request": {
+        "conclusion": "p33_1",
+        "premises": [
+          "p33_0",
+          "not p33_0"
+        ]
+      }
+    },
+    {
+      "actual": "refuted",
+      "expected": "refuted",
+      "group": "fresh_logic",
+      "outcome": "pass",
+      "request": {
+        "conclusion": "p33_1",
+        "premises": [
+          "not p33_1"
+        ]
+      }
+    },
+    {
+      "actual": "entailed",
+      "expected": "entailed",
+      "group": "fresh_logic",
+      "outcome": "pass",
+      "request": {
+        "conclusion": "p34_2",
+        "premises": [
+          "p34_0",
+          "not p34_0 or p34_1",
+          "not p34_1 or p34_2"
+        ]
+      }
+    },
+    {
+      "actual": "underdetermined",
+      "expected": "underdetermined",
+      "group": "fresh_logic",
+      "outcome": "pass",
+      "request": {
+        "conclusion": "p34_0",
+        "premises": [
+          "p34_0 or p34_1"
+        ]
+      }
+    },
+    {
+      "actual": "inconsistent",
+      "expected": "inconsistent",
+      "group": "fresh_logic",
+      "outcome": "pass",
+      "request": {
+        "conclusion": "p34_1",
+        "premises": [
+          "p34_0",
+          "not p34_0"
+        ]
+      }
+    },
+    {
+      "actual": "refuted",
+      "expected": "refuted",
+      "group": "fresh_logic",
+      "outcome": "pass",
+      "request": {
+        "conclusion": "p34_1",
+        "premises": [
+          "not p34_1"
+        ]
+      }
+    },
+    {
+      "actual": "entailed",
+      "expected": "entailed",
+      "group": "fresh_logic",
+      "outcome": "pass",
+      "request": {
+        "conclusion": "p35_2",
+        "premises": [
+          "p35_0",
+          "not p35_0 or p35_1",
+          "not p35_1 or p35_2"
+        ]
+      }
+    },
+    {
+      "actual": "underdetermined",
+      "expected": "underdetermined",
+      "group": "fresh_logic",
+      "outcome": "pass",
+      "request": {
+        "conclusion": "p35_0",
+        "premises": [
+          "p35_0 or p35_1"
+        ]
+      }
+    },
+    {
+      "actual": "inconsistent",
+      "expected": "inconsistent",
+      "group": "fresh_logic",
+      "outcome": "pass",
+      "request": {
+        "conclusion": "p35_1",
+        "premises": [
+          "p35_0",
+          "not p35_0"
+        ]
+      }
+    },
+    {
+      "actual": "refuted",
+      "expected": "refuted",
+      "group": "fresh_logic",
+      "outcome": "pass",
+      "request": {
+        "conclusion": "p35_1",
+        "premises": [
+          "not p35_1"
+        ]
+      }
+    },
+    {
+      "actual": "entailed",
+      "expected": "entailed",
+      "group": "fresh_logic",
+      "outcome": "pass",
+      "request": {
+        "conclusion": "p36_2",
+        "premises": [
+          "p36_0",
+          "not p36_0 or p36_1",
+          "not p36_1 or p36_2"
+        ]
+      }
+    },
+    {
+      "actual": "underdetermined",
+      "expected": "underdetermined",
+      "group": "fresh_logic",
+      "outcome": "pass",
+      "request": {
+        "conclusion": "p36_0",
+        "premises": [
+          "p36_0 or p36_1"
+        ]
+      }
+    },
+    {
+      "actual": "inconsistent",
+      "expected": "inconsistent",
+      "group": "fresh_logic",
+      "outcome": "pass",
+      "request": {
+        "conclusion": "p36_1",
+        "premises": [
+          "p36_0",
+          "not p36_0"
+        ]
+      }
+    },
+    {
+      "actual": "refuted",
+      "expected": "refuted",
+      "group": "fresh_logic",
+      "outcome": "pass",
+      "request": {
+        "conclusion": "p36_1",
+        "premises": [
+          "not p36_1"
+        ]
+      }
+    },
+    {
+      "actual": "entailed",
+      "expected": "entailed",
+      "group": "fresh_logic",
+      "outcome": "pass",
+      "request": {
+        "conclusion": "p37_2",
+        "premises": [
+          "p37_0",
+          "not p37_0 or p37_1",
+          "not p37_1 or p37_2"
+        ]
+      }
+    },
+    {
+      "actual": "underdetermined",
+      "expected": "underdetermined",
+      "group": "fresh_logic",
+      "outcome": "pass",
+      "request": {
+        "conclusion": "p37_0",
+        "premises": [
+          "p37_0 or p37_1"
+        ]
+      }
+    },
+    {
+      "actual": "inconsistent",
+      "expected": "inconsistent",
+      "group": "fresh_logic",
+      "outcome": "pass",
+      "request": {
+        "conclusion": "p37_1",
+        "premises": [
+          "p37_0",
+          "not p37_0"
+        ]
+      }
+    },
+    {
+      "actual": "refuted",
+      "expected": "refuted",
+      "group": "fresh_logic",
+      "outcome": "pass",
+      "request": {
+        "conclusion": "p37_1",
+        "premises": [
+          "not p37_1"
+        ]
+      }
+    },
+    {
+      "actual": "entailed",
+      "expected": "entailed",
+      "group": "fresh_logic",
+      "outcome": "pass",
+      "request": {
+        "conclusion": "p38_2",
+        "premises": [
+          "p38_0",
+          "not p38_0 or p38_1",
+          "not p38_1 or p38_2"
+        ]
+      }
+    },
+    {
+      "actual": "underdetermined",
+      "expected": "underdetermined",
+      "group": "fresh_logic",
+      "outcome": "pass",
+      "request": {
+        "conclusion": "p38_0",
+        "premises": [
+          "p38_0 or p38_1"
+        ]
+      }
+    },
+    {
+      "actual": "inconsistent",
+      "expected": "inconsistent",
+      "group": "fresh_logic",
+      "outcome": "pass",
+      "request": {
+        "conclusion": "p38_1",
+        "premises": [
+          "p38_0",
+          "not p38_0"
+        ]
+      }
+    },
+    {
+      "actual": "refuted",
+      "expected": "refuted",
+      "group": "fresh_logic",
+      "outcome": "pass",
+      "request": {
+        "conclusion": "p38_1",
+        "premises": [
+          "not p38_1"
+        ]
+      }
+    },
+    {
+      "actual": "entailed",
+      "expected": "entailed",
+      "group": "fresh_logic",
+      "outcome": "pass",
+      "request": {
+        "conclusion": "p39_2",
+        "premises": [
+          "p39_0",
+          "not p39_0 or p39_1",
+          "not p39_1 or p39_2"
+        ]
+      }
+    },
+    {
+      "actual": "underdetermined",
+      "expected": "underdetermined",
+      "group": "fresh_logic",
+      "outcome": "pass",
+      "request": {
+        "conclusion": "p39_0",
+        "premises": [
+          "p39_0 or p39_1"
+        ]
+      }
+    },
+    {
+      "actual": "inconsistent",
+      "expected": "inconsistent",
+      "group": "fresh_logic",
+      "outcome": "pass",
+      "request": {
+        "conclusion": "p39_1",
+        "premises": [
+          "p39_0",
+          "not p39_0"
+        ]
+      }
+    },
+    {
+      "actual": "refuted",
+      "expected": "refuted",
+      "group": "fresh_logic",
+      "outcome": "pass",
+      "request": {
+        "conclusion": "p39_1",
+        "premises": [
+          "not p39_1"
+        ]
+      }
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "group": "fresh_evidence",
+      "outcome": "pass",
+      "request": {
+        "case": 0,
+        "stage": "initial"
+      }
+    },
+    {
+      "actual": null,
+      "expected": null,
+      "group": "fresh_evidence",
+      "outcome": "pass",
+      "request": {
+        "case": 0,
+        "stage": "indirect conflict"
+      }
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "group": "fresh_evidence",
+      "outcome": "pass",
+      "request": {
+        "case": 0,
+        "stage": "retract conflict"
+      }
+    },
+    {
+      "actual": null,
+      "expected": null,
+      "group": "fresh_evidence",
+      "outcome": "pass",
+      "request": {
+        "case": 0,
+        "stage": "retract link"
+      }
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "group": "fresh_evidence",
+      "outcome": "pass",
+      "request": {
+        "case": 1,
+        "stage": "initial"
+      }
+    },
+    {
+      "actual": null,
+      "expected": null,
+      "group": "fresh_evidence",
+      "outcome": "pass",
+      "request": {
+        "case": 1,
+        "stage": "indirect conflict"
+      }
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "group": "fresh_evidence",
+      "outcome": "pass",
+      "request": {
+        "case": 1,
+        "stage": "retract conflict"
+      }
+    },
+    {
+      "actual": null,
+      "expected": null,
+      "group": "fresh_evidence",
+      "outcome": "pass",
+      "request": {
+        "case": 1,
+        "stage": "retract link"
+      }
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "group": "fresh_evidence",
+      "outcome": "pass",
+      "request": {
+        "case": 2,
+        "stage": "initial"
+      }
+    },
+    {
+      "actual": null,
+      "expected": null,
+      "group": "fresh_evidence",
+      "outcome": "pass",
+      "request": {
+        "case": 2,
+        "stage": "indirect conflict"
+      }
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "group": "fresh_evidence",
+      "outcome": "pass",
+      "request": {
+        "case": 2,
+        "stage": "retract conflict"
+      }
+    },
+    {
+      "actual": null,
+      "expected": null,
+      "group": "fresh_evidence",
+      "outcome": "pass",
+      "request": {
+        "case": 2,
+        "stage": "retract link"
+      }
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "group": "fresh_evidence",
+      "outcome": "pass",
+      "request": {
+        "case": 3,
+        "stage": "initial"
+      }
+    },
+    {
+      "actual": null,
+      "expected": null,
+      "group": "fresh_evidence",
+      "outcome": "pass",
+      "request": {
+        "case": 3,
+        "stage": "indirect conflict"
+      }
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "group": "fresh_evidence",
+      "outcome": "pass",
+      "request": {
+        "case": 3,
+        "stage": "retract conflict"
+      }
+    },
+    {
+      "actual": null,
+      "expected": null,
+      "group": "fresh_evidence",
+      "outcome": "pass",
+      "request": {
+        "case": 3,
+        "stage": "retract link"
+      }
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "group": "fresh_evidence",
+      "outcome": "pass",
+      "request": {
+        "case": 4,
+        "stage": "initial"
+      }
+    },
+    {
+      "actual": null,
+      "expected": null,
+      "group": "fresh_evidence",
+      "outcome": "pass",
+      "request": {
+        "case": 4,
+        "stage": "indirect conflict"
+      }
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "group": "fresh_evidence",
+      "outcome": "pass",
+      "request": {
+        "case": 4,
+        "stage": "retract conflict"
+      }
+    },
+    {
+      "actual": null,
+      "expected": null,
+      "group": "fresh_evidence",
+      "outcome": "pass",
+      "request": {
+        "case": 4,
+        "stage": "retract link"
+      }
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "group": "fresh_evidence",
+      "outcome": "pass",
+      "request": {
+        "case": 5,
+        "stage": "initial"
+      }
+    },
+    {
+      "actual": null,
+      "expected": null,
+      "group": "fresh_evidence",
+      "outcome": "pass",
+      "request": {
+        "case": 5,
+        "stage": "indirect conflict"
+      }
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "group": "fresh_evidence",
+      "outcome": "pass",
+      "request": {
+        "case": 5,
+        "stage": "retract conflict"
+      }
+    },
+    {
+      "actual": null,
+      "expected": null,
+      "group": "fresh_evidence",
+      "outcome": "pass",
+      "request": {
+        "case": 5,
+        "stage": "retract link"
+      }
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "group": "fresh_evidence",
+      "outcome": "pass",
+      "request": {
+        "case": 6,
+        "stage": "initial"
+      }
+    },
+    {
+      "actual": null,
+      "expected": null,
+      "group": "fresh_evidence",
+      "outcome": "pass",
+      "request": {
+        "case": 6,
+        "stage": "indirect conflict"
+      }
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "group": "fresh_evidence",
+      "outcome": "pass",
+      "request": {
+        "case": 6,
+        "stage": "retract conflict"
+      }
+    },
+    {
+      "actual": null,
+      "expected": null,
+      "group": "fresh_evidence",
+      "outcome": "pass",
+      "request": {
+        "case": 6,
+        "stage": "retract link"
+      }
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "group": "fresh_evidence",
+      "outcome": "pass",
+      "request": {
+        "case": 7,
+        "stage": "initial"
+      }
+    },
+    {
+      "actual": null,
+      "expected": null,
+      "group": "fresh_evidence",
+      "outcome": "pass",
+      "request": {
+        "case": 7,
+        "stage": "indirect conflict"
+      }
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "group": "fresh_evidence",
+      "outcome": "pass",
+      "request": {
+        "case": 7,
+        "stage": "retract conflict"
+      }
+    },
+    {
+      "actual": null,
+      "expected": null,
+      "group": "fresh_evidence",
+      "outcome": "pass",
+      "request": {
+        "case": 7,
+        "stage": "retract link"
+      }
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "group": "fresh_evidence",
+      "outcome": "pass",
+      "request": {
+        "case": 8,
+        "stage": "initial"
+      }
+    },
+    {
+      "actual": null,
+      "expected": null,
+      "group": "fresh_evidence",
+      "outcome": "pass",
+      "request": {
+        "case": 8,
+        "stage": "indirect conflict"
+      }
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "group": "fresh_evidence",
+      "outcome": "pass",
+      "request": {
+        "case": 8,
+        "stage": "retract conflict"
+      }
+    },
+    {
+      "actual": null,
+      "expected": null,
+      "group": "fresh_evidence",
+      "outcome": "pass",
+      "request": {
+        "case": 8,
+        "stage": "retract link"
+      }
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "group": "fresh_evidence",
+      "outcome": "pass",
+      "request": {
+        "case": 9,
+        "stage": "initial"
+      }
+    },
+    {
+      "actual": null,
+      "expected": null,
+      "group": "fresh_evidence",
+      "outcome": "pass",
+      "request": {
+        "case": 9,
+        "stage": "indirect conflict"
+      }
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "group": "fresh_evidence",
+      "outcome": "pass",
+      "request": {
+        "case": 9,
+        "stage": "retract conflict"
+      }
+    },
+    {
+      "actual": null,
+      "expected": null,
+      "group": "fresh_evidence",
+      "outcome": "pass",
+      "request": {
+        "case": 9,
+        "stage": "retract link"
+      }
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "group": "fresh_evidence",
+      "outcome": "pass",
+      "request": {
+        "case": 10,
+        "stage": "initial"
+      }
+    },
+    {
+      "actual": null,
+      "expected": null,
+      "group": "fresh_evidence",
+      "outcome": "pass",
+      "request": {
+        "case": 10,
+        "stage": "indirect conflict"
+      }
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "group": "fresh_evidence",
+      "outcome": "pass",
+      "request": {
+        "case": 10,
+        "stage": "retract conflict"
+      }
+    },
+    {
+      "actual": null,
+      "expected": null,
+      "group": "fresh_evidence",
+      "outcome": "pass",
+      "request": {
+        "case": 10,
+        "stage": "retract link"
+      }
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "group": "fresh_evidence",
+      "outcome": "pass",
+      "request": {
+        "case": 11,
+        "stage": "initial"
+      }
+    },
+    {
+      "actual": null,
+      "expected": null,
+      "group": "fresh_evidence",
+      "outcome": "pass",
+      "request": {
+        "case": 11,
+        "stage": "indirect conflict"
+      }
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "group": "fresh_evidence",
+      "outcome": "pass",
+      "request": {
+        "case": 11,
+        "stage": "retract conflict"
+      }
+    },
+    {
+      "actual": null,
+      "expected": null,
+      "group": "fresh_evidence",
+      "outcome": "pass",
+      "request": {
+        "case": 11,
+        "stage": "retract link"
+      }
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "group": "fresh_evidence",
+      "outcome": "pass",
+      "request": {
+        "case": 12,
+        "stage": "initial"
+      }
+    },
+    {
+      "actual": null,
+      "expected": null,
+      "group": "fresh_evidence",
+      "outcome": "pass",
+      "request": {
+        "case": 12,
+        "stage": "indirect conflict"
+      }
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "group": "fresh_evidence",
+      "outcome": "pass",
+      "request": {
+        "case": 12,
+        "stage": "retract conflict"
+      }
+    },
+    {
+      "actual": null,
+      "expected": null,
+      "group": "fresh_evidence",
+      "outcome": "pass",
+      "request": {
+        "case": 12,
+        "stage": "retract link"
+      }
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "group": "fresh_evidence",
+      "outcome": "pass",
+      "request": {
+        "case": 13,
+        "stage": "initial"
+      }
+    },
+    {
+      "actual": null,
+      "expected": null,
+      "group": "fresh_evidence",
+      "outcome": "pass",
+      "request": {
+        "case": 13,
+        "stage": "indirect conflict"
+      }
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "group": "fresh_evidence",
+      "outcome": "pass",
+      "request": {
+        "case": 13,
+        "stage": "retract conflict"
+      }
+    },
+    {
+      "actual": null,
+      "expected": null,
+      "group": "fresh_evidence",
+      "outcome": "pass",
+      "request": {
+        "case": 13,
+        "stage": "retract link"
+      }
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "group": "fresh_evidence",
+      "outcome": "pass",
+      "request": {
+        "case": 14,
+        "stage": "initial"
+      }
+    },
+    {
+      "actual": null,
+      "expected": null,
+      "group": "fresh_evidence",
+      "outcome": "pass",
+      "request": {
+        "case": 14,
+        "stage": "indirect conflict"
+      }
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "group": "fresh_evidence",
+      "outcome": "pass",
+      "request": {
+        "case": 14,
+        "stage": "retract conflict"
+      }
+    },
+    {
+      "actual": null,
+      "expected": null,
+      "group": "fresh_evidence",
+      "outcome": "pass",
+      "request": {
+        "case": 14,
+        "stage": "retract link"
+      }
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "group": "fresh_evidence",
+      "outcome": "pass",
+      "request": {
+        "case": 15,
+        "stage": "initial"
+      }
+    },
+    {
+      "actual": null,
+      "expected": null,
+      "group": "fresh_evidence",
+      "outcome": "pass",
+      "request": {
+        "case": 15,
+        "stage": "indirect conflict"
+      }
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "group": "fresh_evidence",
+      "outcome": "pass",
+      "request": {
+        "case": 15,
+        "stage": "retract conflict"
+      }
+    },
+    {
+      "actual": null,
+      "expected": null,
+      "group": "fresh_evidence",
+      "outcome": "pass",
+      "request": {
+        "case": 15,
+        "stage": "retract link"
+      }
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "group": "fresh_evidence",
+      "outcome": "pass",
+      "request": {
+        "case": 16,
+        "stage": "initial"
+      }
+    },
+    {
+      "actual": null,
+      "expected": null,
+      "group": "fresh_evidence",
+      "outcome": "pass",
+      "request": {
+        "case": 16,
+        "stage": "indirect conflict"
+      }
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "group": "fresh_evidence",
+      "outcome": "pass",
+      "request": {
+        "case": 16,
+        "stage": "retract conflict"
+      }
+    },
+    {
+      "actual": null,
+      "expected": null,
+      "group": "fresh_evidence",
+      "outcome": "pass",
+      "request": {
+        "case": 16,
+        "stage": "retract link"
+      }
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "group": "fresh_evidence",
+      "outcome": "pass",
+      "request": {
+        "case": 17,
+        "stage": "initial"
+      }
+    },
+    {
+      "actual": null,
+      "expected": null,
+      "group": "fresh_evidence",
+      "outcome": "pass",
+      "request": {
+        "case": 17,
+        "stage": "indirect conflict"
+      }
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "group": "fresh_evidence",
+      "outcome": "pass",
+      "request": {
+        "case": 17,
+        "stage": "retract conflict"
+      }
+    },
+    {
+      "actual": null,
+      "expected": null,
+      "group": "fresh_evidence",
+      "outcome": "pass",
+      "request": {
+        "case": 17,
+        "stage": "retract link"
+      }
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "group": "fresh_evidence",
+      "outcome": "pass",
+      "request": {
+        "case": 18,
+        "stage": "initial"
+      }
+    },
+    {
+      "actual": null,
+      "expected": null,
+      "group": "fresh_evidence",
+      "outcome": "pass",
+      "request": {
+        "case": 18,
+        "stage": "indirect conflict"
+      }
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "group": "fresh_evidence",
+      "outcome": "pass",
+      "request": {
+        "case": 18,
+        "stage": "retract conflict"
+      }
+    },
+    {
+      "actual": null,
+      "expected": null,
+      "group": "fresh_evidence",
+      "outcome": "pass",
+      "request": {
+        "case": 18,
+        "stage": "retract link"
+      }
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "group": "fresh_evidence",
+      "outcome": "pass",
+      "request": {
+        "case": 19,
+        "stage": "initial"
+      }
+    },
+    {
+      "actual": null,
+      "expected": null,
+      "group": "fresh_evidence",
+      "outcome": "pass",
+      "request": {
+        "case": 19,
+        "stage": "indirect conflict"
+      }
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "group": "fresh_evidence",
+      "outcome": "pass",
+      "request": {
+        "case": 19,
+        "stage": "retract conflict"
+      }
+    },
+    {
+      "actual": null,
+      "expected": null,
+      "group": "fresh_evidence",
+      "outcome": "pass",
+      "request": {
+        "case": 19,
+        "stage": "retract link"
+      }
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "group": "fresh_evidence",
+      "outcome": "pass",
+      "request": {
+        "case": 20,
+        "stage": "initial"
+      }
+    },
+    {
+      "actual": null,
+      "expected": null,
+      "group": "fresh_evidence",
+      "outcome": "pass",
+      "request": {
+        "case": 20,
+        "stage": "indirect conflict"
+      }
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "group": "fresh_evidence",
+      "outcome": "pass",
+      "request": {
+        "case": 20,
+        "stage": "retract conflict"
+      }
+    },
+    {
+      "actual": null,
+      "expected": null,
+      "group": "fresh_evidence",
+      "outcome": "pass",
+      "request": {
+        "case": 20,
+        "stage": "retract link"
+      }
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "group": "fresh_evidence",
+      "outcome": "pass",
+      "request": {
+        "case": 21,
+        "stage": "initial"
+      }
+    },
+    {
+      "actual": null,
+      "expected": null,
+      "group": "fresh_evidence",
+      "outcome": "pass",
+      "request": {
+        "case": 21,
+        "stage": "indirect conflict"
+      }
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "group": "fresh_evidence",
+      "outcome": "pass",
+      "request": {
+        "case": 21,
+        "stage": "retract conflict"
+      }
+    },
+    {
+      "actual": null,
+      "expected": null,
+      "group": "fresh_evidence",
+      "outcome": "pass",
+      "request": {
+        "case": 21,
+        "stage": "retract link"
+      }
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "group": "fresh_evidence",
+      "outcome": "pass",
+      "request": {
+        "case": 22,
+        "stage": "initial"
+      }
+    },
+    {
+      "actual": null,
+      "expected": null,
+      "group": "fresh_evidence",
+      "outcome": "pass",
+      "request": {
+        "case": 22,
+        "stage": "indirect conflict"
+      }
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "group": "fresh_evidence",
+      "outcome": "pass",
+      "request": {
+        "case": 22,
+        "stage": "retract conflict"
+      }
+    },
+    {
+      "actual": null,
+      "expected": null,
+      "group": "fresh_evidence",
+      "outcome": "pass",
+      "request": {
+        "case": 22,
+        "stage": "retract link"
+      }
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "group": "fresh_evidence",
+      "outcome": "pass",
+      "request": {
+        "case": 23,
+        "stage": "initial"
+      }
+    },
+    {
+      "actual": null,
+      "expected": null,
+      "group": "fresh_evidence",
+      "outcome": "pass",
+      "request": {
+        "case": 23,
+        "stage": "indirect conflict"
+      }
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "group": "fresh_evidence",
+      "outcome": "pass",
+      "request": {
+        "case": 23,
+        "stage": "retract conflict"
+      }
+    },
+    {
+      "actual": null,
+      "expected": null,
+      "group": "fresh_evidence",
+      "outcome": "pass",
+      "request": {
+        "case": 23,
+        "stage": "retract link"
+      }
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "group": "fresh_evidence",
+      "outcome": "pass",
+      "request": {
+        "case": 24,
+        "stage": "initial"
+      }
+    },
+    {
+      "actual": null,
+      "expected": null,
+      "group": "fresh_evidence",
+      "outcome": "pass",
+      "request": {
+        "case": 24,
+        "stage": "indirect conflict"
+      }
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "group": "fresh_evidence",
+      "outcome": "pass",
+      "request": {
+        "case": 24,
+        "stage": "retract conflict"
+      }
+    },
+    {
+      "actual": null,
+      "expected": null,
+      "group": "fresh_evidence",
+      "outcome": "pass",
+      "request": {
+        "case": 24,
+        "stage": "retract link"
+      }
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "group": "fresh_evidence",
+      "outcome": "pass",
+      "request": {
+        "case": 25,
+        "stage": "initial"
+      }
+    },
+    {
+      "actual": null,
+      "expected": null,
+      "group": "fresh_evidence",
+      "outcome": "pass",
+      "request": {
+        "case": 25,
+        "stage": "indirect conflict"
+      }
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "group": "fresh_evidence",
+      "outcome": "pass",
+      "request": {
+        "case": 25,
+        "stage": "retract conflict"
+      }
+    },
+    {
+      "actual": null,
+      "expected": null,
+      "group": "fresh_evidence",
+      "outcome": "pass",
+      "request": {
+        "case": 25,
+        "stage": "retract link"
+      }
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "group": "fresh_evidence",
+      "outcome": "pass",
+      "request": {
+        "case": 26,
+        "stage": "initial"
+      }
+    },
+    {
+      "actual": null,
+      "expected": null,
+      "group": "fresh_evidence",
+      "outcome": "pass",
+      "request": {
+        "case": 26,
+        "stage": "indirect conflict"
+      }
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "group": "fresh_evidence",
+      "outcome": "pass",
+      "request": {
+        "case": 26,
+        "stage": "retract conflict"
+      }
+    },
+    {
+      "actual": null,
+      "expected": null,
+      "group": "fresh_evidence",
+      "outcome": "pass",
+      "request": {
+        "case": 26,
+        "stage": "retract link"
+      }
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "group": "fresh_evidence",
+      "outcome": "pass",
+      "request": {
+        "case": 27,
+        "stage": "initial"
+      }
+    },
+    {
+      "actual": null,
+      "expected": null,
+      "group": "fresh_evidence",
+      "outcome": "pass",
+      "request": {
+        "case": 27,
+        "stage": "indirect conflict"
+      }
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "group": "fresh_evidence",
+      "outcome": "pass",
+      "request": {
+        "case": 27,
+        "stage": "retract conflict"
+      }
+    },
+    {
+      "actual": null,
+      "expected": null,
+      "group": "fresh_evidence",
+      "outcome": "pass",
+      "request": {
+        "case": 27,
+        "stage": "retract link"
+      }
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "group": "fresh_evidence",
+      "outcome": "pass",
+      "request": {
+        "case": 28,
+        "stage": "initial"
+      }
+    },
+    {
+      "actual": null,
+      "expected": null,
+      "group": "fresh_evidence",
+      "outcome": "pass",
+      "request": {
+        "case": 28,
+        "stage": "indirect conflict"
+      }
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "group": "fresh_evidence",
+      "outcome": "pass",
+      "request": {
+        "case": 28,
+        "stage": "retract conflict"
+      }
+    },
+    {
+      "actual": null,
+      "expected": null,
+      "group": "fresh_evidence",
+      "outcome": "pass",
+      "request": {
+        "case": 28,
+        "stage": "retract link"
+      }
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "group": "fresh_evidence",
+      "outcome": "pass",
+      "request": {
+        "case": 29,
+        "stage": "initial"
+      }
+    },
+    {
+      "actual": null,
+      "expected": null,
+      "group": "fresh_evidence",
+      "outcome": "pass",
+      "request": {
+        "case": 29,
+        "stage": "indirect conflict"
+      }
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "group": "fresh_evidence",
+      "outcome": "pass",
+      "request": {
+        "case": 29,
+        "stage": "retract conflict"
+      }
+    },
+    {
+      "actual": null,
+      "expected": null,
+      "group": "fresh_evidence",
+      "outcome": "pass",
+      "request": {
+        "case": 29,
+        "stage": "retract link"
+      }
+    },
+    {
+      "actual": [
+        "doc0"
+      ],
+      "expected": [
+        "doc0"
+      ],
+      "group": "fresh_retrieval",
+      "outcome": "pass",
+      "request": "object0: material0"
+    },
+    {
+      "actual": "unknown",
+      "expected": "unknown",
+      "group": "fresh_retrieval",
+      "outcome": "pass",
+      "request": "object0: absent0"
+    },
+    {
+      "actual": [
+        "doc1"
+      ],
+      "expected": [
+        "doc1"
+      ],
+      "group": "fresh_retrieval",
+      "outcome": "pass",
+      "request": "object1: material1"
+    },
+    {
+      "actual": "unknown",
+      "expected": "unknown",
+      "group": "fresh_retrieval",
+      "outcome": "pass",
+      "request": "object1: absent1"
+    },
+    {
+      "actual": [
+        "doc2"
+      ],
+      "expected": [
+        "doc2"
+      ],
+      "group": "fresh_retrieval",
+      "outcome": "pass",
+      "request": "object2: material2"
+    },
+    {
+      "actual": "unknown",
+      "expected": "unknown",
+      "group": "fresh_retrieval",
+      "outcome": "pass",
+      "request": "object2: absent2"
+    },
+    {
+      "actual": [
+        "doc3"
+      ],
+      "expected": [
+        "doc3"
+      ],
+      "group": "fresh_retrieval",
+      "outcome": "pass",
+      "request": "object3: material3"
+    },
+    {
+      "actual": "unknown",
+      "expected": "unknown",
+      "group": "fresh_retrieval",
+      "outcome": "pass",
+      "request": "object3: absent3"
+    },
+    {
+      "actual": [
+        "doc4"
+      ],
+      "expected": [
+        "doc4"
+      ],
+      "group": "fresh_retrieval",
+      "outcome": "pass",
+      "request": "object4: material4"
+    },
+    {
+      "actual": "unknown",
+      "expected": "unknown",
+      "group": "fresh_retrieval",
+      "outcome": "pass",
+      "request": "object4: absent4"
+    },
+    {
+      "actual": [
+        "doc5"
+      ],
+      "expected": [
+        "doc5"
+      ],
+      "group": "fresh_retrieval",
+      "outcome": "pass",
+      "request": "object5: material5"
+    },
+    {
+      "actual": "unknown",
+      "expected": "unknown",
+      "group": "fresh_retrieval",
+      "outcome": "pass",
+      "request": "object5: absent5"
+    },
+    {
+      "actual": [
+        "doc6"
+      ],
+      "expected": [
+        "doc6"
+      ],
+      "group": "fresh_retrieval",
+      "outcome": "pass",
+      "request": "object6: material6"
+    },
+    {
+      "actual": "unknown",
+      "expected": "unknown",
+      "group": "fresh_retrieval",
+      "outcome": "pass",
+      "request": "object6: absent6"
+    },
+    {
+      "actual": [
+        "doc7"
+      ],
+      "expected": [
+        "doc7"
+      ],
+      "group": "fresh_retrieval",
+      "outcome": "pass",
+      "request": "object7: material7"
+    },
+    {
+      "actual": "unknown",
+      "expected": "unknown",
+      "group": "fresh_retrieval",
+      "outcome": "pass",
+      "request": "object7: absent7"
+    },
+    {
+      "actual": [
+        "doc8"
+      ],
+      "expected": [
+        "doc8"
+      ],
+      "group": "fresh_retrieval",
+      "outcome": "pass",
+      "request": "object8: material8"
+    },
+    {
+      "actual": "unknown",
+      "expected": "unknown",
+      "group": "fresh_retrieval",
+      "outcome": "pass",
+      "request": "object8: absent8"
+    },
+    {
+      "actual": [
+        "doc9"
+      ],
+      "expected": [
+        "doc9"
+      ],
+      "group": "fresh_retrieval",
+      "outcome": "pass",
+      "request": "object9: material9"
+    },
+    {
+      "actual": "unknown",
+      "expected": "unknown",
+      "group": "fresh_retrieval",
+      "outcome": "pass",
+      "request": "object9: absent9"
+    },
+    {
+      "actual": [
+        "doc10"
+      ],
+      "expected": [
+        "doc10"
+      ],
+      "group": "fresh_retrieval",
+      "outcome": "pass",
+      "request": "object10: material10"
+    },
+    {
+      "actual": "unknown",
+      "expected": "unknown",
+      "group": "fresh_retrieval",
+      "outcome": "pass",
+      "request": "object10: absent10"
+    },
+    {
+      "actual": [
+        "doc11"
+      ],
+      "expected": [
+        "doc11"
+      ],
+      "group": "fresh_retrieval",
+      "outcome": "pass",
+      "request": "object11: material11"
+    },
+    {
+      "actual": "unknown",
+      "expected": "unknown",
+      "group": "fresh_retrieval",
+      "outcome": "pass",
+      "request": "object11: absent11"
+    },
+    {
+      "actual": [
+        "doc12"
+      ],
+      "expected": [
+        "doc12"
+      ],
+      "group": "fresh_retrieval",
+      "outcome": "pass",
+      "request": "object12: material12"
+    },
+    {
+      "actual": "unknown",
+      "expected": "unknown",
+      "group": "fresh_retrieval",
+      "outcome": "pass",
+      "request": "object12: absent12"
+    },
+    {
+      "actual": [
+        "doc13"
+      ],
+      "expected": [
+        "doc13"
+      ],
+      "group": "fresh_retrieval",
+      "outcome": "pass",
+      "request": "object13: material13"
+    },
+    {
+      "actual": "unknown",
+      "expected": "unknown",
+      "group": "fresh_retrieval",
+      "outcome": "pass",
+      "request": "object13: absent13"
+    },
+    {
+      "actual": [
+        "doc14"
+      ],
+      "expected": [
+        "doc14"
+      ],
+      "group": "fresh_retrieval",
+      "outcome": "pass",
+      "request": "object14: material14"
+    },
+    {
+      "actual": "unknown",
+      "expected": "unknown",
+      "group": "fresh_retrieval",
+      "outcome": "pass",
+      "request": "object14: absent14"
+    },
+    {
+      "actual": [
+        "doc15"
+      ],
+      "expected": [
+        "doc15"
+      ],
+      "group": "fresh_retrieval",
+      "outcome": "pass",
+      "request": "object15: material15"
+    },
+    {
+      "actual": "unknown",
+      "expected": "unknown",
+      "group": "fresh_retrieval",
+      "outcome": "pass",
+      "request": "object15: absent15"
+    },
+    {
+      "actual": [
+        "doc16"
+      ],
+      "expected": [
+        "doc16"
+      ],
+      "group": "fresh_retrieval",
+      "outcome": "pass",
+      "request": "object16: material16"
+    },
+    {
+      "actual": "unknown",
+      "expected": "unknown",
+      "group": "fresh_retrieval",
+      "outcome": "pass",
+      "request": "object16: absent16"
+    },
+    {
+      "actual": [
+        "doc17"
+      ],
+      "expected": [
+        "doc17"
+      ],
+      "group": "fresh_retrieval",
+      "outcome": "pass",
+      "request": "object17: material17"
+    },
+    {
+      "actual": "unknown",
+      "expected": "unknown",
+      "group": "fresh_retrieval",
+      "outcome": "pass",
+      "request": "object17: absent17"
+    },
+    {
+      "actual": [
+        "doc18"
+      ],
+      "expected": [
+        "doc18"
+      ],
+      "group": "fresh_retrieval",
+      "outcome": "pass",
+      "request": "object18: material18"
+    },
+    {
+      "actual": "unknown",
+      "expected": "unknown",
+      "group": "fresh_retrieval",
+      "outcome": "pass",
+      "request": "object18: absent18"
+    },
+    {
+      "actual": [
+        "doc19"
+      ],
+      "expected": [
+        "doc19"
+      ],
+      "group": "fresh_retrieval",
+      "outcome": "pass",
+      "request": "object19: material19"
+    },
+    {
+      "actual": "unknown",
+      "expected": "unknown",
+      "group": "fresh_retrieval",
+      "outcome": "pass",
+      "request": "object19: absent19"
+    }
+  ],
+  "scope": "Controlled common tasks and synthetic cases; not AGI, not a fresh rerun of Zero; no LLM.",
+  "source_sha256": "f77b69a2f2da0cc2d7b63a3c96d9e339cbf51dcea954724568d7774e297a02e1",
+  "summary": {
+    "arithmetic": {
+      "pass": 40
+    },
+    "evidence_question": {
+      "pass": 48
+    },
+    "fresh_arithmetic": {
+      "pass": 200
+    },
+    "fresh_evidence": {
+      "pass": 120
+    },
+    "fresh_logic": {
+      "pass": 160
+    },
+    "fresh_retrieval": {
+      "pass": 40
+    },
+    "route": {
+      "pass": 20
+    }
+  }
+}

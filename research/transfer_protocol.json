@@ -1,0 +1,16 @@
+{
+ "protocol":"vincent-session8-structural-instrument-20261217",
+ "development_seeds":[8011,8012,8013,8014],
+ "validation_seeds":[8811,8812,8813,8814,8815,8816,8817,8818],
+ "source_laws":["sum_div","product_sub","minimum_sum","difference_mod","max_sub","distance"],
+ "target_domains":["grid","graph","events"],
+ "source_train":8,
+ "source_heldout":8,
+ "target_train":4,
+ "target_heldout":8,
+ "composition_seeds":[8911,8912,8913,8914,8915,8916,8917,8918],
+ "negative_seeds":[8931,8932,8933,8934,8935,8936,8937,8938],
+ "negative_profiles":["unrelated","misleading_prefix","ambiguous_source","novel_projection"],
+ "metrics":"Exact integer full consensus among fitting candidates; distinguish source-prior conditional prediction from unrestricted target grammar; preferred minimum-cost prediction reported separately. Same ordered target receipts across arms; measure after one and four labels. Charge actual source and target candidate-input executions, projection units, candidate constructions, and all fallback (no target test labels used for adaptation). No claim of calibrated probabilities or equal wall-clock cost.",
+ "scope":"Authored structured fixtures; candidate adapters and operators declared in code. Transfer is learning a program from source labels then automatically inferring structural role bindings from target observations. Composition and hostile source controls separate. Historical Zero comparison uses archived selected receipts, not live learner or identical active policies."
+}

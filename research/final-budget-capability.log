@@ -1,0 +1,51 @@
+{
+  "capability:1": {
+    "zero": {
+      "correct": 24,
+      "withheld": 56
+    },
+    "vincent": {
+      "correct": 80
+    },
+    "work": {
+      "search_work": 1328216
+    }
+  },
+  "capability:2": {
+    "zero": {
+      "correct": 8,
+      "withheld": 72
+    },
+    "vincent": {
+      "correct": 80
+    },
+    "work": {
+      "search_work": 1512421
+    }
+  },
+  "capability:3": {
+    "zero": {
+      "correct": 16,
+      "withheld": 64
+    },
+    "vincent": {
+      "correct": 80
+    },
+    "work": {
+      "search_work": 1440446
+    }
+  },
+  "capability:4": {
+    "zero": {
+      "withheld": 24,
+      "correct": 8
+    },
+    "vincent": {
+      "correct": 32
+    },
+    "work": {
+      "search_work": 649497
+    }
+  }
+}
+errors: []

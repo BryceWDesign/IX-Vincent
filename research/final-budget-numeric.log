@@ -1,0 +1,33 @@
+{
+  "numeric": {
+    "zero": {
+      "withheld": 216,
+      "correct": 13,
+      "wrong": 11
+    },
+    "vincent": {
+      "correct": 192,
+      "withheld": 35,
+      "wrong": 13
+    },
+    "work": {
+      "search_work": 2160000
+    }
+  },
+  "transfer_specialist": {
+    "zero": {
+      "withheld": 224,
+      "correct": 15,
+      "wrong": 1
+    },
+    "vincent": {
+      "correct": 192,
+      "withheld": 35,
+      "wrong": 13
+    },
+    "work": {
+      "search_work": 2965770
+    }
+  }
+}
+errors: []

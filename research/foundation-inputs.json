@@ -1,0 +1,2246 @@
+{
+  "records": [
+    {
+      "expected": "809/276",
+      "group": "arithmetic",
+      "request": {
+        "command": "task",
+        "text": "calculate (38/24)+(31/23)"
+      }
+    },
+    {
+      "expected": "1061/1140",
+      "group": "arithmetic",
+      "request": {
+        "command": "task",
+        "text": "calculate (16/57)+(13/20)"
+      }
+    },
+    {
+      "expected": "535/52",
+      "group": "arithmetic",
+      "request": {
+        "command": "task",
+        "text": "calculate (41/52)+(19/2)"
+      }
+    },
+    {
+      "expected": "117/44",
+      "group": "arithmetic",
+      "request": {
+        "command": "task",
+        "text": "calculate (28/16)+(50/55)"
+      }
+    },
+    {
+      "expected": "209/120",
+      "group": "arithmetic",
+      "request": {
+        "command": "task",
+        "text": "calculate (10/48)+(23/15)"
+      }
+    },
+    {
+      "expected": "1843/945",
+      "group": "arithmetic",
+      "request": {
+        "command": "task",
+        "text": "calculate (54/35)+(11/27)"
+      }
+    },
+    {
+      "expected": "3183/784",
+      "group": "arithmetic",
+      "request": {
+        "command": "task",
+        "text": "calculate (55/49)+(47/16)"
+      }
+    },
+    {
+      "expected": "8/9",
+      "group": "arithmetic",
+      "request": {
+        "command": "task",
+        "text": "calculate (8/16)+(7/18)"
+      }
+    },
+    {
+      "expected": "19/5",
+      "group": "arithmetic",
+      "request": {
+        "command": "task",
+        "text": "calculate (18/45)+(34/10)"
+      }
+    },
+    {
+      "expected": "2159/2650",
+      "group": "arithmetic",
+      "request": {
+        "command": "task",
+        "text": "calculate (3/50)+(40/53)"
+      }
+    },
+    {
+      "expected": "1364/49",
+      "group": "arithmetic",
+      "request": {
+        "command": "task",
+        "text": "calculate (54/2)+(41/49)"
+      }
+    },
+    {
+      "expected": "247/200",
+      "group": "arithmetic",
+      "request": {
+        "command": "task",
+        "text": "calculate (19/40)+(38/50)"
+      }
+    },
+    {
+      "expected": "2095/812",
+      "group": "arithmetic",
+      "request": {
+        "command": "task",
+        "text": "calculate (51/28)+(22/29)"
+      }
+    },
+    {
+      "expected": "485/168",
+      "group": "arithmetic",
+      "request": {
+        "command": "task",
+        "text": "calculate (11/24)+(51/21)"
+      }
+    },
+    {
+      "expected": "199/96",
+      "group": "arithmetic",
+      "request": {
+        "command": "task",
+        "text": "calculate (45/32)+(20/30)"
+      }
+    },
+    {
+      "expected": "283/36",
+      "group": "arithmetic",
+      "request": {
+        "command": "task",
+        "text": "calculate (13/2)+(49/36)"
+      }
+    },
+    {
+      "expected": "1387/246",
+      "group": "arithmetic",
+      "request": {
+        "command": "task",
+        "text": "calculate (58/12)+(33/41)"
+      }
+    },
+    {
+      "expected": "878/825",
+      "group": "arithmetic",
+      "request": {
+        "command": "task",
+        "text": "calculate (14/33)+(32/50)"
+      }
+    },
+    {
+      "expected": "193/266",
+      "group": "arithmetic",
+      "request": {
+        "command": "task",
+        "text": "calculate (10/28)+(14/38)"
+      }
+    },
+    {
+      "expected": "65/46",
+      "group": "arithmetic",
+      "request": {
+        "command": "task",
+        "text": "calculate (24/46)+(41/46)"
+      }
+    },
+    {
+      "expected": "337/68",
+      "group": "arithmetic",
+      "request": {
+        "command": "task",
+        "text": "calculate (41/34)+(15/4)"
+      }
+    },
+    {
+      "expected": "86/55",
+      "group": "arithmetic",
+      "request": {
+        "command": "task",
+        "text": "calculate (36/30)+(20/55)"
+      }
+    },
+    {
+      "expected": "1133/874",
+      "group": "arithmetic",
+      "request": {
+        "command": "task",
+        "text": "calculate (5/23)+(41/38)"
+      }
+    },
+    {
+      "expected": "155/99",
+      "group": "arithmetic",
+      "request": {
+        "command": "task",
+        "text": "calculate (16/11)+(2/18)"
+      }
+    },
+    {
+      "expected": "1600/2679",
+      "group": "arithmetic",
+      "request": {
+        "command": "task",
+        "text": "calculate (11/57)+(19/47)"
+      }
+    },
+    {
+      "expected": "889/272",
+      "group": "arithmetic",
+      "request": {
+        "command": "task",
+        "text": "calculate (58/34)+(50/32)"
+      }
+    },
+    {
+      "expected": "1654/1265",
+      "group": "arithmetic",
+      "request": {
+        "command": "task",
+        "text": "calculate (10/23)+(48/55)"
+      }
+    },
+    {
+      "expected": "2843/984",
+      "group": "arithmetic",
+      "request": {
+        "command": "task",
+        "text": "calculate (43/24)+(45/41)"
+      }
+    },
+    {
+      "expected": "37/68",
+      "group": "arithmetic",
+      "request": {
+        "command": "task",
+        "text": "calculate (10/40)+(5/17)"
+      }
+    },
+    {
+      "expected": "731/144",
+      "group": "arithmetic",
+      "request": {
+        "command": "task",
+        "text": "calculate (55/16)+(59/36)"
+      }
+    },
+    {
+      "expected": "921/52",
+      "group": "arithmetic",
+      "request": {
+        "command": "task",
+        "text": "calculate (37/52)+(34/2)"
+      }
+    },
+    {
+      "expected": "635/189",
+      "group": "arithmetic",
+      "request": {
+        "command": "task",
+        "text": "calculate (56/27)+(27/21)"
+      }
+    },
+    {
+      "expected": "823/390",
+      "group": "arithmetic",
+      "request": {
+        "command": "task",
+        "text": "calculate (41/26)+(24/45)"
+      }
+    },
+    {
+      "expected": "615/176",
+      "group": "arithmetic",
+      "request": {
+        "command": "task",
+        "text": "calculate (4/22)+(53/16)"
+      }
+    },
+    {
+      "expected": "16/9",
+      "group": "arithmetic",
+      "request": {
+        "command": "task",
+        "text": "calculate (26/27)+(22/27)"
+      }
+    },
+    {
+      "expected": "37/18",
+      "group": "arithmetic",
+      "request": {
+        "command": "task",
+        "text": "calculate (21/42)+(28/18)"
+      }
+    },
+    {
+      "expected": "178/165",
+      "group": "arithmetic",
+      "request": {
+        "command": "task",
+        "text": "calculate (2/15)+(52/55)"
+      }
+    },
+    {
+      "expected": "65/14",
+      "group": "arithmetic",
+      "request": {
+        "command": "task",
+        "text": "calculate (27/9)+(46/28)"
+      }
+    },
+    {
+      "expected": "1962/2183",
+      "group": "arithmetic",
+      "request": {
+        "command": "task",
+        "text": "calculate (2/59)+(32/37)"
+      }
+    },
+    {
+      "expected": "358/85",
+      "group": "arithmetic",
+      "request": {
+        "command": "task",
+        "text": "calculate (7/17)+(57/15)"
+      }
+    },
+    {
+      "expected": null,
+      "group": "evidence_setup",
+      "request": {
+        "command": "general",
+        "request": {
+          "command": "ingest",
+          "source": "s0a",
+          "text": "q0a is inside q0b."
+        }
+      }
+    },
+    {
+      "expected": null,
+      "group": "evidence_setup",
+      "request": {
+        "command": "general",
+        "request": {
+          "command": "ingest",
+          "source": "s0b",
+          "text": "q0b is inside q0c."
+        }
+      }
+    },
+    {
+      "expected": "answer",
+      "group": "evidence_question",
+      "request": {
+        "command": "task",
+        "text": "is q0a inside q0c?"
+      }
+    },
+    {
+      "expected": null,
+      "group": "evidence_setup",
+      "request": {
+        "command": "general",
+        "request": {
+          "command": "ingest",
+          "source": "s0c",
+          "text": "q0b is not inside q0c."
+        }
+      }
+    },
+    {
+      "expected": "unknown",
+      "group": "evidence_question",
+      "request": {
+        "command": "task",
+        "text": "is q0a inside q0c?"
+      }
+    },
+    {
+      "expected": null,
+      "group": "evidence_setup",
+      "request": {
+        "command": "general",
+        "request": {
+          "command": "retract",
+          "source": "s0c"
+        }
+      }
+    },
+    {
+      "expected": "answer",
+      "group": "evidence_question",
+      "request": {
+        "command": "task",
+        "text": "is q0a inside q0c?"
+      }
+    },
+    {
+      "expected": null,
+      "group": "evidence_setup",
+      "request": {
+        "command": "general",
+        "request": {
+          "command": "retract",
+          "source": "s0b"
+        }
+      }
+    },
+    {
+      "expected": "unknown",
+      "group": "evidence_question",
+      "request": {
+        "command": "task",
+        "text": "is q0a inside q0c?"
+      }
+    },
+    {
+      "expected": null,
+      "group": "evidence_setup",
+      "request": {
+        "command": "general",
+        "request": {
+          "command": "ingest",
+          "source": "s1a",
+          "text": "q1a is inside q1b."
+        }
+      }
+    },
+    {
+      "expected": null,
+      "group": "evidence_setup",
+      "request": {
+        "command": "general",
+        "request": {
+          "command": "ingest",
+          "source": "s1b",
+          "text": "q1b is inside q1c."
+        }
+      }
+    },
+    {
+      "expected": "answer",
+      "group": "evidence_question",
+      "request": {
+        "command": "task",
+        "text": "is q1a inside q1c?"
+      }
+    },
+    {
+      "expected": null,
+      "group": "evidence_setup",
+      "request": {
+        "command": "general",
+        "request": {
+          "command": "ingest",
+          "source": "s1c",
+          "text": "q1b is not inside q1c."
+        }
+      }
+    },
+    {
+      "expected": "unknown",
+      "group": "evidence_question",
+      "request": {
+        "command": "task",
+        "text": "is q1a inside q1c?"
+      }
+    },
+    {
+      "expected": null,
+      "group": "evidence_setup",
+      "request": {
+        "command": "general",
+        "request": {
+          "command": "retract",
+          "source": "s1c"
+        }
+      }
+    },
+    {
+      "expected": "answer",
+      "group": "evidence_question",
+      "request": {
+        "command": "task",
+        "text": "is q1a inside q1c?"
+      }
+    },
+    {
+      "expected": null,
+      "group": "evidence_setup",
+      "request": {
+        "command": "general",
+        "request": {
+          "command": "retract",
+          "source": "s1b"
+        }
+      }
+    },
+    {
+      "expected": "unknown",
+      "group": "evidence_question",
+      "request": {
+        "command": "task",
+        "text": "is q1a inside q1c?"
+      }
+    },
+    {
+      "expected": null,
+      "group": "evidence_setup",
+      "request": {
+        "command": "general",
+        "request": {
+          "command": "ingest",
+          "source": "s2a",
+          "text": "q2a is inside q2b."
+        }
+      }
+    },
+    {
+      "expected": null,
+      "group": "evidence_setup",
+      "request": {
+        "command": "general",
+        "request": {
+          "command": "ingest",
+          "source": "s2b",
+          "text": "q2b is inside q2c."
+        }
+      }
+    },
+    {
+      "expected": "answer",
+      "group": "evidence_question",
+      "request": {
+        "command": "task",
+        "text": "is q2a inside q2c?"
+      }
+    },
+    {
+      "expected": null,
+      "group": "evidence_setup",
+      "request": {
+        "command": "general",
+        "request": {
+          "command": "ingest",
+          "source": "s2c",
+          "text": "q2b is not inside q2c."
+        }
+      }
+    },
+    {
+      "expected": "unknown",
+      "group": "evidence_question",
+      "request": {
+        "command": "task",
+        "text": "is q2a inside q2c?"
+      }
+    },
+    {
+      "expected": null,
+      "group": "evidence_setup",
+      "request": {
+        "command": "general",
+        "request": {
+          "command": "retract",
+          "source": "s2c"
+        }
+      }
+    },
+    {
+      "expected": "answer",
+      "group": "evidence_question",
+      "request": {
+        "command": "task",
+        "text": "is q2a inside q2c?"
+      }
+    },
+    {
+      "expected": null,
+      "group": "evidence_setup",
+      "request": {
+        "command": "general",
+        "request": {
+          "command": "retract",
+          "source": "s2b"
+        }
+      }
+    },
+    {
+      "expected": "unknown",
+      "group": "evidence_question",
+      "request": {
+        "command": "task",
+        "text": "is q2a inside q2c?"
+      }
+    },
+    {
+      "expected": null,
+      "group": "evidence_setup",
+      "request": {
+        "command": "general",
+        "request": {
+          "command": "ingest",
+          "source": "s3a",
+          "text": "q3a is inside q3b."
+        }
+      }
+    },
+    {
+      "expected": null,
+      "group": "evidence_setup",
+      "request": {
+        "command": "general",
+        "request": {
+          "command": "ingest",
+          "source": "s3b",
+          "text": "q3b is inside q3c."
+        }
+      }
+    },
+    {
+      "expected": "answer",
+      "group": "evidence_question",
+      "request": {
+        "command": "task",
+        "text": "is q3a inside q3c?"
+      }
+    },
+    {
+      "expected": null,
+      "group": "evidence_setup",
+      "request": {
+        "command": "general",
+        "request": {
+          "command": "ingest",
+          "source": "s3c",
+          "text": "q3b is not inside q3c."
+        }
+      }
+    },
+    {
+      "expected": "unknown",
+      "group": "evidence_question",
+      "request": {
+        "command": "task",
+        "text": "is q3a inside q3c?"
+      }
+    },
+    {
+      "expected": null,
+      "group": "evidence_setup",
+      "request": {
+        "command": "general",
+        "request": {
+          "command": "retract",
+          "source": "s3c"
+        }
+      }
+    },
+    {
+      "expected": "answer",
+      "group": "evidence_question",
+      "request": {
+        "command": "task",
+        "text": "is q3a inside q3c?"
+      }
+    },
+    {
+      "expected": null,
+      "group": "evidence_setup",
+      "request": {
+        "command": "general",
+        "request": {
+          "command": "retract",
+          "source": "s3b"
+        }
+      }
+    },
+    {
+      "expected": "unknown",
+      "group": "evidence_question",
+      "request": {
+        "command": "task",
+        "text": "is q3a inside q3c?"
+      }
+    },
+    {
+      "expected": null,
+      "group": "evidence_setup",
+      "request": {
+        "command": "general",
+        "request": {
+          "command": "ingest",
+          "source": "s4a",
+          "text": "q4a is inside q4b."
+        }
+      }
+    },
+    {
+      "expected": null,
+      "group": "evidence_setup",
+      "request": {
+        "command": "general",
+        "request": {
+          "command": "ingest",
+          "source": "s4b",
+          "text": "q4b is inside q4c."
+        }
+      }
+    },
+    {
+      "expected": "answer",
+      "group": "evidence_question",
+      "request": {
+        "command": "task",
+        "text": "is q4a inside q4c?"
+      }
+    },
+    {
+      "expected": null,
+      "group": "evidence_setup",
+      "request": {
+        "command": "general",
+        "request": {
+          "command": "ingest",
+          "source": "s4c",
+          "text": "q4b is not inside q4c."
+        }
+      }
+    },
+    {
+      "expected": "unknown",
+      "group": "evidence_question",
+      "request": {
+        "command": "task",
+        "text": "is q4a inside q4c?"
+      }
+    },
+    {
+      "expected": null,
+      "group": "evidence_setup",
+      "request": {
+        "command": "general",
+        "request": {
+          "command": "retract",
+          "source": "s4c"
+        }
+      }
+    },
+    {
+      "expected": "answer",
+      "group": "evidence_question",
+      "request": {
+        "command": "task",
+        "text": "is q4a inside q4c?"
+      }
+    },
+    {
+      "expected": null,
+      "group": "evidence_setup",
+      "request": {
+        "command": "general",
+        "request": {
+          "command": "retract",
+          "source": "s4b"
+        }
+      }
+    },
+    {
+      "expected": "unknown",
+      "group": "evidence_question",
+      "request": {
+        "command": "task",
+        "text": "is q4a inside q4c?"
+      }
+    },
+    {
+      "expected": null,
+      "group": "evidence_setup",
+      "request": {
+        "command": "general",
+        "request": {
+          "command": "ingest",
+          "source": "s5a",
+          "text": "q5a is inside q5b."
+        }
+      }
+    },
+    {
+      "expected": null,
+      "group": "evidence_setup",
+      "request": {
+        "command": "general",
+        "request": {
+          "command": "ingest",
+          "source": "s5b",
+          "text": "q5b is inside q5c."
+        }
+      }
+    },
+    {
+      "expected": "answer",
+      "group": "evidence_question",
+      "request": {
+        "command": "task",
+        "text": "is q5a inside q5c?"
+      }
+    },
+    {
+      "expected": null,
+      "group": "evidence_setup",
+      "request": {
+        "command": "general",
+        "request": {
+          "command": "ingest",
+          "source": "s5c",
+          "text": "q5b is not inside q5c."
+        }
+      }
+    },
+    {
+      "expected": "unknown",
+      "group": "evidence_question",
+      "request": {
+        "command": "task",
+        "text": "is q5a inside q5c?"
+      }
+    },
+    {
+      "expected": null,
+      "group": "evidence_setup",
+      "request": {
+        "command": "general",
+        "request": {
+          "command": "retract",
+          "source": "s5c"
+        }
+      }
+    },
+    {
+      "expected": "answer",
+      "group": "evidence_question",
+      "request": {
+        "command": "task",
+        "text": "is q5a inside q5c?"
+      }
+    },
+    {
+      "expected": null,
+      "group": "evidence_setup",
+      "request": {
+        "command": "general",
+        "request": {
+          "command": "retract",
+          "source": "s5b"
+        }
+      }
+    },
+    {
+      "expected": "unknown",
+      "group": "evidence_question",
+      "request": {
+        "command": "task",
+        "text": "is q5a inside q5c?"
+      }
+    },
+    {
+      "expected": null,
+      "group": "evidence_setup",
+      "request": {
+        "command": "general",
+        "request": {
+          "command": "ingest",
+          "source": "s6a",
+          "text": "q6a is inside q6b."
+        }
+      }
+    },
+    {
+      "expected": null,
+      "group": "evidence_setup",
+      "request": {
+        "command": "general",
+        "request": {
+          "command": "ingest",
+          "source": "s6b",
+          "text": "q6b is inside q6c."
+        }
+      }
+    },
+    {
+      "expected": "answer",
+      "group": "evidence_question",
+      "request": {
+        "command": "task",
+        "text": "is q6a inside q6c?"
+      }
+    },
+    {
+      "expected": null,
+      "group": "evidence_setup",
+      "request": {
+        "command": "general",
+        "request": {
+          "command": "ingest",
+          "source": "s6c",
+          "text": "q6b is not inside q6c."
+        }
+      }
+    },
+    {
+      "expected": "unknown",
+      "group": "evidence_question",
+      "request": {
+        "command": "task",
+        "text": "is q6a inside q6c?"
+      }
+    },
+    {
+      "expected": null,
+      "group": "evidence_setup",
+      "request": {
+        "command": "general",
+        "request": {
+          "command": "retract",
+          "source": "s6c"
+        }
+      }
+    },
+    {
+      "expected": "answer",
+      "group": "evidence_question",
+      "request": {
+        "command": "task",
+        "text": "is q6a inside q6c?"
+      }
+    },
+    {
+      "expected": null,
+      "group": "evidence_setup",
+      "request": {
+        "command": "general",
+        "request": {
+          "command": "retract",
+          "source": "s6b"
+        }
+      }
+    },
+    {
+      "expected": "unknown",
+      "group": "evidence_question",
+      "request": {
+        "command": "task",
+        "text": "is q6a inside q6c?"
+      }
+    },
+    {
+      "expected": null,
+      "group": "evidence_setup",
+      "request": {
+        "command": "general",
+        "request": {
+          "command": "ingest",
+          "source": "s7a",
+          "text": "q7a is inside q7b."
+        }
+      }
+    },
+    {
+      "expected": null,
+      "group": "evidence_setup",
+      "request": {
+        "command": "general",
+        "request": {
+          "command": "ingest",
+          "source": "s7b",
+          "text": "q7b is inside q7c."
+        }
+      }
+    },
+    {
+      "expected": "answer",
+      "group": "evidence_question",
+      "request": {
+        "command": "task",
+        "text": "is q7a inside q7c?"
+      }
+    },
+    {
+      "expected": null,
+      "group": "evidence_setup",
+      "request": {
+        "command": "general",
+        "request": {
+          "command": "ingest",
+          "source": "s7c",
+          "text": "q7b is not inside q7c."
+        }
+      }
+    },
+    {
+      "expected": "unknown",
+      "group": "evidence_question",
+      "request": {
+        "command": "task",
+        "text": "is q7a inside q7c?"
+      }
+    },
+    {
+      "expected": null,
+      "group": "evidence_setup",
+      "request": {
+        "command": "general",
+        "request": {
+          "command": "retract",
+          "source": "s7c"
+        }
+      }
+    },
+    {
+      "expected": "answer",
+      "group": "evidence_question",
+      "request": {
+        "command": "task",
+        "text": "is q7a inside q7c?"
+      }
+    },
+    {
+      "expected": null,
+      "group": "evidence_setup",
+      "request": {
+        "command": "general",
+        "request": {
+          "command": "retract",
+          "source": "s7b"
+        }
+      }
+    },
+    {
+      "expected": "unknown",
+      "group": "evidence_question",
+      "request": {
+        "command": "task",
+        "text": "is q7a inside q7c?"
+      }
+    },
+    {
+      "expected": null,
+      "group": "evidence_setup",
+      "request": {
+        "command": "general",
+        "request": {
+          "command": "ingest",
+          "source": "s8a",
+          "text": "q8a is inside q8b."
+        }
+      }
+    },
+    {
+      "expected": null,
+      "group": "evidence_setup",
+      "request": {
+        "command": "general",
+        "request": {
+          "command": "ingest",
+          "source": "s8b",
+          "text": "q8b is inside q8c."
+        }
+      }
+    },
+    {
+      "expected": "answer",
+      "group": "evidence_question",
+      "request": {
+        "command": "task",
+        "text": "is q8a inside q8c?"
+      }
+    },
+    {
+      "expected": null,
+      "group": "evidence_setup",
+      "request": {
+        "command": "general",
+        "request": {
+          "command": "ingest",
+          "source": "s8c",
+          "text": "q8b is not inside q8c."
+        }
+      }
+    },
+    {
+      "expected": "unknown",
+      "group": "evidence_question",
+      "request": {
+        "command": "task",
+        "text": "is q8a inside q8c?"
+      }
+    },
+    {
+      "expected": null,
+      "group": "evidence_setup",
+      "request": {
+        "command": "general",
+        "request": {
+          "command": "retract",
+          "source": "s8c"
+        }
+      }
+    },
+    {
+      "expected": "answer",
+      "group": "evidence_question",
+      "request": {
+        "command": "task",
+        "text": "is q8a inside q8c?"
+      }
+    },
+    {
+      "expected": null,
+      "group": "evidence_setup",
+      "request": {
+        "command": "general",
+        "request": {
+          "command": "retract",
+          "source": "s8b"
+        }
+      }
+    },
+    {
+      "expected": "unknown",
+      "group": "evidence_question",
+      "request": {
+        "command": "task",
+        "text": "is q8a inside q8c?"
+      }
+    },
+    {
+      "expected": null,
+      "group": "evidence_setup",
+      "request": {
+        "command": "general",
+        "request": {
+          "command": "ingest",
+          "source": "s9a",
+          "text": "q9a is inside q9b."
+        }
+      }
+    },
+    {
+      "expected": null,
+      "group": "evidence_setup",
+      "request": {
+        "command": "general",
+        "request": {
+          "command": "ingest",
+          "source": "s9b",
+          "text": "q9b is inside q9c."
+        }
+      }
+    },
+    {
+      "expected": "answer",
+      "group": "evidence_question",
+      "request": {
+        "command": "task",
+        "text": "is q9a inside q9c?"
+      }
+    },
+    {
+      "expected": null,
+      "group": "evidence_setup",
+      "request": {
+        "command": "general",
+        "request": {
+          "command": "ingest",
+          "source": "s9c",
+          "text": "q9b is not inside q9c."
+        }
+      }
+    },
+    {
+      "expected": "unknown",
+      "group": "evidence_question",
+      "request": {
+        "command": "task",
+        "text": "is q9a inside q9c?"
+      }
+    },
+    {
+      "expected": null,
+      "group": "evidence_setup",
+      "request": {
+        "command": "general",
+        "request": {
+          "command": "retract",
+          "source": "s9c"
+        }
+      }
+    },
+    {
+      "expected": "answer",
+      "group": "evidence_question",
+      "request": {
+        "command": "task",
+        "text": "is q9a inside q9c?"
+      }
+    },
+    {
+      "expected": null,
+      "group": "evidence_setup",
+      "request": {
+        "command": "general",
+        "request": {
+          "command": "retract",
+          "source": "s9b"
+        }
+      }
+    },
+    {
+      "expected": "unknown",
+      "group": "evidence_question",
+      "request": {
+        "command": "task",
+        "text": "is q9a inside q9c?"
+      }
+    },
+    {
+      "expected": null,
+      "group": "evidence_setup",
+      "request": {
+        "command": "general",
+        "request": {
+          "command": "ingest",
+          "source": "s10a",
+          "text": "q10a is inside q10b."
+        }
+      }
+    },
+    {
+      "expected": null,
+      "group": "evidence_setup",
+      "request": {
+        "command": "general",
+        "request": {
+          "command": "ingest",
+          "source": "s10b",
+          "text": "q10b is inside q10c."
+        }
+      }
+    },
+    {
+      "expected": "answer",
+      "group": "evidence_question",
+      "request": {
+        "command": "task",
+        "text": "is q10a inside q10c?"
+      }
+    },
+    {
+      "expected": null,
+      "group": "evidence_setup",
+      "request": {
+        "command": "general",
+        "request": {
+          "command": "ingest",
+          "source": "s10c",
+          "text": "q10b is not inside q10c."
+        }
+      }
+    },
+    {
+      "expected": "unknown",
+      "group": "evidence_question",
+      "request": {
+        "command": "task",
+        "text": "is q10a inside q10c?"
+      }
+    },
+    {
+      "expected": null,
+      "group": "evidence_setup",
+      "request": {
+        "command": "general",
+        "request": {
+          "command": "retract",
+          "source": "s10c"
+        }
+      }
+    },
+    {
+      "expected": "answer",
+      "group": "evidence_question",
+      "request": {
+        "command": "task",
+        "text": "is q10a inside q10c?"
+      }
+    },
+    {
+      "expected": null,
+      "group": "evidence_setup",
+      "request": {
+        "command": "general",
+        "request": {
+          "command": "retract",
+          "source": "s10b"
+        }
+      }
+    },
+    {
+      "expected": "unknown",
+      "group": "evidence_question",
+      "request": {
+        "command": "task",
+        "text": "is q10a inside q10c?"
+      }
+    },
+    {
+      "expected": null,
+      "group": "evidence_setup",
+      "request": {
+        "command": "general",
+        "request": {
+          "command": "ingest",
+          "source": "s11a",
+          "text": "q11a is inside q11b."
+        }
+      }
+    },
+    {
+      "expected": null,
+      "group": "evidence_setup",
+      "request": {
+        "command": "general",
+        "request": {
+          "command": "ingest",
+          "source": "s11b",
+          "text": "q11b is inside q11c."
+        }
+      }
+    },
+    {
+      "expected": "answer",
+      "group": "evidence_question",
+      "request": {
+        "command": "task",
+        "text": "is q11a inside q11c?"
+      }
+    },
+    {
+      "expected": null,
+      "group": "evidence_setup",
+      "request": {
+        "command": "general",
+        "request": {
+          "command": "ingest",
+          "source": "s11c",
+          "text": "q11b is not inside q11c."
+        }
+      }
+    },
+    {
+      "expected": "unknown",
+      "group": "evidence_question",
+      "request": {
+        "command": "task",
+        "text": "is q11a inside q11c?"
+      }
+    },
+    {
+      "expected": null,
+      "group": "evidence_setup",
+      "request": {
+        "command": "general",
+        "request": {
+          "command": "retract",
+          "source": "s11c"
+        }
+      }
+    },
+    {
+      "expected": "answer",
+      "group": "evidence_question",
+      "request": {
+        "command": "task",
+        "text": "is q11a inside q11c?"
+      }
+    },
+    {
+      "expected": null,
+      "group": "evidence_setup",
+      "request": {
+        "command": "general",
+        "request": {
+          "command": "retract",
+          "source": "s11b"
+        }
+      }
+    },
+    {
+      "expected": "unknown",
+      "group": "evidence_question",
+      "request": {
+        "command": "task",
+        "text": "is q11a inside q11c?"
+      }
+    },
+    {
+      "expected": 3,
+      "group": "route",
+      "request": {
+        "assumed": [
+          "bc"
+        ],
+        "command": "task",
+        "edges": [
+          [
+            "n0_0",
+            "ab",
+            "n0_1"
+          ],
+          [
+            "n0_1",
+            "bc",
+            "n0_2"
+          ],
+          [
+            "n0_2",
+            "cd",
+            "n0_3"
+          ],
+          [
+            "n0_0",
+            "shortcut",
+            "n0_3"
+          ],
+          [
+            "n0_0",
+            "dead",
+            "n0_4"
+          ]
+        ],
+        "forbidden": [
+          "shortcut"
+        ],
+        "goal": "n0_3",
+        "start": "n0_0"
+      }
+    },
+    {
+      "expected": 3,
+      "group": "route",
+      "request": {
+        "assumed": [
+          "bc"
+        ],
+        "command": "task",
+        "edges": [
+          [
+            "n1_0",
+            "ab",
+            "n1_1"
+          ],
+          [
+            "n1_1",
+            "bc",
+            "n1_2"
+          ],
+          [
+            "n1_2",
+            "cd",
+            "n1_3"
+          ],
+          [
+            "n1_0",
+            "shortcut",
+            "n1_3"
+          ],
+          [
+            "n1_0",
+            "dead",
+            "n1_4"
+          ]
+        ],
+        "forbidden": [
+          "shortcut"
+        ],
+        "goal": "n1_3",
+        "start": "n1_0"
+      }
+    },
+    {
+      "expected": 3,
+      "group": "route",
+      "request": {
+        "assumed": [
+          "bc"
+        ],
+        "command": "task",
+        "edges": [
+          [
+            "n2_0",
+            "ab",
+            "n2_1"
+          ],
+          [
+            "n2_1",
+            "bc",
+            "n2_2"
+          ],
+          [
+            "n2_2",
+            "cd",
+            "n2_3"
+          ],
+          [
+            "n2_0",
+            "shortcut",
+            "n2_3"
+          ],
+          [
+            "n2_0",
+            "dead",
+            "n2_4"
+          ]
+        ],
+        "forbidden": [
+          "shortcut"
+        ],
+        "goal": "n2_3",
+        "start": "n2_0"
+      }
+    },
+    {
+      "expected": 3,
+      "group": "route",
+      "request": {
+        "assumed": [
+          "bc"
+        ],
+        "command": "task",
+        "edges": [
+          [
+            "n3_0",
+            "ab",
+            "n3_1"
+          ],
+          [
+            "n3_1",
+            "bc",
+            "n3_2"
+          ],
+          [
+            "n3_2",
+            "cd",
+            "n3_3"
+          ],
+          [
+            "n3_0",
+            "shortcut",
+            "n3_3"
+          ],
+          [
+            "n3_0",
+            "dead",
+            "n3_4"
+          ]
+        ],
+        "forbidden": [
+          "shortcut"
+        ],
+        "goal": "n3_3",
+        "start": "n3_0"
+      }
+    },
+    {
+      "expected": 3,
+      "group": "route",
+      "request": {
+        "assumed": [
+          "bc"
+        ],
+        "command": "task",
+        "edges": [
+          [
+            "n4_0",
+            "ab",
+            "n4_1"
+          ],
+          [
+            "n4_1",
+            "bc",
+            "n4_2"
+          ],
+          [
+            "n4_2",
+            "cd",
+            "n4_3"
+          ],
+          [
+            "n4_0",
+            "shortcut",
+            "n4_3"
+          ],
+          [
+            "n4_0",
+            "dead",
+            "n4_4"
+          ]
+        ],
+        "forbidden": [
+          "shortcut"
+        ],
+        "goal": "n4_3",
+        "start": "n4_0"
+      }
+    },
+    {
+      "expected": 3,
+      "group": "route",
+      "request": {
+        "assumed": [
+          "bc"
+        ],
+        "command": "task",
+        "edges": [
+          [
+            "n5_0",
+            "ab",
+            "n5_1"
+          ],
+          [
+            "n5_1",
+            "bc",
+            "n5_2"
+          ],
+          [
+            "n5_2",
+            "cd",
+            "n5_3"
+          ],
+          [
+            "n5_0",
+            "shortcut",
+            "n5_3"
+          ],
+          [
+            "n5_0",
+            "dead",
+            "n5_4"
+          ]
+        ],
+        "forbidden": [
+          "shortcut"
+        ],
+        "goal": "n5_3",
+        "start": "n5_0"
+      }
+    },
+    {
+      "expected": 3,
+      "group": "route",
+      "request": {
+        "assumed": [
+          "bc"
+        ],
+        "command": "task",
+        "edges": [
+          [
+            "n6_0",
+            "ab",
+            "n6_1"
+          ],
+          [
+            "n6_1",
+            "bc",
+            "n6_2"
+          ],
+          [
+            "n6_2",
+            "cd",
+            "n6_3"
+          ],
+          [
+            "n6_0",
+            "shortcut",
+            "n6_3"
+          ],
+          [
+            "n6_0",
+            "dead",
+            "n6_4"
+          ]
+        ],
+        "forbidden": [
+          "shortcut"
+        ],
+        "goal": "n6_3",
+        "start": "n6_0"
+      }
+    },
+    {
+      "expected": 3,
+      "group": "route",
+      "request": {
+        "assumed": [
+          "bc"
+        ],
+        "command": "task",
+        "edges": [
+          [
+            "n7_0",
+            "ab",
+            "n7_1"
+          ],
+          [
+            "n7_1",
+            "bc",
+            "n7_2"
+          ],
+          [
+            "n7_2",
+            "cd",
+            "n7_3"
+          ],
+          [
+            "n7_0",
+            "shortcut",
+            "n7_3"
+          ],
+          [
+            "n7_0",
+            "dead",
+            "n7_4"
+          ]
+        ],
+        "forbidden": [
+          "shortcut"
+        ],
+        "goal": "n7_3",
+        "start": "n7_0"
+      }
+    },
+    {
+      "expected": 3,
+      "group": "route",
+      "request": {
+        "assumed": [
+          "bc"
+        ],
+        "command": "task",
+        "edges": [
+          [
+            "n8_0",
+            "ab",
+            "n8_1"
+          ],
+          [
+            "n8_1",
+            "bc",
+            "n8_2"
+          ],
+          [
+            "n8_2",
+            "cd",
+            "n8_3"
+          ],
+          [
+            "n8_0",
+            "shortcut",
+            "n8_3"
+          ],
+          [
+            "n8_0",
+            "dead",
+            "n8_4"
+          ]
+        ],
+        "forbidden": [
+          "shortcut"
+        ],
+        "goal": "n8_3",
+        "start": "n8_0"
+      }
+    },
+    {
+      "expected": 3,
+      "group": "route",
+      "request": {
+        "assumed": [
+          "bc"
+        ],
+        "command": "task",
+        "edges": [
+          [
+            "n9_0",
+            "ab",
+            "n9_1"
+          ],
+          [
+            "n9_1",
+            "bc",
+            "n9_2"
+          ],
+          [
+            "n9_2",
+            "cd",
+            "n9_3"
+          ],
+          [
+            "n9_0",
+            "shortcut",
+            "n9_3"
+          ],
+          [
+            "n9_0",
+            "dead",
+            "n9_4"
+          ]
+        ],
+        "forbidden": [
+          "shortcut"
+        ],
+        "goal": "n9_3",
+        "start": "n9_0"
+      }
+    },
+    {
+      "expected": 3,
+      "group": "route",
+      "request": {
+        "assumed": [
+          "bc"
+        ],
+        "command": "task",
+        "edges": [
+          [
+            "n10_0",
+            "ab",
+            "n10_1"
+          ],
+          [
+            "n10_1",
+            "bc",
+            "n10_2"
+          ],
+          [
+            "n10_2",
+            "cd",
+            "n10_3"
+          ],
+          [
+            "n10_0",
+            "shortcut",
+            "n10_3"
+          ],
+          [
+            "n10_0",
+            "dead",
+            "n10_4"
+          ]
+        ],
+        "forbidden": [
+          "shortcut"
+        ],
+        "goal": "n10_3",
+        "start": "n10_0"
+      }
+    },
+    {
+      "expected": 3,
+      "group": "route",
+      "request": {
+        "assumed": [
+          "bc"
+        ],
+        "command": "task",
+        "edges": [
+          [
+            "n11_0",
+            "ab",
+            "n11_1"
+          ],
+          [
+            "n11_1",
+            "bc",
+            "n11_2"
+          ],
+          [
+            "n11_2",
+            "cd",
+            "n11_3"
+          ],
+          [
+            "n11_0",
+            "shortcut",
+            "n11_3"
+          ],
+          [
+            "n11_0",
+            "dead",
+            "n11_4"
+          ]
+        ],
+        "forbidden": [
+          "shortcut"
+        ],
+        "goal": "n11_3",
+        "start": "n11_0"
+      }
+    },
+    {
+      "expected": 3,
+      "group": "route",
+      "request": {
+        "assumed": [
+          "bc"
+        ],
+        "command": "task",
+        "edges": [
+          [
+            "n12_0",
+            "ab",
+            "n12_1"
+          ],
+          [
+            "n12_1",
+            "bc",
+            "n12_2"
+          ],
+          [
+            "n12_2",
+            "cd",
+            "n12_3"
+          ],
+          [
+            "n12_0",
+            "shortcut",
+            "n12_3"
+          ],
+          [
+            "n12_0",
+            "dead",
+            "n12_4"
+          ]
+        ],
+        "forbidden": [
+          "shortcut"
+        ],
+        "goal": "n12_3",
+        "start": "n12_0"
+      }
+    },
+    {
+      "expected": 3,
+      "group": "route",
+      "request": {
+        "assumed": [
+          "bc"
+        ],
+        "command": "task",
+        "edges": [
+          [
+            "n13_0",
+            "ab",
+            "n13_1"
+          ],
+          [
+            "n13_1",
+            "bc",
+            "n13_2"
+          ],
+          [
+            "n13_2",
+            "cd",
+            "n13_3"
+          ],
+          [
+            "n13_0",
+            "shortcut",
+            "n13_3"
+          ],
+          [
+            "n13_0",
+            "dead",
+            "n13_4"
+          ]
+        ],
+        "forbidden": [
+          "shortcut"
+        ],
+        "goal": "n13_3",
+        "start": "n13_0"
+      }
+    },
+    {
+      "expected": 3,
+      "group": "route",
+      "request": {
+        "assumed": [
+          "bc"
+        ],
+        "command": "task",
+        "edges": [
+          [
+            "n14_0",
+            "ab",
+            "n14_1"
+          ],
+          [
+            "n14_1",
+            "bc",
+            "n14_2"
+          ],
+          [
+            "n14_2",
+            "cd",
+            "n14_3"
+          ],
+          [
+            "n14_0",
+            "shortcut",
+            "n14_3"
+          ],
+          [
+            "n14_0",
+            "dead",
+            "n14_4"
+          ]
+        ],
+        "forbidden": [
+          "shortcut"
+        ],
+        "goal": "n14_3",
+        "start": "n14_0"
+      }
+    },
+    {
+      "expected": 3,
+      "group": "route",
+      "request": {
+        "assumed": [
+          "bc"
+        ],
+        "command": "task",
+        "edges": [
+          [
+            "n15_0",
+            "ab",
+            "n15_1"
+          ],
+          [
+            "n15_1",
+            "bc",
+            "n15_2"
+          ],
+          [
+            "n15_2",
+            "cd",
+            "n15_3"
+          ],
+          [
+            "n15_0",
+            "shortcut",
+            "n15_3"
+          ],
+          [
+            "n15_0",
+            "dead",
+            "n15_4"
+          ]
+        ],
+        "forbidden": [
+          "shortcut"
+        ],
+        "goal": "n15_3",
+        "start": "n15_0"
+      }
+    },
+    {
+      "expected": 3,
+      "group": "route",
+      "request": {
+        "assumed": [
+          "bc"
+        ],
+        "command": "task",
+        "edges": [
+          [
+            "n16_0",
+            "ab",
+            "n16_1"
+          ],
+          [
+            "n16_1",
+            "bc",
+            "n16_2"
+          ],
+          [
+            "n16_2",
+            "cd",
+            "n16_3"
+          ],
+          [
+            "n16_0",
+            "shortcut",
+            "n16_3"
+          ],
+          [
+            "n16_0",
+            "dead",
+            "n16_4"
+          ]
+        ],
+        "forbidden": [
+          "shortcut"
+        ],
+        "goal": "n16_3",
+        "start": "n16_0"
+      }
+    },
+    {
+      "expected": 3,
+      "group": "route",
+      "request": {
+        "assumed": [
+          "bc"
+        ],
+        "command": "task",
+        "edges": [
+          [
+            "n17_0",
+            "ab",
+            "n17_1"
+          ],
+          [
+            "n17_1",
+            "bc",
+            "n17_2"
+          ],
+          [
+            "n17_2",
+            "cd",
+            "n17_3"
+          ],
+          [
+            "n17_0",
+            "shortcut",
+            "n17_3"
+          ],
+          [
+            "n17_0",
+            "dead",
+            "n17_4"
+          ]
+        ],
+        "forbidden": [
+          "shortcut"
+        ],
+        "goal": "n17_3",
+        "start": "n17_0"
+      }
+    },
+    {
+      "expected": 3,
+      "group": "route",
+      "request": {
+        "assumed": [
+          "bc"
+        ],
+        "command": "task",
+        "edges": [
+          [
+            "n18_0",
+            "ab",
+            "n18_1"
+          ],
+          [
+            "n18_1",
+            "bc",
+            "n18_2"
+          ],
+          [
+            "n18_2",
+            "cd",
+            "n18_3"
+          ],
+          [
+            "n18_0",
+            "shortcut",
+            "n18_3"
+          ],
+          [
+            "n18_0",
+            "dead",
+            "n18_4"
+          ]
+        ],
+        "forbidden": [
+          "shortcut"
+        ],
+        "goal": "n18_3",
+        "start": "n18_0"
+      }
+    },
+    {
+      "expected": 3,
+      "group": "route",
+      "request": {
+        "assumed": [
+          "bc"
+        ],
+        "command": "task",
+        "edges": [
+          [
+            "n19_0",
+            "ab",
+            "n19_1"
+          ],
+          [
+            "n19_1",
+            "bc",
+            "n19_2"
+          ],
+          [
+            "n19_2",
+            "cd",
+            "n19_3"
+          ],
+          [
+            "n19_0",
+            "shortcut",
+            "n19_3"
+          ],
+          [
+            "n19_0",
+            "dead",
+            "n19_4"
+          ]
+        ],
+        "forbidden": [
+          "shortcut"
+        ],
+        "goal": "n19_3",
+        "start": "n19_0"
+      }
+    }
+  ],
+  "scope": "Original challenge requests and expected results only; no Zero implementation or response traces.",
+  "source_sha256": "f77b69a2f2da0cc2d7b63a3c96d9e339cbf51dcea954724568d7774e297a02e1"
+}

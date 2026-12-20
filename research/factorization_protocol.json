@@ -1,0 +1,9 @@
+{
+  "protocol":"vincent-session10-post-comparison-factorization-20261217",
+  "status":"Targeted intervention after the original comparison revealed that Vincent withheld all six-channel pair forecasts. Original comparison remains immutable. New validation seeds declared before new factorization results.",
+  "profiles":["native_gated_xor","swapped_gated_xor","gated_and","gated_or","random_table","coherent_shift"],
+  "seeds":[10401,10402,10403,10404,10405,10406,10407,10408],
+  "train":32,"audit":16,"queries":16,"sparse_train":16,
+  "design":"All 64 six-bit inputs per world. Independently shuffle channel permutation; caller supplies only raw vectors and observed aggregate output, no local group map, operator or local labels. For coherent_shift, the 16 held-out inputs occupy a withheld two-bit condition with flipped outputs; all 48 development/audit inputs agree with the simple base law. For other profiles train/audit/queries are disjoint random splits. Compare new Vincent factorization at full and sparse evidence, original Vincent numeric full/preferred, and external Zero raw tree and width-two table on the same fixed full evidence. Apply identical exact audit gate (all audit forecasts must be correct; no audit labels used in fitting). Also replay matching original six-bit raw test (post hoc, not fresh validation).",
+  "limitations":"Static raw six-bit observation contract only; not replacing Zero's acquired adaptive probe instrument lifecycle or demonstrating general cognition. Truth-table factorization is an authored bounded language. Exact consensus can be wrong outside it."
+}

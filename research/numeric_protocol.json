@@ -1,0 +1,16 @@
+{
+  "protocol": "vincent-session5-numeric-20261217",
+  "development_seeds": [5130,5131,5132,5133,5134,5135],
+  "validation_seeds": [6170,6171,6172,6173,6174,6175],
+  "families": ["affine_sum","endpoint_product","span","distinct","runs","ascending_gaps","duplicate_count","endpoint_gcd","unique_sum","compare_endpoints","gcd_all","variation"],
+  "negative_families": ["cubic_sum","index_weighted","hidden_regime"],
+  "initial": 5,
+  "eligible_pool": 16,
+  "near_queries": 4,
+  "far_queries": 4,
+  "additional_observations_each_arm": 4,
+  "audit_inputs": 4,
+  "scoring": "Exact integers only. Full consensus, shortest-witness preference, positional preference, raw aggregate preference. Query labels supplied to evaluator only. Active and random acquire equal counts; the active arm falls back to first remaining legal row if no suggestion. Development/validation seeds are project-authored, not independent blind benchmarks. Historical data not used to fit synthetic task rules.",
+  "negative_scoring": "Score out-of-class prior predictions, then apply preselected independent audit observations without fitting their labels. Count withdrawal, remaining false predictions and unrecognized errors.",
+  "shift_scoring": "Fit an affine sum in source; retain the original model while changing the hidden law in target. Preselected target audit labels may withdraw but never refit source predictions. No claim of automatic shift detection without observation."
+}

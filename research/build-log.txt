@@ -1,0 +1,10 @@
+WARNING: The directory '/home/oai/.cache/pip' or its parent directory is not owned or is not writable by the current user. The cache has been disabled. Check the permissions and owner of that directory. If executing pip with sudo, you should use sudo's -H flag.
+Processing /mnt/data/IX-Vincent
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): finished with status 'done'
+Building wheels for collected packages: ix-vincent
+  Building wheel for ix-vincent (pyproject.toml): started
+  Building wheel for ix-vincent (pyproject.toml): finished with status 'done'
+  Created wheel for ix-vincent: filename=ix_vincent-1.0.0-py3-none-any.whl size=19926 sha256=4d67962fa6b652d9956dfdf2eade227e3b14b00bf3f485db2ddc0fdfc83f2997
+  Stored in directory: /tmp/pip-ephem-wheel-cache-fpt_zzvg/wheels/3b/33/22/b744b2e0a5092a0e52d93e4342fc53d58e0e2acae6d9dcc0ba
+Successfully built ix-vincent

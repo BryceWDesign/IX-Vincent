@@ -1,0 +1,17 @@
+127.0.0.1 - - [17/Dec/2026 22:23:33] "POST /api/session HTTP/1.1" 201 -
+127.0.0.1 - - [17/Dec/2026 22:23:33] "POST /api/chat HTTP/1.1" 200 -
+127.0.0.1 - - [17/Dec/2026 22:23:33] "POST /api/chat HTTP/1.1" 200 -
+127.0.0.1 - - [17/Dec/2026 22:23:33] "POST /api/chat HTTP/1.1" 200 -
+127.0.0.1 - - [17/Dec/2026 22:23:33] "POST /api/chat HTTP/1.1" 200 -
+127.0.0.1 - - [17/Dec/2026 22:23:33] "POST /api/chat HTTP/1.1" 200 -
+127.0.0.1 - - [17/Dec/2026 22:23:33] "POST /api/chat HTTP/1.1" 200 -
+127.0.0.1 - - [17/Dec/2026 22:23:33] "POST /api/chat HTTP/1.1" 200 -
+127.0.0.1 - - [17/Dec/2026 22:23:33] "POST /api/chat HTTP/1.1" 200 -
+127.0.0.1 - - [17/Dec/2026 22:23:33] "POST /api/chat HTTP/1.1" 200 -
+127.0.0.1 - - [17/Dec/2026 22:23:33] "POST /api/chat HTTP/1.1" 200 -
+127.0.0.1 - - [17/Dec/2026 22:23:33] "POST /api/chat HTTP/1.1" 200 -
+127.0.0.1 - - [17/Dec/2026 22:23:33] "POST /api/chat HTTP/1.1" 200 -
+127.0.0.1 - - [17/Dec/2026 22:23:33] "POST /api/chat HTTP/1.1" 200 -
+127.0.0.1 - - [17/Dec/2026 22:23:33] "POST /api/chat HTTP/1.1" 200 -
+127.0.0.1 - - [17/Dec/2026 22:23:33] "POST /api/chat HTTP/1.1" 200 -
+HTTP arithmetic, evidence revision, logic, notes, retrieval, original planning: PASS

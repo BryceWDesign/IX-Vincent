@@ -1,0 +1,18 @@
+{
+  "parent_archive": "IX-Vincent-1.0.0-Session-7-Unfamiliar-World-Learning.zip",
+  "parent_sha256": "19d43adf8aeb6a78b46f7f91808aada905db2d5f45065800b36ed74de4befbd1",
+  "parent_manifest_entries": 179,
+  "unchanged_entries": 172,
+  "modified_entries": [
+    ".github/workflows/ci.yml",
+    "CONVERSATION.md",
+    "README.md",
+    "vincent/__main__.py",
+    "vincent/chat.py",
+    "vincent/dialogue.py",
+    "vincent/static/index.html"
+  ],
+  "deleted_entries": [],
+  "license_unchanged": true,
+  "package_metadata_unchanged": true
+}

@@ -1,0 +1,48 @@
+{
+  "scope": "Reran supplied Milestone 1 evaluation script against upgraded Vincent; prior Zero outcomes read from archived records. No Zero code executed or imported. Identical outcome counts; no general-capability parity.",
+  "summary": {
+    "arithmetic": {
+      "unsupported": 40
+    },
+    "evidence_question": {
+      "unsupported": 48
+    },
+    "evidence_setup": {
+      "unsupported": 60
+    },
+    "fresh_absent": {
+      "pass": 20
+    },
+    "fresh_available": {
+      "pass": 20
+    },
+    "fresh_excluded": {
+      "pass": 20
+    },
+    "fresh_open": {
+      "unsupported": 12
+    },
+    "fresh_revision": {
+      "pass": 12
+    },
+    "fresh_unconfirmed": {
+      "pass": 20
+    },
+    "local_research": {
+      "unsupported": 8
+    },
+    "open_question": {
+      "unsupported": 8
+    },
+    "rephrased_local_research": {
+      "unsupported": 3
+    },
+    "route": {
+      "pass": 20
+    },
+    "v10_pair": {
+      "not_run": 256
+    }
+  },
+  "zero_record_sha256": "f77b69a2f2da0cc2d7b63a3c96d9e339cbf51dcea954724568d7774e297a02e1"
+}

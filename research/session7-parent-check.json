@@ -1,0 +1,16 @@
+{
+  "parent_archive_sha256": "5078313cedf8ee4fdd38cfc8696501e3d2a53d728172b8c7178afd981db1dee0",
+  "parent_manifest_verified": 148,
+  "unchanged": 141,
+  "changed_paths": [
+    ".github/workflows/ci.yml",
+    "CONVERSATION.md",
+    "README.md",
+    "vincent/__main__.py",
+    "vincent/chat.py",
+    "vincent/dialogue.py",
+    "vincent/static/index.html"
+  ],
+  "missing_paths": [],
+  "license_and_version_bytes_unchanged": true
+}

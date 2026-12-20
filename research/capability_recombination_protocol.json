@@ -1,0 +1,13 @@
+{
+  "protocol":"vincent-session9-independent-capability-recombination-20261217",
+  "seeds":[9961,9962,9963,9964,9965,9966,9967,9968],
+  "families":[
+    {"name":"integration_and_rotation","a":["prefix","add1"],"b":["rotate","mix"],"c":["A","B"],"d":["C","B"]},
+    {"name":"magnitude_and_reverse","a":["diff","abs"],"b":["reverse","prefix"],"c":["B","A"],"d":["A","C"]},
+    {"name":"scaling_and_magnitude","a":["double","diff"],"b":["rotate","abs"],"c":["A","B"],"d":["C","A"]},
+    {"name":"order_and_mixture","a":["sort","diff"],"b":["mix","neg"],"c":["B","A"],"d":["C","B"]}
+  ],
+  "train":5,"audit":3,"queries":8,
+  "design":"Two separately authored primitive-pair source tasks; the learner may reuse either source but receives no target composition hint. The third stage combines both and the fourth uses the combination. Equal target observations across arms. Ablate one or both acquired source skills, and remove combined skill before fourth task. Compare exhaustive fresh four-primitive search on the third and fourth. Afterward present a contradictory declared observation for source A; record descendants revoked and independently learned B preserved. This contradicts a capability contract, not proof of physical truth. Use new seeds and task combinations not chosen on these results.",
+  "scoring":"Exact held-out output, audit-gated full and preferred consensus, parent sets, generation and work. Report semantic shortening or failure to form dependency rather than counting mere correct outputs as genuine two-parent formation."
+}

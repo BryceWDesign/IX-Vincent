@@ -1,0 +1,18 @@
+{
+  "parent_archive": "IX-Vincent-1.0.0-Session-8-Knowledge-Transfer.zip",
+  "parent_sha256": "f3a1015ccf065f5a6956e67295238e26261aecd30c146686c5d5fe3ce2b7f77a",
+  "parent_manifest_entries": 210,
+  "unchanged_entries": 203,
+  "modified_entries": [
+    ".github/workflows/ci.yml",
+    "CONVERSATION.md",
+    "README.md",
+    "vincent/__main__.py",
+    "vincent/chat.py",
+    "vincent/dialogue.py",
+    "vincent/static/index.html"
+  ],
+  "deleted_entries": [],
+  "license_unchanged": true,
+  "package_metadata_unchanged": true
+}

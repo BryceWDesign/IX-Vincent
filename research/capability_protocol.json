@@ -1,0 +1,24 @@
+{
+  "protocol":"vincent-session9-cumulative-executable-composition-20261217",
+  "development_seeds":[9101,9102,9103,9104],
+  "validation_seeds":[9901,9902,9903,9904,9905,9906,9907,9908],
+  "families":[
+    {"name":"integrating_offset","first":["prefix","add1"],"second":["A","A"],"third":["B","B"]},
+    {"name":"difference_magnitude","first":["diff","abs"],"second":["A","A"],"third":["B","A"]},
+    {"name":"rotated_mix","first":["rotate","mix"],"second":["A","neg"],"third":["B","B"]},
+    {"name":"reversed_accumulation","first":["reverse","prefix"],"second":["A","A"],"third":["A","B"]},
+    {"name":"doubling_difference","first":["double","diff"],"second":["abs","A"],"third":["B","B"]},
+    {"name":"ordered_difference","first":["sort","diff"],"second":["A","reverse"],"third":["B","A"]}
+  ],
+  "train":5,"audit":3,"queries":8,
+  "counterexample_seeds":[9951,9952,9953,9954,9955,9956,9957,9958],
+  "arms":{
+    "cumulative":"learn from each stage independently, audited promotion then two-token search over primitives plus acquired macros; no query labels supplied",
+    "fresh_two":"same observations and audit, same token depth without acquired macros",
+    "frozen_first":"same observations and audit, only stage-one acquired macro active",
+    "fresh_four":"same observations and audit, exhaustive raw primitive chain up to four tokens; greater search budget and same expanded reach for all stage-two targets",
+    "unrelated":"cumulative library versus fresh at new unrelated target"
+  },
+  "scoring":"Exact whole-vector predictions, full and shortest-token consensus separately, gated by all matching audit candidates (audit does not select/refit). Queries disjoint from train/audit within each chain. Report all wrong and withheld outputs, actual encoding attempts, candidate-input executions, primitive steps, and vector elements. Count each prior acquisition once. Promote only on completed nontrivial search and satisfactory independent audit, record content-addressed provenance and later counterexample closure.",
+  "limits":"Authored primitives and task family structure; frozen generated seeds, not external blind evaluation. Stage-three semantic equivalence may shorten some fixture laws. Fresh-four never has more than four primitive tokens, so not equivalent expressive reach to all cumulative stages. No general AGI or new primitive invention claim."
+}

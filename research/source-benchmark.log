@@ -1,0 +1,36 @@
+{
+  "isolated_calibrated": {
+    "full": {
+      "correct": 80,
+      "withheld": 16
+    },
+    "preferred": {
+      "correct": 96
+    }
+  },
+  "misdeclared_isolated": {
+    "full": {
+      "withheld": 16,
+      "wrong": 80
+    },
+    "preferred": {
+      "wrong": 96
+    }
+  },
+  "misdeclared_shared": {
+    "full": {
+      "withheld": 96
+    },
+    "preferred": {
+      "withheld": 96
+    }
+  },
+  "uncalibrated_duplicates": {
+    "full": {
+      "withheld": 96
+    },
+    "preferred": {
+      "withheld": 96
+    }
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "initial": [
+    "broken_handle",
+    "spare_wood",
+    "tool"
+  ],
+  "goal": [
+    "usable_drawer"
+  ],
+  "unit": "minutes",
+  "actions": [
+    {
+      "name": "Buy replacement handle",
+      "requires": [
+        "broken_handle"
+      ],
+      "adds": [
+        "usable_drawer"
+      ],
+      "removes": [],
+      "cost": 90,
+      "conventional": true,
+      "status": "available"
+    },
+    {
+      "name": "Install handle",
+      "requires": [
+        "broken_handle",
+        "handle"
+      ],
+      "adds": [
+        "usable_drawer"
+      ],
+      "removes": [
+        "broken_handle",
+        "handle"
+      ],
+      "cost": 5,
+      "conventional": false,
+      "status": "available"
+    },
+    {
+      "name": "Shape spare wood",
+      "requires": [
+        "spare_wood",
+        "tool"
+      ],
+      "adds": [
+        "handle"
+      ],
+      "removes": [
+        "spare_wood"
+      ],
+      "cost": 12,
+      "conventional": false,
+      "status": "available"
+    },
+    {
+      "name": "Wait for delivery",
+      "requires": [],
+      "adds": [
+        "package"
+      ],
+      "removes": [],
+      "cost": 120,
+      "conventional": true,
+      "status": "available"
+    }
+  ]
+}

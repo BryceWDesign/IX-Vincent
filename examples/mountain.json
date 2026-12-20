@@ -1,0 +1,43 @@
+{
+  "initial": [
+    "at_A",
+    "truck"
+  ],
+  "goal": [
+    "at_B"
+  ],
+  "unit": "minutes",
+  "actions": [
+    {
+      "name": "Drive conventional road",
+      "requires": [
+        "at_A"
+      ],
+      "adds": [
+        "at_B"
+      ],
+      "removes": [
+        "at_A"
+      ],
+      "cost": 240,
+      "conventional": true,
+      "status": "available"
+    },
+    {
+      "name": "Use mountain trail (hypothetical)",
+      "requires": [
+        "at_A",
+        "truck"
+      ],
+      "adds": [
+        "at_B"
+      ],
+      "removes": [
+        "at_A"
+      ],
+      "cost": 40,
+      "conventional": false,
+      "status": "unconfirmed"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "assumption_review": {
+    "problem": {
+      "initial": [
+        "request"
+      ],
+      "goal": [
+        "received"
+      ],
+      "unit": "hypothetical minutes",
+      "actions": [
+        {
+          "name": "Deliver digitally",
+          "requires": [
+            "request"
+          ],
+          "adds": [
+            "received"
+          ],
+          "removes": [],
+          "cost": 4,
+          "conventional": false,
+          "status": "available"
+        },
+        {
+          "name": "Deliver printed copy",
+          "requires": [
+            "request"
+          ],
+          "adds": [
+            "received",
+            "printed"
+          ],
+          "removes": [],
+          "cost": 30,
+          "conventional": true,
+          "status": "available"
+        },
+        {
+          "name": "Deliver printed and bound copy",
+          "requires": [
+            "request"
+          ],
+          "adds": [
+            "received",
+            "printed",
+            "bound"
+          ],
+          "removes": [],
+          "cost": 60,
+          "conventional": true,
+          "status": "available"
+        }
+      ]
+    },
+    "soft_goals": [
+      "printed",
+      "bound"
+    ]
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "cross_slot_pair": {
+    "full": {
+      "wrong": 192
+    },
+    "audited": {
+      "wrong": 192
+    },
+    "coverage_audited": {
+      "withheld": 192
+    }
+  },
+  "cross_slot_triple": {
+    "full": {
+      "wrong": 92,
+      "correct": 94,
+      "withheld": 6
+    },
+    "audited": {
+      "wrong": 88,
+      "correct": 88,
+      "withheld": 16
+    },
+    "coverage_audited": {
+      "withheld": 104,
+      "correct": 88
+    }
+  }
+}

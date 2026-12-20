@@ -1,0 +1,85 @@
+{
+  "transfer": {
+    "problem": {
+      "initial": [
+        "ready:cart",
+        "empty:crate"
+      ],
+      "goal": [
+        "filled:crate"
+      ],
+      "unit": "hypothetical minutes",
+      "actions": [
+        {
+          "name": "Order a filled crate",
+          "requires": [],
+          "adds": [
+            "filled:crate"
+          ],
+          "removes": [],
+          "cost": 90,
+          "conventional": true,
+          "status": "available"
+        }
+      ]
+    },
+    "target": {
+      "entities": [
+        "cart",
+        "crate",
+        "desk"
+      ],
+      "relations": [
+        [
+          "cart",
+          "fits",
+          "crate"
+        ],
+        [
+          "crate",
+          "near",
+          "desk"
+        ]
+      ]
+    },
+    "episodes": [
+      {
+        "id": "prior_transfer",
+        "scene": {
+          "entities": [
+            "tray",
+            "box"
+          ],
+          "relations": [
+            [
+              "tray",
+              "fits",
+              "box"
+            ]
+          ]
+        },
+        "before": [
+          [
+            "ready",
+            "tray"
+          ],
+          [
+            "empty",
+            "box"
+          ]
+        ],
+        "after": [
+          [
+            "ready",
+            "tray"
+          ],
+          [
+            "filled",
+            "box"
+          ]
+        ],
+        "target_cost": 12
+      }
+    ]
+  }
+}

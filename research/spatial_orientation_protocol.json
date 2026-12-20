@@ -1,0 +1,10 @@
+{
+ "purpose":"Follow-up to authored rotated-motif failure. Add an optional dihedral-normalized motif hypothesis, not as a special case for individual ARC tasks. Keep default frozen baseline and all external scores unchanged. Test whether a selected observation distinguishes orientation equivalence from exact translation.",
+ "seeds":[9181,9182,9183,9184,9185,9186,9187,9188,9189,9190,9191,9192,9193,9194,9195,9196],
+ "train_examples":4,
+ "eligible_examples":6,
+ "queries":3,
+ "inquiry_budget":1,
+ "profiles":["rotated_motif_transfer","equal_area_unique"],
+ "scoring":"Output grids exact. Same train/test/eligible data for default and orientation-expanded grammar; compare initial and equal-budget active/random inquiry. No ARC task labels used in extension design. Test seeds not used in previous control, still project-authored."
+}

@@ -1,0 +1,8 @@
+spatial-results: byte-identical
+spatial-controls-results: byte-identical
+spatial-orientation-results: byte-identical
+spatial-comparison-results: byte-identical
+world-results: byte-identical
+world-historical-results: byte-identical
+history-results: byte-identical
+world-corroboration-results: byte-identical

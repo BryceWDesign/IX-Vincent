@@ -1,0 +1,10 @@
+results: byte-identical
+discovery-results: byte-identical
+foundation-results: byte-identical
+invention-results: byte-identical
+independence-results: byte-identical
+independence-validation: byte-identical
+dialogue-results: byte-identical
+source-results: byte-identical
+algebra-results: byte-identical
+zero-comparison-results: byte-identical (separate live Zero common-task regression)

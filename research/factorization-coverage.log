@@ -1,0 +1,58 @@
+{
+  "stable": {
+    "full": {
+      "correct": 188,
+      "withheld": 4
+    },
+    "audited": {
+      "withheld": 16,
+      "correct": 176
+    },
+    "coverage_audited": {
+      "withheld": 16,
+      "correct": 176
+    }
+  },
+  "pair_shift": {
+    "full": {
+      "withheld": 192
+    },
+    "audited": {
+      "withheld": 192
+    },
+    "coverage_audited": {
+      "withheld": 192
+    }
+  },
+  "triple_shift": {
+    "full": {
+      "withheld": 96,
+      "correct": 96
+    },
+    "audited": {
+      "withheld": 96,
+      "correct": 96
+    },
+    "coverage_audited": {
+      "withheld": 96,
+      "correct": 96
+    }
+  },
+  "four_channel_shift": {
+    "full": {
+      "wrong": 44,
+      "correct": 143,
+      "withheld": 5
+    },
+    "audited": {
+      "wrong": 44,
+      "correct": 132,
+      "withheld": 16
+    },
+    "coverage_audited": {
+      "wrong": 44,
+      "correct": 132,
+      "withheld": 16
+    }
+  }
+}

@@ -1,0 +1,109 @@
+{
+  "knowledge_transfer": {
+    "source": [
+      {
+        "input": [
+          8,
+          7,
+          3
+        ],
+        "output": 5
+      },
+      {
+        "input": [
+          4,
+          2,
+          3
+        ],
+        "output": 2
+      },
+      {
+        "input": [
+          -5,
+          4,
+          2
+        ],
+        "output": -1
+      },
+      {
+        "input": [
+          17,
+          -5,
+          4
+        ],
+        "output": 3
+      },
+      {
+        "input": [
+          7,
+          11,
+          5
+        ],
+        "output": 3
+      },
+      {
+        "input": [
+          -6,
+          -9,
+          2
+        ],
+        "output": -8
+      },
+      {
+        "input": [
+          20,
+          1,
+          3
+        ],
+        "output": 7
+      },
+      {
+        "input": [
+          3,
+          2,
+          7
+        ],
+        "output": 0
+      }
+    ],
+    "target": [
+      {
+        "input": [
+          3,
+          8,
+          7
+        ],
+        "output": 5
+      },
+      {
+        "input": [
+          2,
+          -5,
+          4
+        ],
+        "output": -1
+      },
+      {
+        "input": [
+          7,
+          3,
+          2
+        ],
+        "output": 0
+      }
+    ],
+    "queries": [
+      [
+        5,
+        7,
+        11
+      ],
+      [
+        3,
+        20,
+        1
+      ]
+    ],
+    "fallback": true
+  }
+}

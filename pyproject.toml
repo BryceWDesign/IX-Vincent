@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+[project]
+name = "ix-vincent"
+version = "1.0.0"
+description = "Bounded alternative planning and objective reconstruction research"
+requires-python = ">=3.11"
+authors = [{name = "Bryce Lovell"}]
+license = {file = "LICENSE"}
+readme = "README.md"
+dependencies = []
+[project.scripts]
+ix-vincent = "vincent.__main__:main"
+[tool.setuptools]
+packages = ["vincent"]
+[tool.setuptools.package-data]
+vincent = ["static/*"]

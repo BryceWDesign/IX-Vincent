@@ -1,0 +1,5 @@
+Initial: {'tal': {'correct': 48, 'wrong': 0, 'abstain': 0}, 'vrek': {'correct': 48, 'wrong': 0, 'abstain': 0}, 'sorn': {'correct': 48, 'wrong': 0, 'abstain': 0}}
+Shift: {'before_detection': {'correct': 1, 'wrong': 47, 'abstain': 0}, 'after_detection': {'correct': 0, 'wrong': 0, 'abstain': 48}, 'recovery': {'correct': 48, 'wrong': 0, 'abstain': 0}}
+Monitoring: {'status': 'revision_started', 'observations': 6, 'report': {'status': 'investigating', 'queries': 0, 'work_proxy': 0, 'development_rows': 6, 'draft_components': [], 'unresolved_components': [0, 1, 2, 3], 'total_components': 4, 'revision': 2, 'active_components': [0, 1, 3]}}
+Recovery audit: {'status': 'audited', 'queries': 24, 'work_proxy': 1187348, 'development_rows': 30, 'draft_components': [0, 1, 2, 3], 'unresolved_components': [], 'total_components': 4, 'revision': 2, 'active_components': [0, 1, 2, 3], 'retained': [0, 1, 3], 'promoted_components': [2], 'rejected': [], 'complete': True}
+Plans: True True

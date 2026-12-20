@@ -1,0 +1,8 @@
+{
+ "purpose":"Follow-up to coherent misleading-prefix failure. Predeclared fresh seeds, one initial target receipt plus one additional observation from same unlabeled pool. Compare novelty-first challenge inquiry vs random, with source prior adaptation only after observed contradictions.",
+ "seeds":[8991,8992,8993,8994,8995,8996,8997,8998,8999,9000,9001,9002],
+ "profiles":["misleading_prefix","matched","unrelated"],
+ "pool":12,
+ "queries":8,
+ "scoring":"Exact full and preferred predictions; prior invalidations, incorrect forecasts, withheld. Novelty is new feature sign/range exposure, not verified causal knowledge. Pool contains both positive and negative values; evaluator generates outputs independently and reveals only selected label. The misleading true law has a conditional outside the finite grammar. No audit label fitting."
+}

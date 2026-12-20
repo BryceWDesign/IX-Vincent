@@ -1,0 +1,13 @@
+{
+  "protocol":"vincent-session6-spatial-20261217",
+  "development_seeds":[6011,6012,6013,6014,6015,6016],
+  "validation_seeds":[7611,7612,7613,7614,7615,7616,7617,7618],
+  "families":["rotate90","mirror_columns","scale2","crop_foreground","select_largest","select_smallest","select_unique_shape","select_repeated_shape","select_widest","remove_border","keep_largest","fill_box","extract_multicolor","rotate_selected","palette_remap","select_bottom"],
+  "train_examples":3,
+  "test_examples":3,
+  "eligible_examples":4,
+  "additional_observations":1,
+  "scoring":"Whole-grid exact match only, including dimensions. Report full-consensus and shortest-witness predictions separately, with wrong and withheld. Pixel-only comparison uses same inference but excludes object primitives. Fresh generated layouts, remapped palettes, and wider target coordinates; project-authored grammar-aligned tasks, not blind external evaluation.",
+  "external":"ARC-AGI-1 upstream training split, all 400 task files from the archived commit 399030444e0ab0cc8b4e199870fb20b863846f34. No task-ID handling, no tuning on external task labels or cherry-picking. Score all test pairs and all-task exact matches; no official ARC score or private leaderboard.",
+  "negative":"Contradiction, no candidate, hidden world changes, unseen palette. Record pre-audit false outputs; audit labels never fit models. Evaluate all attempted tasks."
+}

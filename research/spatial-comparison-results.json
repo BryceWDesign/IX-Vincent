@@ -1,0 +1,267 @@
+{
+  "arms": {
+    "vincent_expanded_full": {
+      "score": {
+        "correct": 4,
+        "exact_task": 4,
+        "withheld": 415,
+        "wrong": 0
+      },
+      "solved": [
+        "60c09cac",
+        "9a4bb226",
+        "ce8d95cc",
+        "e1baa8a4"
+      ]
+    },
+    "vincent_expanded_preferred": {
+      "score": {
+        "correct": 5,
+        "exact_task": 5,
+        "withheld": 414,
+        "wrong": 0
+      },
+      "solved": [
+        "60c09cac",
+        "9a4bb226",
+        "cd3c21df",
+        "ce8d95cc",
+        "e1baa8a4"
+      ]
+    },
+    "vincent_pixel_full": {
+      "score": {
+        "correct": 3,
+        "exact_task": 3,
+        "withheld": 416,
+        "wrong": 0
+      },
+      "solved": [
+        "60c09cac",
+        "ce8d95cc",
+        "e1baa8a4"
+      ]
+    },
+    "vincent_pixel_preferred": {
+      "score": {
+        "correct": 3,
+        "exact_task": 3,
+        "withheld": 416,
+        "wrong": 0
+      },
+      "solved": [
+        "60c09cac",
+        "ce8d95cc",
+        "e1baa8a4"
+      ]
+    },
+    "zero_archived_fixed": {
+      "overlap_with_vincent_preferred": [
+        "60c09cac"
+      ],
+      "score": {
+        "correct": 11,
+        "exact_task": 11,
+        "withheld": 407,
+        "wrong": 1
+      },
+      "solved": [
+        "0692e18c",
+        "27f8ce4f",
+        "5b6cbef5",
+        "60c09cac",
+        "68b67ca3",
+        "73182012",
+        "ad7e01d0",
+        "ae58858e",
+        "be03b35f",
+        "ca8f78db",
+        "ccd554ac"
+      ],
+      "vincent_only": [
+        "9a4bb226",
+        "cd3c21df",
+        "ce8d95cc",
+        "e1baa8a4"
+      ],
+      "zero_only": [
+        "0692e18c",
+        "27f8ce4f",
+        "5b6cbef5",
+        "68b67ca3",
+        "73182012",
+        "ad7e01d0",
+        "ae58858e",
+        "be03b35f",
+        "ca8f78db",
+        "ccd554ac"
+      ]
+    },
+    "zero_archived_geometry": {
+      "overlap_with_vincent_preferred": [
+        "60c09cac"
+      ],
+      "score": {
+        "correct": 11,
+        "exact_task": 11,
+        "withheld": 408,
+        "wrong": 0
+      },
+      "solved": [
+        "0692e18c",
+        "27f8ce4f",
+        "3194b014",
+        "5b6cbef5",
+        "60c09cac",
+        "68b67ca3",
+        "73182012",
+        "ad7e01d0",
+        "ae58858e",
+        "ca8f78db",
+        "ccd554ac"
+      ],
+      "vincent_only": [
+        "9a4bb226",
+        "cd3c21df",
+        "ce8d95cc",
+        "e1baa8a4"
+      ],
+      "zero_only": [
+        "0692e18c",
+        "27f8ce4f",
+        "3194b014",
+        "5b6cbef5",
+        "68b67ca3",
+        "73182012",
+        "ad7e01d0",
+        "ae58858e",
+        "ca8f78db",
+        "ccd554ac"
+      ]
+    },
+    "zero_archived_learned": {
+      "overlap_with_vincent_preferred": [
+        "60c09cac"
+      ],
+      "score": {
+        "correct": 11,
+        "exact_task": 11,
+        "withheld": 407,
+        "wrong": 1
+      },
+      "solved": [
+        "0692e18c",
+        "27f8ce4f",
+        "5b6cbef5",
+        "60c09cac",
+        "68b67ca3",
+        "73182012",
+        "ad7e01d0",
+        "ae58858e",
+        "be03b35f",
+        "ca8f78db",
+        "ccd554ac"
+      ],
+      "vincent_only": [
+        "9a4bb226",
+        "cd3c21df",
+        "ce8d95cc",
+        "e1baa8a4"
+      ],
+      "zero_only": [
+        "0692e18c",
+        "27f8ce4f",
+        "5b6cbef5",
+        "68b67ca3",
+        "73182012",
+        "ad7e01d0",
+        "ae58858e",
+        "be03b35f",
+        "ca8f78db",
+        "ccd554ac"
+      ]
+    },
+    "zero_archived_learned_without_library": {
+      "overlap_with_vincent_preferred": [
+        "60c09cac"
+      ],
+      "score": {
+        "correct": 11,
+        "exact_task": 11,
+        "withheld": 407,
+        "wrong": 1
+      },
+      "solved": [
+        "0692e18c",
+        "27f8ce4f",
+        "5b6cbef5",
+        "60c09cac",
+        "68b67ca3",
+        "73182012",
+        "ad7e01d0",
+        "ae58858e",
+        "be03b35f",
+        "ca8f78db",
+        "ccd554ac"
+      ],
+      "vincent_only": [
+        "9a4bb226",
+        "cd3c21df",
+        "ce8d95cc",
+        "e1baa8a4"
+      ],
+      "zero_only": [
+        "0692e18c",
+        "27f8ce4f",
+        "5b6cbef5",
+        "68b67ca3",
+        "73182012",
+        "ad7e01d0",
+        "ae58858e",
+        "be03b35f",
+        "ca8f78db",
+        "ccd554ac"
+      ]
+    },
+    "zero_archived_native": {
+      "overlap_with_vincent_preferred": [
+        "60c09cac"
+      ],
+      "score": {
+        "correct": 9,
+        "exact_task": 9,
+        "withheld": 409,
+        "wrong": 1
+      },
+      "solved": [
+        "0692e18c",
+        "27f8ce4f",
+        "5b6cbef5",
+        "60c09cac",
+        "68b67ca3",
+        "ad7e01d0",
+        "ae58858e",
+        "ca8f78db",
+        "ccd554ac"
+      ],
+      "vincent_only": [
+        "9a4bb226",
+        "cd3c21df",
+        "ce8d95cc",
+        "e1baa8a4"
+      ],
+      "zero_only": [
+        "0692e18c",
+        "27f8ce4f",
+        "5b6cbef5",
+        "68b67ca3",
+        "ad7e01d0",
+        "ae58858e",
+        "ca8f78db",
+        "ccd554ac"
+      ]
+    }
+  },
+  "scope": "Same 400 public evaluation tasks, 419 test grids. Archival Zero outputs rescored against original target labels; not live runtime and no equal-compute claim. Neither is an official or blind ARC result.",
+  "zero_neutral_records_sha256": "7fd3564b054a22be5c380e17d1bf65b554254de406629cecccbeba63b51f21ab"
+}

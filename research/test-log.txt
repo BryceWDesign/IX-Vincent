@@ -1,0 +1,46 @@
+test_bad_cost (test_core.CoreTests.test_bad_cost) ... ok
+test_bad_delete (test_core.CoreTests.test_bad_delete) ... ok
+test_bad_status (test_core.CoreTests.test_bad_status) ... ok
+test_composition (test_core.CoreTests.test_composition) ... ok
+test_duplicate_name (test_core.CoreTests.test_duplicate_name) ... ok
+test_goal_already (test_core.CoreTests.test_goal_already) ... ok
+test_goal_at_limit (test_core.CoreTests.test_goal_at_limit) ... ok
+test_limit (test_core.CoreTests.test_limit) ... ok
+test_lower_cost_late (test_core.CoreTests.test_lower_cost_late) ... ok
+test_mountain_available (test_core.CoreTests.test_mountain_available) ... ok
+test_mountain_excluded (test_core.CoreTests.test_mountain_excluded) ... ok
+test_mountain_unknown (test_core.CoreTests.test_mountain_unknown) ... ok
+test_multiple_random_state_spaces (test_core.CoreTests.test_multiple_random_state_spaces) ... ok
+test_no_goal_sacrifice (test_core.CoreTests.test_no_goal_sacrifice) ... ok
+test_no_relaxation (test_core.CoreTests.test_no_relaxation) ... ok
+test_repair_after_deletion (test_core.CoreTests.test_repair_after_deletion) ... ok
+test_replay_excluded (test_core.CoreTests.test_replay_excluded) ... ok
+test_replay_incomplete (test_core.CoreTests.test_replay_incomplete) ... ok
+test_replay_invalid_sequence (test_core.CoreTests.test_replay_invalid_sequence) ... ok
+test_replay_unknown (test_core.CoreTests.test_replay_unknown) ... ok
+test_roundtrip (test_core.CoreTests.test_roundtrip) ... ok
+test_unknown_not_improvement (test_core.CoreTests.test_unknown_not_improvement) ... ok
+test_unknown_prerequisite (test_core.CoreTests.test_unknown_prerequisite) ... ok
+test_unreachable (test_core.CoreTests.test_unreachable) ... ok
+test_adapter_mock (test_interface.InterfaceTests.test_adapter_mock) ... ok
+test_chat_example (test_interface.InterfaceTests.test_chat_example) ... ok
+test_chat_followup (test_interface.InterfaceTests.test_chat_followup) ... ok
+test_chat_json (test_interface.InterfaceTests.test_chat_json) ... ok
+test_chat_unsupported (test_interface.InterfaceTests.test_chat_unsupported) ... ok
+test_explicit_confirmation_and_exclusion (test_interface.InterfaceTests.test_explicit_confirmation_and_exclusion) ... ok
+test_http (test_interface.InterfaceTests.test_http) ... 127.0.0.1 - - [17/Dec/2026 20:56:55] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [17/Dec/2026 20:56:55] "GET /app.js HTTP/1.1" 200 -
+127.0.0.1 - - [17/Dec/2026 20:56:55] "GET /style.css HTTP/1.1" 200 -
+127.0.0.1 - - [17/Dec/2026 20:56:55] "POST /api/session HTTP/1.1" 201 -
+127.0.0.1 - - [17/Dec/2026 20:56:55] "POST /api/chat HTTP/1.1" 200 -
+127.0.0.1 - - [17/Dec/2026 20:56:55] "GET /api/session/5d5ef824371d4641971ebc27bd4e9047 HTTP/1.1" 200 -
+127.0.0.1 - - [17/Dec/2026 20:56:55] "POST /api/draft HTTP/1.1" 403 -
+127.0.0.1 - - [17/Dec/2026 20:56:55] "POST /api/session HTTP/1.1" 403 -
+127.0.0.1 - - [17/Dec/2026 20:56:55] "POST /api/chat HTTP/1.1" 400 -
+ok
+test_persistence (test_interface.InterfaceTests.test_persistence) ... ok
+
+----------------------------------------------------------------------
+Ran 32 tests in 0.620s
+
+OK

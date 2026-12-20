@@ -1,0 +1,19 @@
+{
+  "license_unchanged": true,
+  "missing": [],
+  "modified": [
+    ".github/workflows/ci.yml",
+    "CONVERSATION.md",
+    "README.md",
+    "vincent/__main__.py",
+    "vincent/chat.py",
+    "vincent/dialogue.py",
+    "vincent/static/index.html"
+  ],
+  "parent_archive": "IX-Vincent-1.0.0-Session-9-Cognitive-Capability-Formation.zip",
+  "parent_crc_valid": true,
+  "parent_entries": 227,
+  "parent_sha256": "fef50484dd6513962e91717677ec528ae145d0e274a9179dd15b8e0bf03d6a2e",
+  "preserved_entries": 220,
+  "prior_benchmark_artifacts_changed": []
+}

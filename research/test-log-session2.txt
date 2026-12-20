@@ -1,0 +1,220 @@
+test_bad_cost (test_core.CoreTests.test_bad_cost) ... ok
+test_bad_delete (test_core.CoreTests.test_bad_delete) ... ok
+test_bad_status (test_core.CoreTests.test_bad_status) ... ok
+test_composition (test_core.CoreTests.test_composition) ... ok
+test_duplicate_name (test_core.CoreTests.test_duplicate_name) ... ok
+test_goal_already (test_core.CoreTests.test_goal_already) ... ok
+test_goal_at_limit (test_core.CoreTests.test_goal_at_limit) ... ok
+test_limit (test_core.CoreTests.test_limit) ... ok
+test_lower_cost_late (test_core.CoreTests.test_lower_cost_late) ... ok
+test_mountain_available (test_core.CoreTests.test_mountain_available) ... ok
+test_mountain_excluded (test_core.CoreTests.test_mountain_excluded) ... ok
+test_mountain_unknown (test_core.CoreTests.test_mountain_unknown) ... ok
+test_multiple_random_state_spaces (test_core.CoreTests.test_multiple_random_state_spaces) ... ok
+test_no_goal_sacrifice (test_core.CoreTests.test_no_goal_sacrifice) ... ok
+test_no_relaxation (test_core.CoreTests.test_no_relaxation) ... ok
+test_repair_after_deletion (test_core.CoreTests.test_repair_after_deletion) ... ok
+test_replay_excluded (test_core.CoreTests.test_replay_excluded) ... ok
+test_replay_incomplete (test_core.CoreTests.test_replay_incomplete) ... ok
+test_replay_invalid_sequence (test_core.CoreTests.test_replay_invalid_sequence) ... ok
+test_replay_unknown (test_core.CoreTests.test_replay_unknown) ... ok
+test_roundtrip (test_core.CoreTests.test_roundtrip) ... ok
+test_unknown_not_improvement (test_core.CoreTests.test_unknown_not_improvement) ... ok
+test_unknown_prerequisite (test_core.CoreTests.test_unknown_prerequisite) ... ok
+test_unreachable (test_core.CoreTests.test_unreachable) ... ok
+test_absent_action_formed (test_discovery.DiscoveryTests.test_absent_action_formed) ... ok
+test_blocked_pair (test_discovery.DiscoveryTests.test_blocked_pair) ... ok
+test_chat_json_and_switch (test_discovery.DiscoveryTests.test_chat_json_and_switch) ... ok
+test_chat_persistence (test_discovery.DiscoveryTests.test_chat_persistence) ... ok
+test_compose_two_novel_actions (test_discovery.DiscoveryTests.test_compose_two_novel_actions) ... ok
+test_excluded_effect_not_renamed (test_discovery.DiscoveryTests.test_excluded_effect_not_renamed) ... ok
+test_http_discovery (test_discovery.DiscoveryTests.test_http_discovery) ... 127.0.0.1 - - [17/Dec/2026 23:02:23] "POST /api/session HTTP/1.1" 201 -
+127.0.0.1 - - [17/Dec/2026 23:02:23] "POST /api/chat HTTP/1.1" 200 -
+127.0.0.1 - - [17/Dec/2026 23:02:23] "POST /api/chat HTTP/1.1" 200 -
+ok
+test_inquiry_and_revision (test_discovery.DiscoveryTests.test_inquiry_and_revision) ... ok
+test_missing_attribute (test_discovery.DiscoveryTests.test_missing_attribute) ... ok
+test_no_evidence (test_discovery.DiscoveryTests.test_no_evidence) ... ok
+test_preserve_goal_and_consumption (test_discovery.DiscoveryTests.test_preserve_goal_and_consumption) ... ok
+test_random_ground_transfer (test_discovery.DiscoveryTests.test_random_ground_transfer) ... /mnt/data/vincent_session2/IX-Vincent/vincent/discovery.py:38: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f4f0c14bb50>
+  return all(row[i] == value for i, value in rule)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/vincent_session2/IX-Vincent/vincent/discovery.py:38: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f4f0c14bd30>
+  return all(row[i] == value for i, value in rule)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/vincent_session2/IX-Vincent/vincent/discovery.py:38: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f4f0bfd66b0>
+  return all(row[i] == value for i, value in rule)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/vincent_session2/IX-Vincent/vincent/discovery.py:38: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f4f0bfd6890>
+  return all(row[i] == value for i, value in rule)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/vincent_session2/IX-Vincent/vincent/discovery.py:38: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f4f0bfd67a0>
+  return all(row[i] == value for i, value in rule)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/vincent_session2/IX-Vincent/vincent/discovery.py:38: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f4f0bfd6980>
+  return all(row[i] == value for i, value in rule)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/vincent_session2/IX-Vincent/vincent/discovery.py:38: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f4f0bfd6a70>
+  return all(row[i] == value for i, value in rule)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/vincent_session2/IX-Vincent/vincent/discovery.py:38: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f4f0bfd6b60>
+  return all(row[i] == value for i, value in rule)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/vincent_session2/IX-Vincent/vincent/discovery.py:38: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f4f0bfd6f20>
+  return all(row[i] == value for i, value in rule)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/vincent_session2/IX-Vincent/vincent/discovery.py:38: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f4f0bfd7010>
+  return all(row[i] == value for i, value in rule)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/vincent_session2/IX-Vincent/vincent/discovery.py:38: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f4f0bfd7100>
+  return all(row[i] == value for i, value in rule)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/vincent_session2/IX-Vincent/vincent/discovery.py:38: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f4f0bfd71f0>
+  return all(row[i] == value for i, value in rule)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_retract_conflict (test_discovery.DiscoveryTests.test_retract_conflict) ... ok
+test_rule_class_limit (test_discovery.DiscoveryTests.test_rule_class_limit) ... ok
+test_validation (test_discovery.DiscoveryTests.test_validation) ... ok
+test_arithmetic_random (test_foundations.FoundationsTests.test_arithmetic_random) ... ok
+test_boolean (test_foundations.FoundationsTests.test_boolean) ... ok
+test_cycle (test_foundations.FoundationsTests.test_cycle) ... ok
+test_document_grounding (test_foundations.FoundationsTests.test_document_grounding) ... ok
+test_evidence_revision (test_foundations.FoundationsTests.test_evidence_revision) ... ok
+test_exact_arithmetic (test_foundations.FoundationsTests.test_exact_arithmetic) ... ok
+test_indirect_conflict (test_foundations.FoundationsTests.test_indirect_conflict) ... ok
+test_logic_reject (test_foundations.FoundationsTests.test_logic_reject) ... ok
+test_migration (test_foundations.FoundationsTests.test_migration) ... ok
+test_negative_evidence (test_foundations.FoundationsTests.test_negative_evidence) ... ok
+test_random_reachability (test_foundations.FoundationsTests.test_random_reachability) ... ok
+test_reject_arithmetic (test_foundations.FoundationsTests.test_reject_arithmetic) ... ok
+test_session_context (test_foundations.FoundationsTests.test_session_context) ... /usr/lib/python3.13/re/__init__.py:278: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f4f0c14bb50>
+  return _compile(pattern, flags).findall(string)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/re/__init__.py:278: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f4f0bfd6110>
+  return _compile(pattern, flags).findall(string)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/re/__init__.py:278: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f4f0c14b790>
+  return _compile(pattern, flags).findall(string)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/re/__init__.py:278: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f4f0c14bd30>
+  return _compile(pattern, flags).findall(string)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/re/__init__.py:278: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f4f0c14b5b0>
+  return _compile(pattern, flags).findall(string)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/re/__init__.py:278: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f4f0bfd5f30>
+  return _compile(pattern, flags).findall(string)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/re/__init__.py:278: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f4f0bfd71f0>
+  return _compile(pattern, flags).findall(string)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/re/__init__.py:278: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f4f0bfd7100>
+  return _compile(pattern, flags).findall(string)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/re/__init__.py:278: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f4f0bfd7010>
+  return _compile(pattern, flags).findall(string)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/re/__init__.py:278: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f4f0bfd6f20>
+  return _compile(pattern, flags).findall(string)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/re/__init__.py:278: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f4f0bfd6b60>
+  return _compile(pattern, flags).findall(string)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/re/__init__.py:278: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f4f0bfd6a70>
+  return _compile(pattern, flags).findall(string)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/re/__init__.py:278: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f4f0bfd6980>
+  return _compile(pattern, flags).findall(string)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/re/__init__.py:278: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f4f0bfd67a0>
+  return _compile(pattern, flags).findall(string)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_source_overwrite (test_foundations.FoundationsTests.test_source_overwrite) ... ok
+test_unknown_command (test_foundations.FoundationsTests.test_unknown_command) ... ok
+test_adapter_mock (test_interface.InterfaceTests.test_adapter_mock) ... ok
+test_chat_example (test_interface.InterfaceTests.test_chat_example) ... ok
+test_chat_followup (test_interface.InterfaceTests.test_chat_followup) ... ok
+test_chat_json (test_interface.InterfaceTests.test_chat_json) ... ok
+test_chat_unsupported (test_interface.InterfaceTests.test_chat_unsupported) ... ok
+test_explicit_confirmation_and_exclusion (test_interface.InterfaceTests.test_explicit_confirmation_and_exclusion) ... ok
+test_http (test_interface.InterfaceTests.test_http) ... 127.0.0.1 - - [17/Dec/2026 23:02:24] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [17/Dec/2026 23:02:24] "GET /app.js HTTP/1.1" 200 -
+127.0.0.1 - - [17/Dec/2026 23:02:24] "GET /style.css HTTP/1.1" 200 -
+127.0.0.1 - - [17/Dec/2026 23:02:24] "POST /api/session HTTP/1.1" 201 -
+127.0.0.1 - - [17/Dec/2026 23:02:24] "POST /api/chat HTTP/1.1" 200 -
+127.0.0.1 - - [17/Dec/2026 23:02:24] "GET /api/session/4803f7364e6449519a03f6ddc04b1cdb HTTP/1.1" 200 -
+127.0.0.1 - - [17/Dec/2026 23:02:24] "POST /api/draft HTTP/1.1" 403 -
+127.0.0.1 - - [17/Dec/2026 23:02:24] "POST /api/session HTTP/1.1" 403 -
+127.0.0.1 - - [17/Dec/2026 23:02:24] "POST /api/chat HTTP/1.1" 400 -
+ok
+test_persistence (test_interface.InterfaceTests.test_persistence) ... ok
+test_ambiguous_mappings_withhold (test_invention.InventionTests.test_ambiguous_mappings_withhold) ... ok
+test_assumption_frontier (test_invention.InventionTests.test_assumption_frontier) ... ok
+test_benchmark (test_invention.InventionTests.test_benchmark) ... /mnt/data/vincent_session2/IX-Vincent/vincent/invention.py:61: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f4f0bfd6890>
+  domains = {s: tuple(t for t in tn if signature(s,se) <= signature(t,te)) for s in sn}
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/vincent_session2/IX-Vincent/vincent/invention.py:61: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f4f0c14b5b0>
+  domains = {s: tuple(t for t in tn if signature(s,se) <= signature(t,te)) for s in sn}
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/vincent_session2/IX-Vincent/vincent/invention.py:61: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f4f0c14bd30>
+  domains = {s: tuple(t for t in tn if signature(s,se) <= signature(t,te)) for s in sn}
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/vincent_session2/IX-Vincent/vincent/invention.py:61: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f4f0c14b790>
+  domains = {s: tuple(t for t in tn if signature(s,se) <= signature(t,te)) for s in sn}
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/vincent_session2/IX-Vincent/vincent/invention.py:61: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f4f0c14bb50>
+  domains = {s: tuple(t for t in tn if signature(s,se) <= signature(t,te)) for s in sn}
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/vincent_session2/IX-Vincent/vincent/invention.py:61: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f4f0bfd7010>
+  domains = {s: tuple(t for t in tn if signature(s,se) <= signature(t,te)) for s in sn}
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/vincent_session2/IX-Vincent/vincent/invention.py:61: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f4f0bfd7100>
+  domains = {s: tuple(t for t in tn if signature(s,se) <= signature(t,te)) for s in sn}
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/vincent_session2/IX-Vincent/vincent/invention.py:61: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f4f0bfd6b60>
+  domains = {s: tuple(t for t in tn if signature(s,se) <= signature(t,te)) for s in sn}
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/vincent_session2/IX-Vincent/vincent/invention.py:61: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f4f0bfd71f0>
+  domains = {s: tuple(t for t in tn if signature(s,se) <= signature(t,te)) for s in sn}
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/vincent_session2/IX-Vincent/vincent/invention.py:61: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f4f0bfd6110>
+  domains = {s: tuple(t for t in tn if signature(s,se) <= signature(t,te)) for s in sn}
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/vincent_session2/IX-Vincent/vincent/invention.py:61: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f4f0bfd6980>
+  domains = {s: tuple(t for t in tn if signature(s,se) <= signature(t,te)) for s in sn}
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/vincent_session2/IX-Vincent/vincent/invention.py:61: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f4f0bfd67a0>
+  domains = {s: tuple(t for t in tn if signature(s,se) <= signature(t,te)) for s in sn}
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/vincent_session2/IX-Vincent/vincent/invention.py:61: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f4f0bfd6a70>
+  domains = {s: tuple(t for t in tn if signature(s,se) <= signature(t,te)) for s in sn}
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/vincent_session2/IX-Vincent/vincent/invention.py:61: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f4f0bfd6f20>
+  domains = {s: tuple(t for t in tn if signature(s,se) <= signature(t,te)) for s in sn}
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/vincent_session2/IX-Vincent/vincent/invention.py:61: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f4f0bfd66b0>
+  domains = {s: tuple(t for t in tn if signature(s,se) <= signature(t,te)) for s in sn}
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/vincent_session2/IX-Vincent/vincent/invention.py:61: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f4f0bfd5f30>
+  domains = {s: tuple(t for t in tn if signature(s,se) <= signature(t,te)) for s in sn}
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_chat_roundtrip_and_persistence (test_invention.InventionTests.test_chat_roundtrip_and_persistence) ... ok
+test_equivalent_mappings_allow_one_transition (test_invention.InventionTests.test_equivalent_mappings_allow_one_transition) ... ok
+test_excluded_never_used_in_review (test_invention.InventionTests.test_excluded_never_used_in_review) ... ok
+test_excluded_transition (test_invention.InventionTests.test_excluded_transition) ... ok
+test_hard_goal_cannot_be_soft (test_invention.InventionTests.test_hard_goal_cannot_be_soft) ... ok
+test_injective_mapping_and_self_loop (test_invention.InventionTests.test_injective_mapping_and_self_loop) ... ok
+test_limit_is_not_agreement (test_invention.InventionTests.test_limit_is_not_agreement) ... ok
+test_no_match (test_invention.InventionTests.test_no_match) ... ok
+test_no_source_mutation (test_invention.InventionTests.test_no_source_mutation) ... ok
+test_source_snapshot_effects (test_invention.InventionTests.test_source_snapshot_effects) ... ok
+test_target_prerequisite_not_assumed (test_invention.InventionTests.test_target_prerequisite_not_assumed) ... ok
+test_validation (test_invention.InventionTests.test_validation) ... ok
+
+----------------------------------------------------------------------
+Ran 77 tests in 1.538s
+
+OK

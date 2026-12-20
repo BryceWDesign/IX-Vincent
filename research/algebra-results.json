@@ -1,0 +1,2609 @@
+{
+  "records": [
+    {
+      "equation": "(-28*x+(-27))/12=(6*x+(18))/12",
+      "expected": "-45/34",
+      "id": 0,
+      "passed": true,
+      "result": {
+        "solution": "-45/34",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(-30*x+(-24))/11=(-23*x+(-13))/11",
+      "expected": "-11/7",
+      "id": 1,
+      "passed": true,
+      "result": {
+        "solution": "-11/7",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(8*x+(-7))/11=(10*x+(10))/8",
+      "expected": "-83/23",
+      "id": 2,
+      "passed": true,
+      "result": {
+        "solution": "-83/23",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(14*x+(-5))/1=(10*x+(12))/8",
+      "expected": "26/51",
+      "id": 3,
+      "passed": true,
+      "result": {
+        "solution": "26/51",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(-7*x+(-3))/3=(17*x+(-10))/4",
+      "expected": "18/79",
+      "id": 4,
+      "passed": true,
+      "result": {
+        "solution": "18/79",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(25*x+(12))/8=(-30*x+(-17))/3",
+      "expected": "-172/315",
+      "id": 5,
+      "passed": true,
+      "result": {
+        "solution": "-172/315",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(-30*x+(-30))/6=(14*x+(24))/7",
+      "expected": "-59/49",
+      "id": 6,
+      "passed": true,
+      "result": {
+        "solution": "-59/49",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(-30*x+(8))/11=(6*x+(21))/4",
+      "expected": "-199/186",
+      "id": 7,
+      "passed": true,
+      "result": {
+        "solution": "-199/186",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(14*x+(-20))/12=(3*x+(27))/7",
+      "expected": "232/31",
+      "id": 8,
+      "passed": true,
+      "result": {
+        "solution": "232/31",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(25*x+(11))/5=(-5*x+(-3))/5",
+      "expected": "-7/15",
+      "id": 9,
+      "passed": true,
+      "result": {
+        "solution": "-7/15",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(9*x+(29))/12=(22*x+(3))/4",
+      "expected": "20/57",
+      "id": 10,
+      "passed": true,
+      "result": {
+        "solution": "20/57",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(-14*x+(-18))/10=(-20*x+(22))/3",
+      "expected": "137/79",
+      "id": 11,
+      "passed": true,
+      "result": {
+        "solution": "137/79",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(-27*x+(6))/4=(17*x+(16))/3",
+      "expected": "-46/149",
+      "id": 12,
+      "passed": true,
+      "result": {
+        "solution": "-46/149",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(-20*x+(-27))/2=(-21*x+(-5))/9",
+      "expected": "-233/138",
+      "id": 13,
+      "passed": true,
+      "result": {
+        "solution": "-233/138",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(-14*x+(17))/10=(29*x+(17))/3",
+      "expected": "-119/332",
+      "id": 14,
+      "passed": true,
+      "result": {
+        "solution": "-119/332",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(0*x+(-8))/1=(6*x+(11))/13",
+      "expected": "-115/6",
+      "id": 15,
+      "passed": true,
+      "result": {
+        "solution": "-115/6",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(-17*x+(20))/1=(4*x+(-21))/10",
+      "expected": "221/174",
+      "id": 16,
+      "passed": true,
+      "result": {
+        "solution": "221/174",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(-6*x+(27))/12=(-3*x+(19))/2",
+      "expected": "29/4",
+      "id": 17,
+      "passed": true,
+      "result": {
+        "solution": "29/4",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(15*x+(-8))/2=(21*x+(12))/9",
+      "expected": "32/31",
+      "id": 18,
+      "passed": true,
+      "result": {
+        "solution": "32/31",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(-13*x+(2))/3=(18*x+(3))/5",
+      "expected": "1/119",
+      "id": 19,
+      "passed": true,
+      "result": {
+        "solution": "1/119",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(-30*x+(21))/8=(2*x+(-10))/4",
+      "expected": "41/34",
+      "id": 20,
+      "passed": true,
+      "result": {
+        "solution": "41/34",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(-7*x+(17))/10=(18*x+(-26))/4",
+      "expected": "41/26",
+      "id": 21,
+      "passed": true,
+      "result": {
+        "solution": "41/26",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(25*x+(4))/4=(-11*x+(-19))/7",
+      "expected": "-104/219",
+      "id": 22,
+      "passed": true,
+      "result": {
+        "solution": "-104/219",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(-1*x+(12))/2=(3*x+(11))/4",
+      "expected": "13/5",
+      "id": 23,
+      "passed": true,
+      "result": {
+        "solution": "13/5",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(15*x+(-28))/2=(16*x+(-25))/8",
+      "expected": "87/44",
+      "id": 24,
+      "passed": true,
+      "result": {
+        "solution": "87/44",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(10*x+(-2))/11=(25*x+(25))/2",
+      "expected": "-93/85",
+      "id": 25,
+      "passed": true,
+      "result": {
+        "solution": "-93/85",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(-21*x+(26))/9=(25*x+(17))/9",
+      "expected": "9/46",
+      "id": 26,
+      "passed": true,
+      "result": {
+        "solution": "9/46",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(14*x+(27))/8=(-26*x+(-24))/9",
+      "expected": "-435/334",
+      "id": 27,
+      "passed": true,
+      "result": {
+        "solution": "-435/334",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(-5*x+(-11))/11=(-4*x+(26))/13",
+      "expected": "-143/7",
+      "id": 28,
+      "passed": true,
+      "result": {
+        "solution": "-143/7",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(-11*x+(27))/7=(30*x+(17))/12",
+      "expected": "205/342",
+      "id": 29,
+      "passed": true,
+      "result": {
+        "solution": "205/342",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(30*x+(26))/1=(26*x+(29))/10",
+      "expected": "-231/274",
+      "id": 30,
+      "passed": true,
+      "result": {
+        "solution": "-231/274",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(-27*x+(-24))/3=(30*x+(10))/3",
+      "expected": "-34/57",
+      "id": 31,
+      "passed": true,
+      "result": {
+        "solution": "-34/57",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(10*x+(7))/13=(12*x+(-7))/10",
+      "expected": "23/8",
+      "id": 32,
+      "passed": true,
+      "result": {
+        "solution": "23/8",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(6*x+(19))/8=(-9*x+(19))/4",
+      "expected": "19/24",
+      "id": 33,
+      "passed": true,
+      "result": {
+        "solution": "19/24",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(16*x+(-15))/11=(5*x+(-22))/8",
+      "expected": "-122/73",
+      "id": 34,
+      "passed": true,
+      "result": {
+        "solution": "-122/73",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(2*x+(-22))/9=(-13*x+(-29))/2",
+      "expected": "-217/121",
+      "id": 35,
+      "passed": true,
+      "result": {
+        "solution": "-217/121",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(-2*x+(23))/7=(-29*x+(22))/8",
+      "expected": "-30/187",
+      "id": 36,
+      "passed": true,
+      "result": {
+        "solution": "-30/187",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(-24*x+(-16))/10=(2*x+(6))/6",
+      "expected": "-39/41",
+      "id": 37,
+      "passed": true,
+      "result": {
+        "solution": "-39/41",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(-14*x+(23))/5=(12*x+(16))/10",
+      "expected": "3/4",
+      "id": 38,
+      "passed": true,
+      "result": {
+        "solution": "3/4",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(19*x+(24))/7=(-21*x+(24))/4",
+      "expected": "72/223",
+      "id": 39,
+      "passed": true,
+      "result": {
+        "solution": "72/223",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(7*x+(-12))/7=(12*x+(18))/10",
+      "expected": "-123/7",
+      "id": 40,
+      "passed": true,
+      "result": {
+        "solution": "-123/7",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(20*x+(-2))/3=(-22*x+(-19))/1",
+      "expected": "-55/86",
+      "id": 41,
+      "passed": true,
+      "result": {
+        "solution": "-55/86",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(28*x+(18))/8=(29*x+(21))/1",
+      "expected": "-25/34",
+      "id": 42,
+      "passed": true,
+      "result": {
+        "solution": "-25/34",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(2*x+(1))/11=(3*x+(20))/9",
+      "expected": "-211/15",
+      "id": 43,
+      "passed": true,
+      "result": {
+        "solution": "-211/15",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(-28*x+(30))/2=(17*x+(-28))/12",
+      "expected": "208/185",
+      "id": 44,
+      "passed": true,
+      "result": {
+        "solution": "208/185",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(-13*x+(16))/10=(-9*x+(20))/7",
+      "expected": "-88",
+      "id": 45,
+      "passed": true,
+      "result": {
+        "solution": "-88",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(-14*x+(9))/13=(-2*x+(-26))/5",
+      "expected": "383/44",
+      "id": 46,
+      "passed": true,
+      "result": {
+        "solution": "383/44",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(19*x+(-15))/8=(25*x+(-17))/12",
+      "expected": "11/7",
+      "id": 47,
+      "passed": true,
+      "result": {
+        "solution": "11/7",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(0*x+(0))/10=(-17*x+(5))/12",
+      "expected": "5/17",
+      "id": 48,
+      "passed": true,
+      "result": {
+        "solution": "5/17",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(18*x+(-29))/5=(-26*x+(-29))/12",
+      "expected": "203/346",
+      "id": 49,
+      "passed": true,
+      "result": {
+        "solution": "203/346",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(-26*x+(4))/7=(-2*x+(29))/12",
+      "expected": "-155/298",
+      "id": 50,
+      "passed": true,
+      "result": {
+        "solution": "-155/298",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(23*x+(-19))/2=(6*x+(-14))/12",
+      "expected": "25/33",
+      "id": 51,
+      "passed": true,
+      "result": {
+        "solution": "25/33",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(9*x+(-27))/7=(-23*x+(-4))/7",
+      "expected": "23/32",
+      "id": 52,
+      "passed": true,
+      "result": {
+        "solution": "23/32",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(-23*x+(-11))/1=(8*x+(16))/6",
+      "expected": "-41/73",
+      "id": 53,
+      "passed": true,
+      "result": {
+        "solution": "-41/73",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(-22*x+(20))/4=(22*x+(-8))/13",
+      "expected": "146/187",
+      "id": 54,
+      "passed": true,
+      "result": {
+        "solution": "146/187",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(-13*x+(-27))/5=(4*x+(25))/7",
+      "expected": "-314/111",
+      "id": 55,
+      "passed": true,
+      "result": {
+        "solution": "-314/111",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(-16*x+(14))/9=(1*x+(-27))/9",
+      "expected": "41/17",
+      "id": 56,
+      "passed": true,
+      "result": {
+        "solution": "41/17",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(15*x+(23))/10=(-27*x+(9))/5",
+      "expected": "-5/69",
+      "id": 57,
+      "passed": true,
+      "result": {
+        "solution": "-5/69",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(28*x+(-12))/11=(9*x+(-7))/2",
+      "expected": "53/43",
+      "id": 58,
+      "passed": true,
+      "result": {
+        "solution": "53/43",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(18*x+(-23))/6=(-10*x+(13))/13",
+      "expected": "377/294",
+      "id": 59,
+      "passed": true,
+      "result": {
+        "solution": "377/294",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(12*x+(-15))/8=(-23*x+(-21))/4",
+      "expected": "-27/58",
+      "id": 60,
+      "passed": true,
+      "result": {
+        "solution": "-27/58",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(22*x+(-6))/12=(-15*x+(-12))/12",
+      "expected": "-6/37",
+      "id": 61,
+      "passed": true,
+      "result": {
+        "solution": "-6/37",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(-5*x+(-13))/6=(-9*x+(23))/4",
+      "expected": "95/17",
+      "id": 62,
+      "passed": true,
+      "result": {
+        "solution": "95/17",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(-5*x+(30))/8=(3*x+(24))/9",
+      "expected": "26/23",
+      "id": 63,
+      "passed": true,
+      "result": {
+        "solution": "26/23",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(11*x+(-19))/13=(-4*x+(15))/7",
+      "expected": "328/129",
+      "id": 64,
+      "passed": true,
+      "result": {
+        "solution": "328/129",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(3*x+(5))/8=(8*x+(-14))/13",
+      "expected": "177/25",
+      "id": 65,
+      "passed": true,
+      "result": {
+        "solution": "177/25",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(-7*x+(2))/13=(-11*x+(7))/3",
+      "expected": "85/122",
+      "id": 66,
+      "passed": true,
+      "result": {
+        "solution": "85/122",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(2*x+(-4))/2=(13*x+(16))/11",
+      "expected": "-19",
+      "id": 67,
+      "passed": true,
+      "result": {
+        "solution": "-19",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(6*x+(23))/12=(-16*x+(-20))/10",
+      "expected": "-235/126",
+      "id": 68,
+      "passed": true,
+      "result": {
+        "solution": "-235/126",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(-11*x+(-11))/2=(25*x+(-5))/8",
+      "expected": "-13/23",
+      "id": 69,
+      "passed": true,
+      "result": {
+        "solution": "-13/23",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(17*x+(1))/1=(-17*x+(13))/1",
+      "expected": "6/17",
+      "id": 70,
+      "passed": true,
+      "result": {
+        "solution": "6/17",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(13*x+(-17))/13=(5*x+(11))/9",
+      "expected": "74/13",
+      "id": 71,
+      "passed": true,
+      "result": {
+        "solution": "74/13",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(-28*x+(20))/10=(10*x+(8))/2",
+      "expected": "-10/39",
+      "id": 72,
+      "passed": true,
+      "result": {
+        "solution": "-10/39",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(29*x+(14))/5=(25*x+(-7))/3",
+      "expected": "77/38",
+      "id": 73,
+      "passed": true,
+      "result": {
+        "solution": "77/38",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(22*x+(-17))/11=(-24*x+(-16))/10",
+      "expected": "-3/242",
+      "id": 74,
+      "passed": true,
+      "result": {
+        "solution": "-3/242",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(-4*x+(-21))/5=(-3*x+(-9))/2",
+      "expected": "-3/7",
+      "id": 75,
+      "passed": true,
+      "result": {
+        "solution": "-3/7",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(28*x+(-15))/4=(-16*x+(-10))/12",
+      "expected": "7/20",
+      "id": 76,
+      "passed": true,
+      "result": {
+        "solution": "7/20",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(19*x+(17))/8=(-19*x+(-29))/10",
+      "expected": "-67/57",
+      "id": 77,
+      "passed": true,
+      "result": {
+        "solution": "-67/57",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(-17*x+(-22))/9=(-21*x+(-3))/12",
+      "expected": "-79/5",
+      "id": 78,
+      "passed": true,
+      "result": {
+        "solution": "-79/5",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(-22*x+(13))/8=(15*x+(-7))/9",
+      "expected": "173/318",
+      "id": 79,
+      "passed": true,
+      "result": {
+        "solution": "173/318",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(5*x+(4))/12=(8*x+(13))/11",
+      "expected": "-112/41",
+      "id": 80,
+      "passed": true,
+      "result": {
+        "solution": "-112/41",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(-13*x+(-25))/4=(-5*x+(-26))/13",
+      "expected": "-221/149",
+      "id": 81,
+      "passed": true,
+      "result": {
+        "solution": "-221/149",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(15*x+(-15))/8=(-1*x+(-30))/5",
+      "expected": "-165/83",
+      "id": 82,
+      "passed": true,
+      "result": {
+        "solution": "-165/83",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(-2*x+(-18))/5=(2*x+(7))/13",
+      "expected": "-269/36",
+      "id": 83,
+      "passed": true,
+      "result": {
+        "solution": "-269/36",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(-8*x+(-12))/11=(-4*x+(24))/13",
+      "expected": "-7",
+      "id": 84,
+      "passed": true,
+      "result": {
+        "solution": "-7",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(-23*x+(-21))/12=(-22*x+(-26))/1",
+      "expected": "-291/241",
+      "id": 85,
+      "passed": true,
+      "result": {
+        "solution": "-291/241",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(-1*x+(13))/6=(-27*x+(0))/1",
+      "expected": "-13/161",
+      "id": 86,
+      "passed": true,
+      "result": {
+        "solution": "-13/161",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(26*x+(-6))/11=(6*x+(15))/2",
+      "expected": "-177/14",
+      "id": 87,
+      "passed": true,
+      "result": {
+        "solution": "-177/14",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(-4*x+(-28))/3=(28*x+(25))/1",
+      "expected": "-103/88",
+      "id": 88,
+      "passed": true,
+      "result": {
+        "solution": "-103/88",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(26*x+(11))/1=(12*x+(17))/4",
+      "expected": "-27/92",
+      "id": 89,
+      "passed": true,
+      "result": {
+        "solution": "-27/92",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(4*x+(-9))/3=(-16*x+(-12))/10",
+      "expected": "27/44",
+      "id": 90,
+      "passed": true,
+      "result": {
+        "solution": "27/44",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(9*x+(-23))/12=(-13*x+(-3))/4",
+      "expected": "7/24",
+      "id": 91,
+      "passed": true,
+      "result": {
+        "solution": "7/24",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(-5*x+(8))/8=(15*x+(30))/13",
+      "expected": "-136/185",
+      "id": 92,
+      "passed": true,
+      "result": {
+        "solution": "-136/185",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(-21*x+(-22))/4=(-15*x+(23))/8",
+      "expected": "-67/27",
+      "id": 93,
+      "passed": true,
+      "result": {
+        "solution": "-67/27",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(-2*x+(29))/8=(27*x+(10))/7",
+      "expected": "123/230",
+      "id": 94,
+      "passed": true,
+      "result": {
+        "solution": "123/230",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(-17*x+(7))/4=(8*x+(-12))/6",
+      "expected": "45/67",
+      "id": 95,
+      "passed": true,
+      "result": {
+        "solution": "45/67",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(-24*x+(-4))/12=(-23*x+(-7))/10",
+      "expected": "-11/9",
+      "id": 96,
+      "passed": true,
+      "result": {
+        "solution": "-11/9",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(19*x+(-14))/10=(-10*x+(-22))/5",
+      "expected": "-10/13",
+      "id": 97,
+      "passed": true,
+      "result": {
+        "solution": "-10/13",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(13*x+(-27))/7=(26*x+(-18))/6",
+      "expected": "-9/26",
+      "id": 98,
+      "passed": true,
+      "result": {
+        "solution": "-9/26",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(-3*x+(4))/7=(30*x+(-5))/4",
+      "expected": "17/74",
+      "id": 99,
+      "passed": true,
+      "result": {
+        "solution": "17/74",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(8*x+(22))/3=(-3*x+(25))/7",
+      "expected": "-79/65",
+      "id": 100,
+      "passed": true,
+      "result": {
+        "solution": "-79/65",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(-20*x+(-9))/2=(5*x+(-15))/1",
+      "expected": "7/10",
+      "id": 101,
+      "passed": true,
+      "result": {
+        "solution": "7/10",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(3*x+(-7))/8=(21*x+(-27))/1",
+      "expected": "19/15",
+      "id": 102,
+      "passed": true,
+      "result": {
+        "solution": "19/15",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(28*x+(6))/12=(-28*x+(-2))/9",
+      "expected": "-13/98",
+      "id": 103,
+      "passed": true,
+      "result": {
+        "solution": "-13/98",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(1*x+(27))/4=(27*x+(16))/1",
+      "expected": "-37/107",
+      "id": 104,
+      "passed": true,
+      "result": {
+        "solution": "-37/107",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(-12*x+(4))/8=(0*x+(4))/1",
+      "expected": "-7/3",
+      "id": 105,
+      "passed": true,
+      "result": {
+        "solution": "-7/3",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(-1*x+(14))/13=(19*x+(-30))/10",
+      "expected": "530/257",
+      "id": 106,
+      "passed": true,
+      "result": {
+        "solution": "530/257",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(-11*x+(30))/11=(-16*x+(14))/7",
+      "expected": "-56/99",
+      "id": 107,
+      "passed": true,
+      "result": {
+        "solution": "-56/99",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(24*x+(14))/8=(8*x+(6))/12",
+      "expected": "-15/28",
+      "id": 108,
+      "passed": true,
+      "result": {
+        "solution": "-15/28",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(-1*x+(26))/12=(6*x+(1))/4",
+      "expected": "23/19",
+      "id": 109,
+      "passed": true,
+      "result": {
+        "solution": "23/19",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(9*x+(-27))/5=(30*x+(-24))/9",
+      "expected": "-41/23",
+      "id": 110,
+      "passed": true,
+      "result": {
+        "solution": "-41/23",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(24*x+(6))/6=(0*x+(3))/4",
+      "expected": "-1/16",
+      "id": 111,
+      "passed": true,
+      "result": {
+        "solution": "-1/16",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(3*x+(28))/2=(-28*x+(30))/3",
+      "expected": "-24/65",
+      "id": 112,
+      "passed": true,
+      "result": {
+        "solution": "-24/65",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(-6*x+(-16))/3=(-23*x+(12))/1",
+      "expected": "52/63",
+      "id": 113,
+      "passed": true,
+      "result": {
+        "solution": "52/63",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(-22*x+(1))/4=(-25*x+(2))/3",
+      "expected": "5/34",
+      "id": 114,
+      "passed": true,
+      "result": {
+        "solution": "5/34",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(-10*x+(4))/5=(10*x+(14))/10",
+      "expected": "-1/5",
+      "id": 115,
+      "passed": true,
+      "result": {
+        "solution": "-1/5",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(-1*x+(28))/6=(-30*x+(-19))/11",
+      "expected": "-422/169",
+      "id": 116,
+      "passed": true,
+      "result": {
+        "solution": "-422/169",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(-16*x+(5))/9=(-20*x+(-10))/3",
+      "expected": "-35/44",
+      "id": 117,
+      "passed": true,
+      "result": {
+        "solution": "-35/44",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(14*x+(15))/12=(-5*x+(-8))/6",
+      "expected": "-31/24",
+      "id": 118,
+      "passed": true,
+      "result": {
+        "solution": "-31/24",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(17*x+(-20))/13=(0*x+(-19))/2",
+      "expected": "-207/34",
+      "id": 119,
+      "passed": true,
+      "result": {
+        "solution": "-207/34",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(-3*x+(-5))/5=(-7*x+(9))/7",
+      "expected": "40/7",
+      "id": 120,
+      "passed": true,
+      "result": {
+        "solution": "40/7",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(-19*x+(5))/8=(-10*x+(-4))/11",
+      "expected": "29/43",
+      "id": 121,
+      "passed": true,
+      "result": {
+        "solution": "29/43",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(-6*x+(5))/4=(30*x+(5))/9",
+      "expected": "25/174",
+      "id": 122,
+      "passed": true,
+      "result": {
+        "solution": "25/174",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(-6*x+(9))/11=(12*x+(25))/11",
+      "expected": "-8/9",
+      "id": 123,
+      "passed": true,
+      "result": {
+        "solution": "-8/9",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(24*x+(16))/3=(7*x+(-7))/13",
+      "expected": "-229/291",
+      "id": 124,
+      "passed": true,
+      "result": {
+        "solution": "-229/291",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(6*x+(-14))/6=(-7*x+(-4))/3",
+      "expected": "3/10",
+      "id": 125,
+      "passed": true,
+      "result": {
+        "solution": "3/10",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(-16*x+(-5))/6=(26*x+(27))/6",
+      "expected": "-16/21",
+      "id": 126,
+      "passed": true,
+      "result": {
+        "solution": "-16/21",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(20*x+(27))/13=(-24*x+(-3))/10",
+      "expected": "-309/512",
+      "id": 127,
+      "passed": true,
+      "result": {
+        "solution": "-309/512",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(7*x+(20))/13=(-15*x+(19))/5",
+      "expected": "147/230",
+      "id": 128,
+      "passed": true,
+      "result": {
+        "solution": "147/230",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(5*x+(-17))/9=(7*x+(-16))/4",
+      "expected": "76/43",
+      "id": 129,
+      "passed": true,
+      "result": {
+        "solution": "76/43",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(-11*x+(16))/8=(13*x+(-26))/6",
+      "expected": "152/85",
+      "id": 130,
+      "passed": true,
+      "result": {
+        "solution": "152/85",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(-12*x+(-23))/6=(3*x+(-8))/9",
+      "expected": "-53/42",
+      "id": 131,
+      "passed": true,
+      "result": {
+        "solution": "-53/42",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(-10*x+(-18))/3=(10*x+(-26))/3",
+      "expected": "2/5",
+      "id": 132,
+      "passed": true,
+      "result": {
+        "solution": "2/5",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(10*x+(-5))/2=(-5*x+(23))/12",
+      "expected": "53/65",
+      "id": 133,
+      "passed": true,
+      "result": {
+        "solution": "53/65",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(-2*x+(-15))/3=(17*x+(-29))/12",
+      "expected": "-31/25",
+      "id": 134,
+      "passed": true,
+      "result": {
+        "solution": "-31/25",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(3*x+(29))/10=(16*x+(-14))/2",
+      "expected": "9/7",
+      "id": 135,
+      "passed": true,
+      "result": {
+        "solution": "9/7",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(11*x+(-16))/11=(-24*x+(-16))/5",
+      "expected": "-96/319",
+      "id": 136,
+      "passed": true,
+      "result": {
+        "solution": "-96/319",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(-9*x+(1))/13=(14*x+(-25))/7",
+      "expected": "332/245",
+      "id": 137,
+      "passed": true,
+      "result": {
+        "solution": "332/245",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(5*x+(0))/10=(18*x+(-22))/6",
+      "expected": "22/15",
+      "id": 138,
+      "passed": true,
+      "result": {
+        "solution": "22/15",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(3*x+(-18))/12=(10*x+(2))/10",
+      "expected": "-34/15",
+      "id": 139,
+      "passed": true,
+      "result": {
+        "solution": "-34/15",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(-25*x+(-17))/2=(-16*x+(8))/10",
+      "expected": "-93/109",
+      "id": 140,
+      "passed": true,
+      "result": {
+        "solution": "-93/109",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(-14*x+(-21))/10=(28*x+(-16))/4",
+      "expected": "19/84",
+      "id": 141,
+      "passed": true,
+      "result": {
+        "solution": "19/84",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(27*x+(-16))/3=(14*x+(5))/5",
+      "expected": "95/93",
+      "id": 142,
+      "passed": true,
+      "result": {
+        "solution": "95/93",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(16*x+(24))/8=(-4*x+(27))/3",
+      "expected": "9/5",
+      "id": 143,
+      "passed": true,
+      "result": {
+        "solution": "9/5",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(15*x+(25))/8=(24*x+(3))/13",
+      "expected": "-301/3",
+      "id": 144,
+      "passed": true,
+      "result": {
+        "solution": "-301/3",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(21*x+(1))/3=(8*x+(-17))/6",
+      "expected": "-19/34",
+      "id": 145,
+      "passed": true,
+      "result": {
+        "solution": "-19/34",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(26*x+(29))/3=(11*x+(21))/6",
+      "expected": "-37/41",
+      "id": 146,
+      "passed": true,
+      "result": {
+        "solution": "-37/41",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(0*x+(-18))/11=(1*x+(3))/3",
+      "expected": "-87/11",
+      "id": 147,
+      "passed": true,
+      "result": {
+        "solution": "-87/11",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(24*x+(22))/1=(-8*x+(-23))/3",
+      "expected": "-89/80",
+      "id": 148,
+      "passed": true,
+      "result": {
+        "solution": "-89/80",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(-18*x+(6))/1=(24*x+(20))/11",
+      "expected": "23/111",
+      "id": 149,
+      "passed": true,
+      "result": {
+        "solution": "23/111",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(17*x+(25))/7=(-26*x+(4))/9",
+      "expected": "-197/335",
+      "id": 150,
+      "passed": true,
+      "result": {
+        "solution": "-197/335",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(22*x+(7))/9=(-6*x+(10))/11",
+      "expected": "13/296",
+      "id": 151,
+      "passed": true,
+      "result": {
+        "solution": "13/296",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(-15*x+(23))/5=(8*x+(-10))/1",
+      "expected": "73/55",
+      "id": 152,
+      "passed": true,
+      "result": {
+        "solution": "73/55",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(29*x+(-3))/2=(25*x+(6))/4",
+      "expected": "4/11",
+      "id": 153,
+      "passed": true,
+      "result": {
+        "solution": "4/11",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(-8*x+(-8))/2=(20*x+(19))/9",
+      "expected": "-55/56",
+      "id": 154,
+      "passed": true,
+      "result": {
+        "solution": "-55/56",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(7*x+(-14))/9=(-1*x+(-13))/10",
+      "expected": "23/79",
+      "id": 155,
+      "passed": true,
+      "result": {
+        "solution": "23/79",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(-27*x+(-22))/13=(-28*x+(21))/11",
+      "expected": "515/67",
+      "id": 156,
+      "passed": true,
+      "result": {
+        "solution": "515/67",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(-28*x+(-17))/4=(-23*x+(4))/6",
+      "expected": "-59/38",
+      "id": 157,
+      "passed": true,
+      "result": {
+        "solution": "-59/38",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(17*x+(0))/3=(-1*x+(-20))/13",
+      "expected": "-15/56",
+      "id": 158,
+      "passed": true,
+      "result": {
+        "solution": "-15/56",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(6*x+(28))/3=(-11*x+(-15))/5",
+      "expected": "-185/63",
+      "id": 159,
+      "passed": true,
+      "result": {
+        "solution": "-185/63",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(12*x+(-29))/3=(-1*x+(15))/11",
+      "expected": "364/135",
+      "id": 160,
+      "passed": true,
+      "result": {
+        "solution": "364/135",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(17*x+(5))/2=(-14*x+(-24))/5",
+      "expected": "-73/113",
+      "id": 161,
+      "passed": true,
+      "result": {
+        "solution": "-73/113",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(-12*x+(17))/4=(-6*x+(21))/3",
+      "expected": "-11/4",
+      "id": 162,
+      "passed": true,
+      "result": {
+        "solution": "-11/4",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(-29*x+(4))/10=(-15*x+(-29))/10",
+      "expected": "33/14",
+      "id": 163,
+      "passed": true,
+      "result": {
+        "solution": "33/14",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(-11*x+(-8))/11=(-23*x+(10))/9",
+      "expected": "13/11",
+      "id": 164,
+      "passed": true,
+      "result": {
+        "solution": "13/11",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(15*x+(5))/2=(16*x+(-6))/7",
+      "expected": "-47/73",
+      "id": 165,
+      "passed": true,
+      "result": {
+        "solution": "-47/73",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(23*x+(24))/2=(-27*x+(-28))/9",
+      "expected": "-272/261",
+      "id": 166,
+      "passed": true,
+      "result": {
+        "solution": "-272/261",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(9*x+(-15))/1=(-12*x+(-18))/5",
+      "expected": "1",
+      "id": 167,
+      "passed": true,
+      "result": {
+        "solution": "1",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(-21*x+(9))/8=(-20*x+(29))/9",
+      "expected": "-151/29",
+      "id": 168,
+      "passed": true,
+      "result": {
+        "solution": "-151/29",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(26*x+(6))/7=(-17*x+(-27))/3",
+      "expected": "-207/197",
+      "id": 169,
+      "passed": true,
+      "result": {
+        "solution": "-207/197",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(-21*x+(10))/5=(-24*x+(-27))/1",
+      "expected": "-145/99",
+      "id": 170,
+      "passed": true,
+      "result": {
+        "solution": "-145/99",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(17*x+(3))/1=(13*x+(19))/6",
+      "expected": "1/89",
+      "id": 171,
+      "passed": true,
+      "result": {
+        "solution": "1/89",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(-18*x+(15))/1=(1*x+(-27))/7",
+      "expected": "132/127",
+      "id": 172,
+      "passed": true,
+      "result": {
+        "solution": "132/127",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(-4*x+(-3))/2=(18*x+(21))/8",
+      "expected": "-33/34",
+      "id": 173,
+      "passed": true,
+      "result": {
+        "solution": "-33/34",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(9*x+(-30))/11=(3*x+(29))/11",
+      "expected": "59/6",
+      "id": 174,
+      "passed": true,
+      "result": {
+        "solution": "59/6",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(-15*x+(-30))/8=(22*x+(-15))/2",
+      "expected": "30/103",
+      "id": 175,
+      "passed": true,
+      "result": {
+        "solution": "30/103",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(23*x+(-12))/3=(10*x+(22))/13",
+      "expected": "222/269",
+      "id": 176,
+      "passed": true,
+      "result": {
+        "solution": "222/269",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(-8*x+(-5))/9=(8*x+(12))/1",
+      "expected": "-113/80",
+      "id": 177,
+      "passed": true,
+      "result": {
+        "solution": "-113/80",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(29*x+(16))/13=(25*x+(-16))/11",
+      "expected": "64",
+      "id": 178,
+      "passed": true,
+      "result": {
+        "solution": "64",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(-23*x+(-17))/8=(18*x+(-10))/8",
+      "expected": "-7/41",
+      "id": 179,
+      "passed": true,
+      "result": {
+        "solution": "-7/41",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(3*x+(23))/8=(-4*x+(-4))/9",
+      "expected": "-239/59",
+      "id": 180,
+      "passed": true,
+      "result": {
+        "solution": "-239/59",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(14*x+(-30))/2=(8*x+(14))/1",
+      "expected": "-29",
+      "id": 181,
+      "passed": true,
+      "result": {
+        "solution": "-29",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(20*x+(9))/4=(25*x+(11))/9",
+      "expected": "-37/80",
+      "id": 182,
+      "passed": true,
+      "result": {
+        "solution": "-37/80",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(-17*x+(-28))/4=(0*x+(-28))/1",
+      "expected": "84/17",
+      "id": 183,
+      "passed": true,
+      "result": {
+        "solution": "84/17",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(-9*x+(15))/2=(-22*x+(2))/6",
+      "expected": "43/5",
+      "id": 184,
+      "passed": true,
+      "result": {
+        "solution": "43/5",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(-16*x+(-8))/3=(5*x+(12))/10",
+      "expected": "-116/175",
+      "id": 185,
+      "passed": true,
+      "result": {
+        "solution": "-116/175",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(-20*x+(-5))/11=(-19*x+(-13))/2",
+      "expected": "-133/169",
+      "id": 186,
+      "passed": true,
+      "result": {
+        "solution": "-133/169",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(11*x+(22))/12=(-3*x+(-11))/7",
+      "expected": "-286/113",
+      "id": 187,
+      "passed": true,
+      "result": {
+        "solution": "-286/113",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(17*x+(-3))/9=(4*x+(11))/3",
+      "expected": "36/5",
+      "id": 188,
+      "passed": true,
+      "result": {
+        "solution": "36/5",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(-24*x+(-6))/9=(-16*x+(-28))/2",
+      "expected": "-5/2",
+      "id": 189,
+      "passed": true,
+      "result": {
+        "solution": "-5/2",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(5*x+(26))/8=(-3*x+(23))/4",
+      "expected": "20/11",
+      "id": 190,
+      "passed": true,
+      "result": {
+        "solution": "20/11",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(7*x+(-17))/4=(-3*x+(13))/4",
+      "expected": "3",
+      "id": 191,
+      "passed": true,
+      "result": {
+        "solution": "3",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(-12*x+(11))/5=(20*x+(0))/6",
+      "expected": "33/86",
+      "id": 192,
+      "passed": true,
+      "result": {
+        "solution": "33/86",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(-19*x+(-20))/10=(29*x+(-5))/7",
+      "expected": "-10/47",
+      "id": 193,
+      "passed": true,
+      "result": {
+        "solution": "-10/47",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(-18*x+(-22))/12=(-24*x+(-23))/6",
+      "expected": "-4/5",
+      "id": 194,
+      "passed": true,
+      "result": {
+        "solution": "-4/5",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(-2*x+(22))/5=(17*x+(13))/2",
+      "expected": "-21/89",
+      "id": 195,
+      "passed": true,
+      "result": {
+        "solution": "-21/89",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(-9*x+(17))/9=(-26*x+(-3))/6",
+      "expected": "-43/60",
+      "id": 196,
+      "passed": true,
+      "result": {
+        "solution": "-43/60",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(-16*x+(22))/3=(-10*x+(-17))/6",
+      "expected": "61/22",
+      "id": 197,
+      "passed": true,
+      "result": {
+        "solution": "61/22",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(19*x+(-11))/11=(20*x+(-19))/9",
+      "expected": "110/49",
+      "id": 198,
+      "passed": true,
+      "result": {
+        "solution": "110/49",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "(-13*x+(-2))/12=(20*x+(-13))/12",
+      "expected": "1/3",
+      "id": 199,
+      "passed": true,
+      "result": {
+        "solution": "1/3",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "30*x+(24)=30*x+(24)",
+      "expected": "all rationals",
+      "id": 200,
+      "passed": true,
+      "result": {
+        "solution": "all rationals",
+        "status": "identity"
+      }
+    },
+    {
+      "equation": "30*x+(24)=30*x+(25)",
+      "expected": "none",
+      "id": 220,
+      "passed": true,
+      "result": {
+        "solution": "none",
+        "status": "inconsistent"
+      }
+    },
+    {
+      "equation": "23*x+(8)=23*x+(8)",
+      "expected": "all rationals",
+      "id": 201,
+      "passed": true,
+      "result": {
+        "solution": "all rationals",
+        "status": "identity"
+      }
+    },
+    {
+      "equation": "23*x+(8)=23*x+(9)",
+      "expected": "none",
+      "id": 221,
+      "passed": true,
+      "result": {
+        "solution": "none",
+        "status": "inconsistent"
+      }
+    },
+    {
+      "equation": "-24*x+(8)=-24*x+(8)",
+      "expected": "all rationals",
+      "id": 202,
+      "passed": true,
+      "result": {
+        "solution": "all rationals",
+        "status": "identity"
+      }
+    },
+    {
+      "equation": "-24*x+(8)=-24*x+(9)",
+      "expected": "none",
+      "id": 222,
+      "passed": true,
+      "result": {
+        "solution": "none",
+        "status": "inconsistent"
+      }
+    },
+    {
+      "equation": "28*x+(-10)=28*x+(-10)",
+      "expected": "all rationals",
+      "id": 203,
+      "passed": true,
+      "result": {
+        "solution": "all rationals",
+        "status": "identity"
+      }
+    },
+    {
+      "equation": "28*x+(-10)=28*x+(-9)",
+      "expected": "none",
+      "id": 223,
+      "passed": true,
+      "result": {
+        "solution": "none",
+        "status": "inconsistent"
+      }
+    },
+    {
+      "equation": "-24*x+(-26)=-24*x+(-26)",
+      "expected": "all rationals",
+      "id": 204,
+      "passed": true,
+      "result": {
+        "solution": "all rationals",
+        "status": "identity"
+      }
+    },
+    {
+      "equation": "-24*x+(-26)=-24*x+(-25)",
+      "expected": "none",
+      "id": 224,
+      "passed": true,
+      "result": {
+        "solution": "none",
+        "status": "inconsistent"
+      }
+    },
+    {
+      "equation": "2*x+(3)=2*x+(3)",
+      "expected": "all rationals",
+      "id": 205,
+      "passed": true,
+      "result": {
+        "solution": "all rationals",
+        "status": "identity"
+      }
+    },
+    {
+      "equation": "2*x+(3)=2*x+(4)",
+      "expected": "none",
+      "id": 225,
+      "passed": true,
+      "result": {
+        "solution": "none",
+        "status": "inconsistent"
+      }
+    },
+    {
+      "equation": "-28*x+(20)=-28*x+(20)",
+      "expected": "all rationals",
+      "id": 206,
+      "passed": true,
+      "result": {
+        "solution": "all rationals",
+        "status": "identity"
+      }
+    },
+    {
+      "equation": "-28*x+(20)=-28*x+(21)",
+      "expected": "none",
+      "id": 226,
+      "passed": true,
+      "result": {
+        "solution": "none",
+        "status": "inconsistent"
+      }
+    },
+    {
+      "equation": "9*x+(11)=9*x+(11)",
+      "expected": "all rationals",
+      "id": 207,
+      "passed": true,
+      "result": {
+        "solution": "all rationals",
+        "status": "identity"
+      }
+    },
+    {
+      "equation": "9*x+(11)=9*x+(12)",
+      "expected": "none",
+      "id": 227,
+      "passed": true,
+      "result": {
+        "solution": "none",
+        "status": "inconsistent"
+      }
+    },
+    {
+      "equation": "-11*x+(24)=-11*x+(24)",
+      "expected": "all rationals",
+      "id": 208,
+      "passed": true,
+      "result": {
+        "solution": "all rationals",
+        "status": "identity"
+      }
+    },
+    {
+      "equation": "-11*x+(24)=-11*x+(25)",
+      "expected": "none",
+      "id": 228,
+      "passed": true,
+      "result": {
+        "solution": "none",
+        "status": "inconsistent"
+      }
+    },
+    {
+      "equation": "8*x+(-20)=8*x+(-20)",
+      "expected": "all rationals",
+      "id": 209,
+      "passed": true,
+      "result": {
+        "solution": "all rationals",
+        "status": "identity"
+      }
+    },
+    {
+      "equation": "8*x+(-20)=8*x+(-19)",
+      "expected": "none",
+      "id": 229,
+      "passed": true,
+      "result": {
+        "solution": "none",
+        "status": "inconsistent"
+      }
+    },
+    {
+      "equation": "-20*x+(15)=-20*x+(15)",
+      "expected": "all rationals",
+      "id": 210,
+      "passed": true,
+      "result": {
+        "solution": "all rationals",
+        "status": "identity"
+      }
+    },
+    {
+      "equation": "-20*x+(15)=-20*x+(16)",
+      "expected": "none",
+      "id": 230,
+      "passed": true,
+      "result": {
+        "solution": "none",
+        "status": "inconsistent"
+      }
+    },
+    {
+      "equation": "-6*x+(10)=-6*x+(10)",
+      "expected": "all rationals",
+      "id": 211,
+      "passed": true,
+      "result": {
+        "solution": "all rationals",
+        "status": "identity"
+      }
+    },
+    {
+      "equation": "-6*x+(10)=-6*x+(11)",
+      "expected": "none",
+      "id": 231,
+      "passed": true,
+      "result": {
+        "solution": "none",
+        "status": "inconsistent"
+      }
+    },
+    {
+      "equation": "27*x+(12)=27*x+(12)",
+      "expected": "all rationals",
+      "id": 212,
+      "passed": true,
+      "result": {
+        "solution": "all rationals",
+        "status": "identity"
+      }
+    },
+    {
+      "equation": "27*x+(12)=27*x+(13)",
+      "expected": "none",
+      "id": 232,
+      "passed": true,
+      "result": {
+        "solution": "none",
+        "status": "inconsistent"
+      }
+    },
+    {
+      "equation": "20*x+(-1)=20*x+(-1)",
+      "expected": "all rationals",
+      "id": 213,
+      "passed": true,
+      "result": {
+        "solution": "all rationals",
+        "status": "identity"
+      }
+    },
+    {
+      "equation": "20*x+(-1)=20*x+(0)",
+      "expected": "none",
+      "id": 233,
+      "passed": true,
+      "result": {
+        "solution": "none",
+        "status": "inconsistent"
+      }
+    },
+    {
+      "equation": "1*x+(-15)=1*x+(-15)",
+      "expected": "all rationals",
+      "id": 214,
+      "passed": true,
+      "result": {
+        "solution": "all rationals",
+        "status": "identity"
+      }
+    },
+    {
+      "equation": "1*x+(-15)=1*x+(-14)",
+      "expected": "none",
+      "id": 234,
+      "passed": true,
+      "result": {
+        "solution": "none",
+        "status": "inconsistent"
+      }
+    },
+    {
+      "equation": "30*x+(28)=30*x+(28)",
+      "expected": "all rationals",
+      "id": 215,
+      "passed": true,
+      "result": {
+        "solution": "all rationals",
+        "status": "identity"
+      }
+    },
+    {
+      "equation": "30*x+(28)=30*x+(29)",
+      "expected": "none",
+      "id": 235,
+      "passed": true,
+      "result": {
+        "solution": "none",
+        "status": "inconsistent"
+      }
+    },
+    {
+      "equation": "27*x+(-30)=27*x+(-30)",
+      "expected": "all rationals",
+      "id": 216,
+      "passed": true,
+      "result": {
+        "solution": "all rationals",
+        "status": "identity"
+      }
+    },
+    {
+      "equation": "27*x+(-30)=27*x+(-29)",
+      "expected": "none",
+      "id": 236,
+      "passed": true,
+      "result": {
+        "solution": "none",
+        "status": "inconsistent"
+      }
+    },
+    {
+      "equation": "1*x+(28)=1*x+(28)",
+      "expected": "all rationals",
+      "id": 217,
+      "passed": true,
+      "result": {
+        "solution": "all rationals",
+        "status": "identity"
+      }
+    },
+    {
+      "equation": "1*x+(28)=1*x+(29)",
+      "expected": "none",
+      "id": 237,
+      "passed": true,
+      "result": {
+        "solution": "none",
+        "status": "inconsistent"
+      }
+    },
+    {
+      "equation": "-13*x+(-27)=-13*x+(-27)",
+      "expected": "all rationals",
+      "id": 218,
+      "passed": true,
+      "result": {
+        "solution": "all rationals",
+        "status": "identity"
+      }
+    },
+    {
+      "equation": "-13*x+(-27)=-13*x+(-26)",
+      "expected": "none",
+      "id": 238,
+      "passed": true,
+      "result": {
+        "solution": "none",
+        "status": "inconsistent"
+      }
+    },
+    {
+      "equation": "5*x+(-7)=5*x+(-7)",
+      "expected": "all rationals",
+      "id": 219,
+      "passed": true,
+      "result": {
+        "solution": "all rationals",
+        "status": "identity"
+      }
+    },
+    {
+      "equation": "5*x+(-7)=5*x+(-6)",
+      "expected": "none",
+      "id": 239,
+      "passed": true,
+      "result": {
+        "solution": "none",
+        "status": "inconsistent"
+      }
+    }
+  ],
+  "scope": "Authored exact single-variable linear equations; not mathematical discovery or arbitrary symbolic algebra.",
+  "seed": 115205,
+  "summary": {
+    "pass": 240
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "purpose": "Secondary full public evaluation-split check using exactly the 400 task IDs in supplied Zero v10 milestone 5 archived outputs. Decided after recognizing initial training split was disjoint. Engine unchanged since primary run, frozen before this evaluation; no task-label tuning or per-task selection. Archived Zero output rescored, not a live rerun; no equal-compute claim.",
+  "engine_sha256": "b8405e7d9830f079d9c9493185ec76ed39b02712fd54539b80e959e8a65a4064",
+  "dataset_sha256": "bb7456def057c490228853bd93190bf57d93f9111a895e2ac241f5e3bb3dbf38",
+  "public_ids": 400,
+  "zero_archived_score_reverified": true
+}

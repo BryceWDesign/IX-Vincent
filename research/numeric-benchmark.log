@@ -1,0 +1,537 @@
+{
+  "controls": {
+    "development_outside": {
+      "after": {
+        "aggregate_preferred": {
+          "withheld": 144
+        },
+        "full": {
+          "withheld": 144
+        },
+        "positional_preferred": {
+          "withheld": 144
+        },
+        "preferred": {
+          "withheld": 144
+        }
+      },
+      "before": {
+        "aggregate_preferred": {
+          "correct": 24,
+          "withheld": 96,
+          "wrong": 24
+        },
+        "full": {
+          "correct": 20,
+          "withheld": 101,
+          "wrong": 23
+        },
+        "positional_preferred": {
+          "withheld": 144
+        },
+        "preferred": {
+          "correct": 24,
+          "withheld": 96,
+          "wrong": 24
+        }
+      },
+      "heldout": 144,
+      "withdrawn": 6,
+      "worlds": 18
+    },
+    "development_shift": {
+      "after": {
+        "aggregate_preferred": {
+          "withheld": 192
+        },
+        "full": {
+          "withheld": 192
+        },
+        "positional_preferred": {
+          "withheld": 192
+        },
+        "preferred": {
+          "withheld": 192
+        }
+      },
+      "before": {
+        "aggregate_preferred": {
+          "wrong": 192
+        },
+        "full": {
+          "withheld": 28,
+          "wrong": 164
+        },
+        "positional_preferred": {
+          "withheld": 192
+        },
+        "preferred": {
+          "wrong": 192
+        }
+      },
+      "heldout": 192,
+      "withdrawn": 24,
+      "worlds": 24
+    },
+    "validation_outside": {
+      "after": {
+        "aggregate_preferred": {
+          "withheld": 144
+        },
+        "full": {
+          "withheld": 144
+        },
+        "positional_preferred": {
+          "withheld": 144
+        },
+        "preferred": {
+          "withheld": 144
+        }
+      },
+      "before": {
+        "aggregate_preferred": {
+          "correct": 24,
+          "withheld": 96,
+          "wrong": 24
+        },
+        "full": {
+          "correct": 23,
+          "withheld": 98,
+          "wrong": 23
+        },
+        "positional_preferred": {
+          "withheld": 144
+        },
+        "preferred": {
+          "correct": 24,
+          "withheld": 96,
+          "wrong": 24
+        }
+      },
+      "heldout": 144,
+      "withdrawn": 6,
+      "worlds": 18
+    },
+    "validation_shift": {
+      "after": {
+        "aggregate_preferred": {
+          "withheld": 192
+        },
+        "full": {
+          "withheld": 192
+        },
+        "positional_preferred": {
+          "withheld": 192
+        },
+        "preferred": {
+          "withheld": 192
+        }
+      },
+      "before": {
+        "aggregate_preferred": {
+          "wrong": 192
+        },
+        "full": {
+          "withheld": 22,
+          "wrong": 170
+        },
+        "positional_preferred": {
+          "withheld": 192
+        },
+        "preferred": {
+          "wrong": 192
+        }
+      },
+      "heldout": 192,
+      "withdrawn": 24,
+      "worlds": 24
+    }
+  },
+  "equations": [
+    {
+      "equation": "3*(2*x-1)=x+4",
+      "expected": "7/5",
+      "result": {
+        "solution": "7/5",
+        "status": "solved",
+        "verified": true
+      }
+    },
+    {
+      "equation": "x=x",
+      "expected": "all rationals",
+      "result": {
+        "solution": "all rationals",
+        "status": "identity"
+      }
+    },
+    {
+      "equation": "x=x+1",
+      "expected": "none",
+      "result": {
+        "solution": "none",
+        "status": "inconsistent"
+      }
+    }
+  ],
+  "historical": {
+    "arithmetic": {
+      "aggregate_preferred_correct": 36,
+      "aggregate_preferred_withheld": 12,
+      "aggregate_preferred_wrong": 24,
+      "full_correct": 28,
+      "full_withheld": 29,
+      "full_wrong": 15,
+      "positional_preferred_correct": 36,
+      "positional_preferred_withheld": 12,
+      "positional_preferred_wrong": 24,
+      "preferred_correct": 36,
+      "preferred_withheld": 12,
+      "preferred_wrong": 24,
+      "source_aggregate_preferred_correct": 48,
+      "source_aggregate_preferred_withheld": 24,
+      "source_full_correct": 30,
+      "source_full_withheld": 42,
+      "source_positional_preferred_correct": 48,
+      "source_positional_preferred_withheld": 24,
+      "source_preferred_correct": 48,
+      "source_preferred_withheld": 24,
+      "zero_correct": 43,
+      "zero_withheld": 29
+    },
+    "distinct": {
+      "aggregate_preferred_correct": 32,
+      "aggregate_preferred_withheld": 36,
+      "aggregate_preferred_wrong": 28,
+      "full_correct": 8,
+      "full_withheld": 88,
+      "positional_preferred_withheld": 96,
+      "preferred_correct": 69,
+      "preferred_withheld": 26,
+      "preferred_wrong": 1,
+      "source_aggregate_preferred_correct": 40,
+      "source_aggregate_preferred_withheld": 22,
+      "source_aggregate_preferred_wrong": 34,
+      "source_full_correct": 8,
+      "source_full_withheld": 88,
+      "source_positional_preferred_correct": 5,
+      "source_positional_preferred_withheld": 86,
+      "source_positional_preferred_wrong": 5,
+      "source_preferred_correct": 79,
+      "source_preferred_withheld": 17,
+      "zero_correct": 82,
+      "zero_withheld": 14
+    },
+    "outside_language": {
+      "aggregate_preferred_unsupported": 48,
+      "full_unsupported": 48,
+      "positional_preferred_unsupported": 48,
+      "preferred_unsupported": 48,
+      "source_aggregate_preferred_unsupported": 48,
+      "source_full_unsupported": 48,
+      "source_positional_preferred_unsupported": 48,
+      "source_preferred_unsupported": 48,
+      "zero_withheld": 48
+    },
+    "remapped_order": {
+      "aggregate_preferred_correct": 36,
+      "aggregate_preferred_withheld": 12,
+      "full_correct": 12,
+      "full_withheld": 36,
+      "positional_preferred_correct": 36,
+      "positional_preferred_withheld": 12,
+      "preferred_correct": 36,
+      "preferred_withheld": 12,
+      "source_aggregate_preferred_correct": 48,
+      "source_full_correct": 12,
+      "source_full_withheld": 36,
+      "source_positional_preferred_correct": 48,
+      "source_preferred_correct": 48,
+      "zero_correct": 42,
+      "zero_withheld": 6
+    }
+  },
+  "synthetic": {
+    "development": {
+      "initial": {
+        "aggregate_preferred": {
+          "correct": 268,
+          "withheld": 222,
+          "wrong": 86
+        },
+        "full": {
+          "correct": 146,
+          "withheld": 430
+        },
+        "positional_preferred": {
+          "correct": 141,
+          "withheld": 402,
+          "wrong": 33
+        },
+        "preferred": {
+          "correct": 481,
+          "withheld": 76,
+          "wrong": 19
+        }
+      },
+      "objective": {
+        "aggregate_preferred": {
+          "correct": 290,
+          "withheld": 280,
+          "wrong": 6
+        },
+        "far": {
+          "aggregate_preferred": {
+            "correct": 144,
+            "withheld": 140,
+            "wrong": 4
+          },
+          "full": {
+            "correct": 252,
+            "withheld": 36
+          },
+          "positional_preferred": {
+            "correct": 76,
+            "withheld": 212
+          },
+          "preferred": {
+            "correct": 288
+          }
+        },
+        "full": {
+          "correct": 496,
+          "withheld": 80
+        },
+        "near": {
+          "aggregate_preferred": {
+            "correct": 146,
+            "withheld": 140,
+            "wrong": 2
+          },
+          "full": {
+            "correct": 244,
+            "withheld": 44
+          },
+          "positional_preferred": {
+            "correct": 76,
+            "withheld": 212
+          },
+          "preferred": {
+            "correct": 287,
+            "withheld": 1
+          }
+        },
+        "positional_preferred": {
+          "correct": 152,
+          "withheld": 424
+        },
+        "preferred": {
+          "correct": 575,
+          "withheld": 1
+        }
+      },
+      "random": {
+        "aggregate_preferred": {
+          "correct": 284,
+          "withheld": 285,
+          "wrong": 7
+        },
+        "far": {
+          "aggregate_preferred": {
+            "correct": 141,
+            "withheld": 143,
+            "wrong": 4
+          },
+          "full": {
+            "correct": 185,
+            "withheld": 103
+          },
+          "positional_preferred": {
+            "correct": 73,
+            "withheld": 208,
+            "wrong": 7
+          },
+          "preferred": {
+            "correct": 281,
+            "withheld": 3,
+            "wrong": 4
+          }
+        },
+        "full": {
+          "correct": 373,
+          "withheld": 203
+        },
+        "near": {
+          "aggregate_preferred": {
+            "correct": 143,
+            "withheld": 142,
+            "wrong": 3
+          },
+          "full": {
+            "correct": 188,
+            "withheld": 100
+          },
+          "positional_preferred": {
+            "correct": 76,
+            "withheld": 208,
+            "wrong": 4
+          },
+          "preferred": {
+            "correct": 282,
+            "withheld": 3,
+            "wrong": 3
+          }
+        },
+        "positional_preferred": {
+          "correct": 149,
+          "withheld": 416,
+          "wrong": 11
+        },
+        "preferred": {
+          "correct": 563,
+          "withheld": 6,
+          "wrong": 7
+        }
+      }
+    },
+    "validation": {
+      "initial": {
+        "aggregate_preferred": {
+          "correct": 267,
+          "withheld": 237,
+          "wrong": 72
+        },
+        "full": {
+          "correct": 114,
+          "withheld": 462
+        },
+        "positional_preferred": {
+          "correct": 123,
+          "withheld": 426,
+          "wrong": 27
+        },
+        "preferred": {
+          "correct": 419,
+          "withheld": 113,
+          "wrong": 44
+        }
+      },
+      "objective": {
+        "aggregate_preferred": {
+          "correct": 288,
+          "withheld": 288
+        },
+        "far": {
+          "aggregate_preferred": {
+            "correct": 144,
+            "withheld": 144
+          },
+          "full": {
+            "correct": 249,
+            "withheld": 39
+          },
+          "positional_preferred": {
+            "correct": 73,
+            "withheld": 212,
+            "wrong": 3
+          },
+          "preferred": {
+            "correct": 285,
+            "withheld": 3
+          }
+        },
+        "full": {
+          "correct": 502,
+          "withheld": 74
+        },
+        "near": {
+          "aggregate_preferred": {
+            "correct": 144,
+            "withheld": 144
+          },
+          "full": {
+            "correct": 253,
+            "withheld": 35
+          },
+          "positional_preferred": {
+            "correct": 76,
+            "withheld": 212
+          },
+          "preferred": {
+            "correct": 287,
+            "withheld": 1
+          }
+        },
+        "positional_preferred": {
+          "correct": 149,
+          "withheld": 424,
+          "wrong": 3
+        },
+        "preferred": {
+          "correct": 572,
+          "withheld": 4
+        }
+      },
+      "random": {
+        "aggregate_preferred": {
+          "correct": 285,
+          "withheld": 284,
+          "wrong": 7
+        },
+        "far": {
+          "aggregate_preferred": {
+            "correct": 142,
+            "withheld": 142,
+            "wrong": 4
+          },
+          "full": {
+            "correct": 188,
+            "withheld": 100
+          },
+          "positional_preferred": {
+            "correct": 70,
+            "withheld": 218
+          },
+          "preferred": {
+            "correct": 270,
+            "withheld": 10,
+            "wrong": 8
+          }
+        },
+        "full": {
+          "correct": 378,
+          "withheld": 198
+        },
+        "near": {
+          "aggregate_preferred": {
+            "correct": 143,
+            "withheld": 142,
+            "wrong": 3
+          },
+          "full": {
+            "correct": 190,
+            "withheld": 98
+          },
+          "positional_preferred": {
+            "correct": 70,
+            "withheld": 218
+          },
+          "preferred": {
+            "correct": 272,
+            "withheld": 13,
+            "wrong": 3
+          }
+        },
+        "positional_preferred": {
+          "correct": 140,
+          "withheld": 436
+        },
+        "preferred": {
+          "correct": 542,
+          "withheld": 23,
+          "wrong": 11
+        }
+      }
+    }
+  }
+}

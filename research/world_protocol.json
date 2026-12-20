@@ -1,0 +1,16 @@
+{
+ "protocol":"vincent-session7-opaque-world-20261217",
+ "development_seeds":[7011,7012,7013,7014,7015,7016],
+ "validation_seeds":[8711,8712,8713,8714,8715,8716,8717,8718],
+ "families":["copy","swap","difference","conditional_copy","conditional_add","guarded_swap","minimum","increment","two_effects","clamp","conditional_reverse","absolute_difference"],
+ "initial_examples":5,
+ "pool_examples":16,
+ "query_examples":8,
+ "additional_observations":4,
+ "shift_recovery_receipts":8,
+ "shift_families":["copy_to_difference","conditional_reversal","swap_to_copy"],
+ "negative_families":["third_object","multiplication","hidden_context","false_change_receipt"],
+ "scoring":"Exact complete state including unchanged distractors; independent evaluator receives hidden law and labels; learner gets only opaque action symbol, observed states, eligible input pairs, historical receipts. Compare initial, equal-budget active and seeded random; full and preferred predictions separate. New post-change observations are not query labels.",
+ "historical":"Re-score archived IX-Zero v7 unfamiliar-world training, pools, audit and 48 held-out observations per action; preserve archived outputs, no Zero solver code. Equal maximum query budget 32; compare policies separately, original host used fresh lexeme for recovery. Additional same-token recovery and planning replay.",
+ "scope":"Project-authored finite object worlds, no independent or unbounded generalization claim."
+}

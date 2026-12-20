@@ -1,0 +1,9 @@
+{
+  "protocol":"vincent-session10-coverage-follow-up-20261217",
+  "status":"Separate follow-up after coherent-prefix failure. New seeds, no modification of original factorization predictions or benchmark.",
+  "seeds":[10501,10502,10503,10504,10505,10506,10507,10508,10509,10510,10511,10512],
+  "profiles":["stable","pair_shift","triple_shift","four_channel_shift"],
+  "train":32,"audit":16,"queries":16,"coverage_order":3,
+  "design":"Shuffle six raw channels. Stable law is XOR of two unknown gated local bits. Shifted law flips output only under one conjunction of k raw bits (k=2,3,4). Hold all 2^(6-k) affected rows out of development and audit; fill remaining query rows from other unused inputs. Gate a forecast only if all single-, pair- and triple-channel projections of that query occur in labeled train or audit and the original exact audit passes. No refitting on audit. A novel four-way combination may slip through despite all lower-order coverage. Record all failure cases.",
+  "scoring":"Original full, audit-gated, coverage-audit-gated exact outputs; wrong and withheld separate. Queries remain unlabeled to learner. Human-chosen low-order coverage criterion, not guarantee of generalization."
+}

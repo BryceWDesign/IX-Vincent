@@ -1,0 +1,8 @@
+{
+  "seeds":[8121,8122,8123,8124,8125,8126,8127,8128,8129,8130,8131,8132],
+  "profiles":["equal_area_unique","equal_area_repeated","rotated_motif_transfer","law_shift","novel_color"],
+  "training_examples":4,
+  "queries":3,
+  "audit_examples":2,
+  "purpose":"Adversarial follow-up after primary runs, engine frozen. Distinguish motif relations from area shortcuts; rotated equivalence is intentionally outside the exact-translation motif grammar. Changed laws and novel color mapping expose limits. Audits never train or select hypotheses. Targets, audit labels and all incorrect predictions retained."
+}

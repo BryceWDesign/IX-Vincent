@@ -1,0 +1,136 @@
+{
+  "discovery": {
+    "problem": {
+      "initial": [
+        "have:board",
+        "have:foam",
+        "have:strip",
+        "need:drawer"
+      ],
+      "goal": [
+        "ready:drawer"
+      ],
+      "unit": "minutes",
+      "actions": [
+        {
+          "name": "Buy replacement",
+          "requires": [
+            "need:drawer"
+          ],
+          "adds": [
+            "ready:drawer"
+          ],
+          "removes": [],
+          "cost": 90,
+          "conventional": true,
+          "status": "available"
+        }
+      ]
+    },
+    "objects": [
+      {
+        "id": "board",
+        "kind": "material",
+        "features": {
+          "rigid": true,
+          "fits": true
+        }
+      },
+      {
+        "id": "foam",
+        "kind": "material",
+        "features": {
+          "rigid": false,
+          "fits": true
+        }
+      },
+      {
+        "id": "strip",
+        "kind": "material",
+        "features": {
+          "rigid": true,
+          "fits": false
+        }
+      },
+      {
+        "id": "drawer",
+        "kind": "task",
+        "features": {
+          "light": true
+        }
+      }
+    ],
+    "schemas": [
+      {
+        "name": "reuse",
+        "source_kind": "material",
+        "target_kind": "task",
+        "features": [
+          "source.rigid",
+          "source.fits",
+          "target.light"
+        ],
+        "observations": [
+          {
+            "features": {
+              "source.rigid": false,
+              "source.fits": false,
+              "target.light": false
+            },
+            "success": false
+          },
+          {
+            "features": {
+              "source.rigid": false,
+              "source.fits": false,
+              "target.light": true
+            },
+            "success": false
+          },
+          {
+            "features": {
+              "source.rigid": false,
+              "source.fits": true,
+              "target.light": false
+            },
+            "success": false
+          },
+          {
+            "features": {
+              "source.rigid": false,
+              "source.fits": true,
+              "target.light": true
+            },
+            "success": false
+          },
+          {
+            "features": {
+              "source.rigid": true,
+              "source.fits": true,
+              "target.light": false
+            },
+            "success": true
+          },
+          {
+            "features": {
+              "source.rigid": true,
+              "source.fits": true,
+              "target.light": true
+            },
+            "success": true
+          }
+        ],
+        "requires": [
+          "have:{source}",
+          "need:{target}"
+        ],
+        "adds": [
+          "ready:{target}"
+        ],
+        "removes": [],
+        "cost": 17,
+        "blocked": []
+      }
+    ]
+  }
+}

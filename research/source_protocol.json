@@ -1,0 +1,9 @@
+{
+  "protocol": "session5-source-declaration-followup",
+  "reason": "The first historical unscoped replay produced wrong forecasts on systematically biased observations. This is a post-failure exploratory control, not a preplanned blind test.",
+  "seeds": [88301,88302,88303,88304,88305,88306,88307,88308,88309,88310,88311,88312],
+  "profiles": ["isolated_calibrated","uncalibrated_duplicates","misdeclared_shared","misdeclared_isolated"],
+  "observations_per_source": 9,
+  "queries": 8,
+  "note": "All profiles share the same hidden sum law per seed. Some sources return a coherent +1 bias. No audit or target labels train the native model. A false isolated calibration declaration is intentionally left as a failure control."
+}

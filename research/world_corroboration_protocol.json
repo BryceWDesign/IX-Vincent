@@ -1,0 +1,9 @@
+{
+ "purpose":"Follow-up to the primary false-receipt failure. Optional corroborated change policy retains original default and historical results. Fresh authored seeds compare immediate epoch split and corroborated quarantine.",
+ "seeds":[9721,9722,9723,9724,9725,9726,9727,9728,9729,9730,9731,9732],
+ "profiles":["single_false_receipt","genuine_shift","coherent_false_batch","subtle_shift"],
+ "train":9,
+ "incoming":8,
+ "heldout":8,
+ "decision_gate":"Quarantine on incompatibility. Existing-law restoration requires at least three distinct old-compatible observations and exactly one distinct incompatible input; old and good observations must jointly fit. Suspected new law requires at least two distinct incompatible inputs, three distinct total inputs and a jointly fitting shadow model. Neither constitutes verified source truth."
+}

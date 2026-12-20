@@ -1,0 +1,5 @@
+100
+200
+300
+400
+{"vincent_baseline_full": {"correct": 4, "exact_task": 4, "withheld": 415}, "vincent_baseline_preferred": {"correct": 5, "exact_task": 5, "withheld": 414}, "vincent_orientation_full": {"correct": 4, "exact_task": 4, "withheld": 415}, "vincent_orientation_preferred": {"correct": 5, "exact_task": 5, "withheld": 414}, "zero_live_fixed": {"correct": 11, "exact_task": 11, "withheld": 407, "wrong": 1}, "zero_live_geometry": {"correct": 11, "exact_task": 11, "withheld": 408}, "zero_live_learned": {"correct": 11, "exact_task": 11, "withheld": 407, "wrong": 1}, "zero_live_learned_without_library": {"correct": 11, "exact_task": 11, "withheld": 407, "wrong": 1}, "zero_live_native": {"correct": 9, "exact_task": 9, "withheld": 409, "wrong": 1}}

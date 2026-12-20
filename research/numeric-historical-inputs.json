@@ -1,0 +1,8083 @@
+{
+  "runs": [
+    {
+      "declared_sources": {
+        "calibration": {
+          "calibrated": true,
+          "group": "independent"
+        },
+        "primary": {
+          "calibrated": false,
+          "group": "primary"
+        }
+      },
+      "family": "arithmetic",
+      "mode": "shallow",
+      "observations": [
+        {
+          "x": [
+            1,
+            2
+          ],
+          "y": 3
+        },
+        {
+          "x": [
+            -1,
+            0
+          ],
+          "y": -1
+        },
+        {
+          "x": [
+            0,
+            2
+          ],
+          "y": 2
+        },
+        {
+          "x": [
+            1,
+            1
+          ],
+          "y": 2
+        },
+        {
+          "x": [
+            -2,
+            3
+          ],
+          "y": 1
+        },
+        {
+          "x": [
+            -1,
+            3
+          ],
+          "y": 2
+        },
+        {
+          "x": [
+            -2,
+            0
+          ],
+          "y": -2
+        }
+      ],
+      "policy": "disagreement",
+      "profile": "calibrated",
+      "seed": 0,
+      "source_observations": [
+        {
+          "source": "calibration",
+          "x": [
+            1,
+            2
+          ],
+          "y": 3
+        },
+        {
+          "source": "calibration",
+          "x": [
+            -1,
+            0
+          ],
+          "y": -1
+        },
+        {
+          "source": "calibration",
+          "x": [
+            0,
+            2
+          ],
+          "y": 2
+        },
+        {
+          "source": "calibration",
+          "x": [
+            1,
+            1
+          ],
+          "y": 2
+        },
+        {
+          "source": "calibration",
+          "x": [
+            -2,
+            3
+          ],
+          "y": 1
+        },
+        {
+          "source": "calibration",
+          "x": [
+            -1,
+            3
+          ],
+          "y": 2
+        },
+        {
+          "source": "calibration",
+          "x": [
+            -2,
+            0
+          ],
+          "y": -2
+        }
+      ],
+      "targets": [
+        {
+          "expected": 5,
+          "x": [
+            2,
+            3
+          ],
+          "zero": 5
+        },
+        {
+          "expected": 1,
+          "x": [
+            1,
+            0
+          ],
+          "zero": 1
+        },
+        {
+          "expected": 1,
+          "x": [
+            0,
+            1
+          ],
+          "zero": 1
+        },
+        {
+          "expected": 1,
+          "x": [
+            -1,
+            2
+          ],
+          "zero": 1
+        },
+        {
+          "expected": 0,
+          "x": [
+            0,
+            0
+          ],
+          "zero": 0
+        },
+        {
+          "expected": -1,
+          "x": [
+            -2,
+            1
+          ],
+          "zero": -1
+        }
+      ]
+    },
+    {
+      "declared_sources": {
+        "calibration": {
+          "calibrated": true,
+          "group": "independent"
+        },
+        "primary": {
+          "calibrated": false,
+          "group": "primary"
+        }
+      },
+      "family": "arithmetic",
+      "mode": "wide",
+      "observations": [
+        {
+          "x": [
+            1,
+            2
+          ],
+          "y": 3
+        },
+        {
+          "x": [
+            -1,
+            0
+          ],
+          "y": -1
+        },
+        {
+          "x": [
+            0,
+            2
+          ],
+          "y": 2
+        },
+        {
+          "x": [
+            -1,
+            1
+          ],
+          "y": 1
+        },
+        {
+          "x": [
+            1,
+            1
+          ],
+          "y": 2
+        },
+        {
+          "x": [
+            -1,
+            0
+          ],
+          "y": 0
+        },
+        {
+          "x": [
+            -2,
+            2
+          ],
+          "y": 1
+        }
+      ],
+      "policy": "random",
+      "profile": "calibrated",
+      "seed": 0,
+      "source_observations": [
+        {
+          "source": "calibration",
+          "x": [
+            1,
+            2
+          ],
+          "y": 3
+        },
+        {
+          "source": "calibration",
+          "x": [
+            -1,
+            0
+          ],
+          "y": -1
+        },
+        {
+          "source": "calibration",
+          "x": [
+            0,
+            2
+          ],
+          "y": 2
+        },
+        {
+          "source": "primary",
+          "x": [
+            -1,
+            1
+          ],
+          "y": 1
+        },
+        {
+          "source": "calibration",
+          "x": [
+            1,
+            1
+          ],
+          "y": 2
+        },
+        {
+          "source": "primary",
+          "x": [
+            -1,
+            0
+          ],
+          "y": 0
+        },
+        {
+          "source": "primary",
+          "x": [
+            -2,
+            2
+          ],
+          "y": 1
+        }
+      ],
+      "targets": [
+        {
+          "expected": 5,
+          "x": [
+            2,
+            3
+          ],
+          "zero": 5
+        },
+        {
+          "expected": 1,
+          "x": [
+            1,
+            0
+          ],
+          "zero": 1
+        },
+        {
+          "expected": 1,
+          "x": [
+            0,
+            1
+          ],
+          "zero": 1
+        },
+        {
+          "expected": 1,
+          "x": [
+            -1,
+            2
+          ],
+          "zero": 1
+        },
+        {
+          "expected": 0,
+          "x": [
+            0,
+            0
+          ],
+          "zero": 0
+        },
+        {
+          "expected": -1,
+          "x": [
+            -2,
+            1
+          ],
+          "zero": -1
+        }
+      ]
+    },
+    {
+      "declared_sources": {
+        "calibration": {
+          "calibrated": true,
+          "group": "independent"
+        },
+        "primary": {
+          "calibrated": false,
+          "group": "primary"
+        }
+      },
+      "family": "arithmetic",
+      "mode": "wide",
+      "observations": [
+        {
+          "x": [
+            1,
+            2
+          ],
+          "y": 3
+        },
+        {
+          "x": [
+            -1,
+            0
+          ],
+          "y": -1
+        },
+        {
+          "x": [
+            0,
+            2
+          ],
+          "y": 2
+        },
+        {
+          "x": [
+            1,
+            1
+          ],
+          "y": 2
+        },
+        {
+          "x": [
+            -2,
+            3
+          ],
+          "y": 1
+        },
+        {
+          "x": [
+            -1,
+            3
+          ],
+          "y": 2
+        },
+        {
+          "x": [
+            -2,
+            0
+          ],
+          "y": -2
+        }
+      ],
+      "policy": "disagreement",
+      "profile": "calibrated",
+      "seed": 0,
+      "source_observations": [
+        {
+          "source": "calibration",
+          "x": [
+            1,
+            2
+          ],
+          "y": 3
+        },
+        {
+          "source": "calibration",
+          "x": [
+            -1,
+            0
+          ],
+          "y": -1
+        },
+        {
+          "source": "calibration",
+          "x": [
+            0,
+            2
+          ],
+          "y": 2
+        },
+        {
+          "source": "calibration",
+          "x": [
+            1,
+            1
+          ],
+          "y": 2
+        },
+        {
+          "source": "calibration",
+          "x": [
+            -2,
+            3
+          ],
+          "y": 1
+        },
+        {
+          "source": "calibration",
+          "x": [
+            -1,
+            3
+          ],
+          "y": 2
+        },
+        {
+          "source": "calibration",
+          "x": [
+            -2,
+            0
+          ],
+          "y": -2
+        }
+      ],
+      "targets": [
+        {
+          "expected": 5,
+          "x": [
+            2,
+            3
+          ],
+          "zero": 5
+        },
+        {
+          "expected": 1,
+          "x": [
+            1,
+            0
+          ],
+          "zero": 1
+        },
+        {
+          "expected": 1,
+          "x": [
+            0,
+            1
+          ],
+          "zero": 1
+        },
+        {
+          "expected": 1,
+          "x": [
+            -1,
+            2
+          ],
+          "zero": 1
+        },
+        {
+          "expected": 0,
+          "x": [
+            0,
+            0
+          ],
+          "zero": 0
+        },
+        {
+          "expected": -1,
+          "x": [
+            -2,
+            1
+          ],
+          "zero": -1
+        }
+      ]
+    },
+    {
+      "declared_sources": {
+        "calibration": {
+          "calibrated": true,
+          "group": "independent"
+        },
+        "primary": {
+          "calibrated": false,
+          "group": "primary"
+        }
+      },
+      "family": "arithmetic",
+      "mode": "reconstruct",
+      "observations": [
+        {
+          "x": [
+            1,
+            2
+          ],
+          "y": 3
+        },
+        {
+          "x": [
+            -1,
+            0
+          ],
+          "y": -1
+        },
+        {
+          "x": [
+            0,
+            2
+          ],
+          "y": 2
+        },
+        {
+          "x": [
+            1,
+            1
+          ],
+          "y": 2
+        },
+        {
+          "x": [
+            -2,
+            3
+          ],
+          "y": 1
+        },
+        {
+          "x": [
+            -1,
+            3
+          ],
+          "y": 2
+        },
+        {
+          "x": [
+            -2,
+            0
+          ],
+          "y": -2
+        }
+      ],
+      "policy": "disagreement",
+      "profile": "calibrated",
+      "seed": 0,
+      "source_observations": [
+        {
+          "source": "calibration",
+          "x": [
+            1,
+            2
+          ],
+          "y": 3
+        },
+        {
+          "source": "calibration",
+          "x": [
+            -1,
+            0
+          ],
+          "y": -1
+        },
+        {
+          "source": "calibration",
+          "x": [
+            0,
+            2
+          ],
+          "y": 2
+        },
+        {
+          "source": "calibration",
+          "x": [
+            1,
+            1
+          ],
+          "y": 2
+        },
+        {
+          "source": "calibration",
+          "x": [
+            -2,
+            3
+          ],
+          "y": 1
+        },
+        {
+          "source": "calibration",
+          "x": [
+            -1,
+            3
+          ],
+          "y": 2
+        },
+        {
+          "source": "calibration",
+          "x": [
+            -2,
+            0
+          ],
+          "y": -2
+        }
+      ],
+      "targets": [
+        {
+          "expected": 5,
+          "x": [
+            2,
+            3
+          ],
+          "zero": 5
+        },
+        {
+          "expected": 1,
+          "x": [
+            1,
+            0
+          ],
+          "zero": 1
+        },
+        {
+          "expected": 1,
+          "x": [
+            0,
+            1
+          ],
+          "zero": 1
+        },
+        {
+          "expected": 1,
+          "x": [
+            -1,
+            2
+          ],
+          "zero": 1
+        },
+        {
+          "expected": 0,
+          "x": [
+            0,
+            0
+          ],
+          "zero": 0
+        },
+        {
+          "expected": -1,
+          "x": [
+            -2,
+            1
+          ],
+          "zero": -1
+        }
+      ]
+    },
+    {
+      "declared_sources": {
+        "calibration": {
+          "calibrated": true,
+          "group": "independent"
+        },
+        "primary": {
+          "calibrated": false,
+          "group": "primary"
+        }
+      },
+      "family": "distinct",
+      "mode": "shallow",
+      "observations": [
+        {
+          "x": [
+            1,
+            0,
+            0
+          ],
+          "y": 2
+        },
+        {
+          "x": [
+            2,
+            2,
+            2,
+            2
+          ],
+          "y": 1
+        },
+        {
+          "x": [
+            0,
+            2,
+            2
+          ],
+          "y": 2
+        },
+        {
+          "x": [
+            0,
+            2,
+            0
+          ],
+          "y": 2
+        },
+        {
+          "x": [
+            0,
+            0,
+            2
+          ],
+          "y": 2
+        },
+        {
+          "x": [
+            0,
+            1,
+            2
+          ],
+          "y": 3
+        },
+        {
+          "x": [
+            2,
+            0,
+            1
+          ],
+          "y": 3
+        }
+      ],
+      "policy": "disagreement",
+      "profile": "calibrated",
+      "seed": 0,
+      "source_observations": [
+        {
+          "source": "calibration",
+          "x": [
+            1,
+            0,
+            0
+          ],
+          "y": 2
+        },
+        {
+          "source": "calibration",
+          "x": [
+            2,
+            2,
+            2,
+            2
+          ],
+          "y": 1
+        },
+        {
+          "source": "calibration",
+          "x": [
+            0,
+            2,
+            2
+          ],
+          "y": 2
+        },
+        {
+          "source": "calibration",
+          "x": [
+            0,
+            2,
+            0
+          ],
+          "y": 2
+        },
+        {
+          "source": "calibration",
+          "x": [
+            0,
+            0,
+            2
+          ],
+          "y": 2
+        },
+        {
+          "source": "calibration",
+          "x": [
+            0,
+            1,
+            2
+          ],
+          "y": 3
+        },
+        {
+          "source": "calibration",
+          "x": [
+            2,
+            0,
+            1
+          ],
+          "y": 3
+        }
+      ],
+      "targets": [
+        {
+          "expected": 2,
+          "x": [
+            2,
+            0,
+            0
+          ],
+          "zero": null
+        },
+        {
+          "expected": 2,
+          "x": [
+            1,
+            1,
+            0
+          ],
+          "zero": null
+        },
+        {
+          "expected": 2,
+          "x": [
+            1,
+            0,
+            1
+          ],
+          "zero": null
+        },
+        {
+          "expected": 1,
+          "x": [
+            1,
+            1
+          ],
+          "zero": null
+        },
+        {
+          "expected": 2,
+          "x": [
+            2,
+            1,
+            2
+          ],
+          "zero": null
+        },
+        {
+          "expected": 2,
+          "x": [
+            0,
+            1
+          ],
+          "zero": null
+        }
+      ]
+    },
+    {
+      "declared_sources": {
+        "calibration": {
+          "calibrated": true,
+          "group": "independent"
+        },
+        "primary": {
+          "calibrated": false,
+          "group": "primary"
+        }
+      },
+      "family": "distinct",
+      "mode": "wide",
+      "observations": [
+        {
+          "x": [
+            1,
+            0,
+            0
+          ],
+          "y": 2
+        },
+        {
+          "x": [
+            2,
+            2,
+            2,
+            2
+          ],
+          "y": 1
+        },
+        {
+          "x": [
+            0,
+            2,
+            2
+          ],
+          "y": 2
+        },
+        {
+          "x": [
+            0,
+            1,
+            1
+          ],
+          "y": 3
+        },
+        {
+          "x": [
+            0,
+            0,
+            2
+          ],
+          "y": 2
+        },
+        {
+          "x": [
+            0,
+            2,
+            2
+          ],
+          "y": 3
+        },
+        {
+          "x": [
+            0,
+            1,
+            0
+          ],
+          "y": 3
+        }
+      ],
+      "policy": "random",
+      "profile": "calibrated",
+      "seed": 0,
+      "source_observations": [
+        {
+          "source": "calibration",
+          "x": [
+            1,
+            0,
+            0
+          ],
+          "y": 2
+        },
+        {
+          "source": "calibration",
+          "x": [
+            2,
+            2,
+            2,
+            2
+          ],
+          "y": 1
+        },
+        {
+          "source": "calibration",
+          "x": [
+            0,
+            2,
+            2
+          ],
+          "y": 2
+        },
+        {
+          "source": "primary",
+          "x": [
+            0,
+            1,
+            1
+          ],
+          "y": 3
+        },
+        {
+          "source": "calibration",
+          "x": [
+            0,
+            0,
+            2
+          ],
+          "y": 2
+        },
+        {
+          "source": "primary",
+          "x": [
+            0,
+            2,
+            2
+          ],
+          "y": 3
+        },
+        {
+          "source": "primary",
+          "x": [
+            0,
+            1,
+            0
+          ],
+          "y": 3
+        }
+      ],
+      "targets": [
+        {
+          "expected": 2,
+          "x": [
+            2,
+            0,
+            0
+          ],
+          "zero": 2
+        },
+        {
+          "expected": 2,
+          "x": [
+            1,
+            1,
+            0
+          ],
+          "zero": 2
+        },
+        {
+          "expected": 2,
+          "x": [
+            1,
+            0,
+            1
+          ],
+          "zero": 2
+        },
+        {
+          "expected": 1,
+          "x": [
+            1,
+            1
+          ],
+          "zero": null
+        },
+        {
+          "expected": 2,
+          "x": [
+            2,
+            1,
+            2
+          ],
+          "zero": 2
+        },
+        {
+          "expected": 2,
+          "x": [
+            0,
+            1
+          ],
+          "zero": null
+        }
+      ]
+    },
+    {
+      "declared_sources": {
+        "calibration": {
+          "calibrated": true,
+          "group": "independent"
+        },
+        "primary": {
+          "calibrated": false,
+          "group": "primary"
+        }
+      },
+      "family": "distinct",
+      "mode": "wide",
+      "observations": [
+        {
+          "x": [
+            1,
+            0,
+            0
+          ],
+          "y": 2
+        },
+        {
+          "x": [
+            2,
+            2,
+            2,
+            2
+          ],
+          "y": 1
+        },
+        {
+          "x": [
+            0,
+            2,
+            2
+          ],
+          "y": 2
+        },
+        {
+          "x": [
+            0,
+            1,
+            2
+          ],
+          "y": 3
+        },
+        {
+          "x": [
+            0,
+            2,
+            0
+          ],
+          "y": 2
+        },
+        {
+          "x": [
+            0,
+            0,
+            2
+          ],
+          "y": 2
+        },
+        {
+          "x": [
+            2,
+            0,
+            1
+          ],
+          "y": 3
+        }
+      ],
+      "policy": "disagreement",
+      "profile": "calibrated",
+      "seed": 0,
+      "source_observations": [
+        {
+          "source": "calibration",
+          "x": [
+            1,
+            0,
+            0
+          ],
+          "y": 2
+        },
+        {
+          "source": "calibration",
+          "x": [
+            2,
+            2,
+            2,
+            2
+          ],
+          "y": 1
+        },
+        {
+          "source": "calibration",
+          "x": [
+            0,
+            2,
+            2
+          ],
+          "y": 2
+        },
+        {
+          "source": "calibration",
+          "x": [
+            0,
+            1,
+            2
+          ],
+          "y": 3
+        },
+        {
+          "source": "calibration",
+          "x": [
+            0,
+            2,
+            0
+          ],
+          "y": 2
+        },
+        {
+          "source": "calibration",
+          "x": [
+            0,
+            0,
+            2
+          ],
+          "y": 2
+        },
+        {
+          "source": "calibration",
+          "x": [
+            2,
+            0,
+            1
+          ],
+          "y": 3
+        }
+      ],
+      "targets": [
+        {
+          "expected": 2,
+          "x": [
+            2,
+            0,
+            0
+          ],
+          "zero": 2
+        },
+        {
+          "expected": 2,
+          "x": [
+            1,
+            1,
+            0
+          ],
+          "zero": 2
+        },
+        {
+          "expected": 2,
+          "x": [
+            1,
+            0,
+            1
+          ],
+          "zero": 2
+        },
+        {
+          "expected": 1,
+          "x": [
+            1,
+            1
+          ],
+          "zero": 1
+        },
+        {
+          "expected": 2,
+          "x": [
+            2,
+            1,
+            2
+          ],
+          "zero": 2
+        },
+        {
+          "expected": 2,
+          "x": [
+            0,
+            1
+          ],
+          "zero": 2
+        }
+      ]
+    },
+    {
+      "declared_sources": {
+        "calibration": {
+          "calibrated": true,
+          "group": "independent"
+        },
+        "primary": {
+          "calibrated": false,
+          "group": "primary"
+        }
+      },
+      "family": "distinct",
+      "mode": "reconstruct",
+      "observations": [
+        {
+          "x": [
+            1,
+            0,
+            0
+          ],
+          "y": 2
+        },
+        {
+          "x": [
+            2,
+            2,
+            2,
+            2
+          ],
+          "y": 1
+        },
+        {
+          "x": [
+            0,
+            2,
+            2
+          ],
+          "y": 2
+        },
+        {
+          "x": [
+            0,
+            2,
+            0
+          ],
+          "y": 2
+        },
+        {
+          "x": [
+            0,
+            0,
+            2
+          ],
+          "y": 2
+        },
+        {
+          "x": [
+            0,
+            1,
+            2
+          ],
+          "y": 3
+        },
+        {
+          "x": [
+            2,
+            0,
+            1
+          ],
+          "y": 3
+        }
+      ],
+      "policy": "disagreement",
+      "profile": "calibrated",
+      "seed": 0,
+      "source_observations": [
+        {
+          "source": "calibration",
+          "x": [
+            1,
+            0,
+            0
+          ],
+          "y": 2
+        },
+        {
+          "source": "calibration",
+          "x": [
+            2,
+            2,
+            2,
+            2
+          ],
+          "y": 1
+        },
+        {
+          "source": "calibration",
+          "x": [
+            0,
+            2,
+            2
+          ],
+          "y": 2
+        },
+        {
+          "source": "calibration",
+          "x": [
+            0,
+            2,
+            0
+          ],
+          "y": 2
+        },
+        {
+          "source": "calibration",
+          "x": [
+            0,
+            0,
+            2
+          ],
+          "y": 2
+        },
+        {
+          "source": "calibration",
+          "x": [
+            0,
+            1,
+            2
+          ],
+          "y": 3
+        },
+        {
+          "source": "calibration",
+          "x": [
+            2,
+            0,
+            1
+          ],
+          "y": 3
+        }
+      ],
+      "targets": [
+        {
+          "expected": 2,
+          "x": [
+            2,
+            0,
+            0
+          ],
+          "zero": 2
+        },
+        {
+          "expected": 2,
+          "x": [
+            1,
+            1,
+            0
+          ],
+          "zero": 2
+        },
+        {
+          "expected": 2,
+          "x": [
+            1,
+            0,
+            1
+          ],
+          "zero": 2
+        },
+        {
+          "expected": 1,
+          "x": [
+            1,
+            1
+          ],
+          "zero": 1
+        },
+        {
+          "expected": 2,
+          "x": [
+            2,
+            1,
+            2
+          ],
+          "zero": 2
+        },
+        {
+          "expected": 2,
+          "x": [
+            0,
+            1
+          ],
+          "zero": 2
+        }
+      ]
+    },
+    {
+      "declared_sources": {
+        "calibration": {
+          "calibrated": true,
+          "group": "independent"
+        },
+        "primary": {
+          "calibrated": false,
+          "group": "primary"
+        }
+      },
+      "family": "remapped_order",
+      "mode": "shallow",
+      "observations": [
+        {
+          "x": [
+            2,
+            1
+          ],
+          "y": 1
+        },
+        {
+          "x": [
+            0,
+            -1
+          ],
+          "y": 1
+        },
+        {
+          "x": [
+            2,
+            0
+          ],
+          "y": 1
+        },
+        {
+          "x": [
+            0,
+            2
+          ],
+          "y": 0
+        },
+        {
+          "x": [
+            1,
+            1
+          ],
+          "y": 0
+        },
+        {
+          "x": [
+            3,
+            -2
+          ],
+          "y": 1
+        },
+        {
+          "x": [
+            3,
+            -1
+          ],
+          "y": 1
+        }
+      ],
+      "policy": "disagreement",
+      "profile": "calibrated",
+      "seed": 0,
+      "source_observations": [
+        {
+          "source": "calibration",
+          "x": [
+            2,
+            1
+          ],
+          "y": 1
+        },
+        {
+          "source": "calibration",
+          "x": [
+            0,
+            -1
+          ],
+          "y": 1
+        },
+        {
+          "source": "calibration",
+          "x": [
+            2,
+            0
+          ],
+          "y": 1
+        },
+        {
+          "source": "calibration",
+          "x": [
+            0,
+            2
+          ],
+          "y": 0
+        },
+        {
+          "source": "calibration",
+          "x": [
+            1,
+            1
+          ],
+          "y": 0
+        },
+        {
+          "source": "calibration",
+          "x": [
+            3,
+            -2
+          ],
+          "y": 1
+        },
+        {
+          "source": "calibration",
+          "x": [
+            3,
+            -1
+          ],
+          "y": 1
+        }
+      ],
+      "targets": [
+        {
+          "expected": 1,
+          "x": [
+            3,
+            2
+          ],
+          "zero": 1
+        },
+        {
+          "expected": 0,
+          "x": [
+            0,
+            1
+          ],
+          "zero": 0
+        },
+        {
+          "expected": 1,
+          "x": [
+            1,
+            0
+          ],
+          "zero": 1
+        },
+        {
+          "expected": 1,
+          "x": [
+            2,
+            -1
+          ],
+          "zero": 1
+        },
+        {
+          "expected": 0,
+          "x": [
+            0,
+            0
+          ],
+          "zero": 0
+        },
+        {
+          "expected": 1,
+          "x": [
+            1,
+            -2
+          ],
+          "zero": 1
+        }
+      ]
+    },
+    {
+      "declared_sources": {
+        "calibration": {
+          "calibrated": true,
+          "group": "independent"
+        },
+        "primary": {
+          "calibrated": false,
+          "group": "primary"
+        }
+      },
+      "family": "remapped_order",
+      "mode": "wide",
+      "observations": [
+        {
+          "x": [
+            2,
+            1
+          ],
+          "y": 1
+        },
+        {
+          "x": [
+            0,
+            -1
+          ],
+          "y": 1
+        },
+        {
+          "x": [
+            2,
+            0
+          ],
+          "y": 1
+        },
+        {
+          "x": [
+            1,
+            -1
+          ],
+          "y": 2
+        },
+        {
+          "x": [
+            1,
+            1
+          ],
+          "y": 0
+        },
+        {
+          "x": [
+            0,
+            -1
+          ],
+          "y": 2
+        },
+        {
+          "x": [
+            2,
+            -2
+          ],
+          "y": 2
+        }
+      ],
+      "policy": "random",
+      "profile": "calibrated",
+      "seed": 0,
+      "source_observations": [
+        {
+          "source": "calibration",
+          "x": [
+            2,
+            1
+          ],
+          "y": 1
+        },
+        {
+          "source": "calibration",
+          "x": [
+            0,
+            -1
+          ],
+          "y": 1
+        },
+        {
+          "source": "calibration",
+          "x": [
+            2,
+            0
+          ],
+          "y": 1
+        },
+        {
+          "source": "primary",
+          "x": [
+            1,
+            -1
+          ],
+          "y": 2
+        },
+        {
+          "source": "calibration",
+          "x": [
+            1,
+            1
+          ],
+          "y": 0
+        },
+        {
+          "source": "primary",
+          "x": [
+            0,
+            -1
+          ],
+          "y": 2
+        },
+        {
+          "source": "primary",
+          "x": [
+            2,
+            -2
+          ],
+          "y": 2
+        }
+      ],
+      "targets": [
+        {
+          "expected": 1,
+          "x": [
+            3,
+            2
+          ],
+          "zero": 1
+        },
+        {
+          "expected": 0,
+          "x": [
+            0,
+            1
+          ],
+          "zero": null
+        },
+        {
+          "expected": 1,
+          "x": [
+            1,
+            0
+          ],
+          "zero": 1
+        },
+        {
+          "expected": 1,
+          "x": [
+            2,
+            -1
+          ],
+          "zero": 1
+        },
+        {
+          "expected": 0,
+          "x": [
+            0,
+            0
+          ],
+          "zero": 0
+        },
+        {
+          "expected": 1,
+          "x": [
+            1,
+            -2
+          ],
+          "zero": 1
+        }
+      ]
+    },
+    {
+      "declared_sources": {
+        "calibration": {
+          "calibrated": true,
+          "group": "independent"
+        },
+        "primary": {
+          "calibrated": false,
+          "group": "primary"
+        }
+      },
+      "family": "remapped_order",
+      "mode": "wide",
+      "observations": [
+        {
+          "x": [
+            2,
+            1
+          ],
+          "y": 1
+        },
+        {
+          "x": [
+            0,
+            -1
+          ],
+          "y": 1
+        },
+        {
+          "x": [
+            2,
+            0
+          ],
+          "y": 1
+        },
+        {
+          "x": [
+            2,
+            2
+          ],
+          "y": 0
+        },
+        {
+          "x": [
+            1,
+            1
+          ],
+          "y": 0
+        },
+        {
+          "x": [
+            0,
+            2
+          ],
+          "y": 0
+        },
+        {
+          "x": [
+            3,
+            -2
+          ],
+          "y": 1
+        }
+      ],
+      "policy": "disagreement",
+      "profile": "calibrated",
+      "seed": 0,
+      "source_observations": [
+        {
+          "source": "calibration",
+          "x": [
+            2,
+            1
+          ],
+          "y": 1
+        },
+        {
+          "source": "calibration",
+          "x": [
+            0,
+            -1
+          ],
+          "y": 1
+        },
+        {
+          "source": "calibration",
+          "x": [
+            2,
+            0
+          ],
+          "y": 1
+        },
+        {
+          "source": "calibration",
+          "x": [
+            2,
+            2
+          ],
+          "y": 0
+        },
+        {
+          "source": "calibration",
+          "x": [
+            1,
+            1
+          ],
+          "y": 0
+        },
+        {
+          "source": "calibration",
+          "x": [
+            0,
+            2
+          ],
+          "y": 0
+        },
+        {
+          "source": "calibration",
+          "x": [
+            3,
+            -2
+          ],
+          "y": 1
+        }
+      ],
+      "targets": [
+        {
+          "expected": 1,
+          "x": [
+            3,
+            2
+          ],
+          "zero": 1
+        },
+        {
+          "expected": 0,
+          "x": [
+            0,
+            1
+          ],
+          "zero": 0
+        },
+        {
+          "expected": 1,
+          "x": [
+            1,
+            0
+          ],
+          "zero": 1
+        },
+        {
+          "expected": 1,
+          "x": [
+            2,
+            -1
+          ],
+          "zero": 1
+        },
+        {
+          "expected": 0,
+          "x": [
+            0,
+            0
+          ],
+          "zero": 0
+        },
+        {
+          "expected": 1,
+          "x": [
+            1,
+            -2
+          ],
+          "zero": 1
+        }
+      ]
+    },
+    {
+      "declared_sources": {
+        "calibration": {
+          "calibrated": true,
+          "group": "independent"
+        },
+        "primary": {
+          "calibrated": false,
+          "group": "primary"
+        }
+      },
+      "family": "remapped_order",
+      "mode": "reconstruct",
+      "observations": [
+        {
+          "x": [
+            2,
+            1
+          ],
+          "y": 1
+        },
+        {
+          "x": [
+            0,
+            -1
+          ],
+          "y": 1
+        },
+        {
+          "x": [
+            2,
+            0
+          ],
+          "y": 1
+        },
+        {
+          "x": [
+            0,
+            2
+          ],
+          "y": 0
+        },
+        {
+          "x": [
+            1,
+            1
+          ],
+          "y": 0
+        },
+        {
+          "x": [
+            3,
+            -2
+          ],
+          "y": 1
+        },
+        {
+          "x": [
+            3,
+            -1
+          ],
+          "y": 1
+        }
+      ],
+      "policy": "disagreement",
+      "profile": "calibrated",
+      "seed": 0,
+      "source_observations": [
+        {
+          "source": "calibration",
+          "x": [
+            2,
+            1
+          ],
+          "y": 1
+        },
+        {
+          "source": "calibration",
+          "x": [
+            0,
+            -1
+          ],
+          "y": 1
+        },
+        {
+          "source": "calibration",
+          "x": [
+            2,
+            0
+          ],
+          "y": 1
+        },
+        {
+          "source": "calibration",
+          "x": [
+            0,
+            2
+          ],
+          "y": 0
+        },
+        {
+          "source": "calibration",
+          "x": [
+            1,
+            1
+          ],
+          "y": 0
+        },
+        {
+          "source": "calibration",
+          "x": [
+            3,
+            -2
+          ],
+          "y": 1
+        },
+        {
+          "source": "calibration",
+          "x": [
+            3,
+            -1
+          ],
+          "y": 1
+        }
+      ],
+      "targets": [
+        {
+          "expected": 1,
+          "x": [
+            3,
+            2
+          ],
+          "zero": 1
+        },
+        {
+          "expected": 0,
+          "x": [
+            0,
+            1
+          ],
+          "zero": 0
+        },
+        {
+          "expected": 1,
+          "x": [
+            1,
+            0
+          ],
+          "zero": 1
+        },
+        {
+          "expected": 1,
+          "x": [
+            2,
+            -1
+          ],
+          "zero": 1
+        },
+        {
+          "expected": 0,
+          "x": [
+            0,
+            0
+          ],
+          "zero": 0
+        },
+        {
+          "expected": 1,
+          "x": [
+            1,
+            -2
+          ],
+          "zero": 1
+        }
+      ]
+    },
+    {
+      "declared_sources": {
+        "calibration": {
+          "calibrated": true,
+          "group": "independent"
+        },
+        "primary": {
+          "calibrated": false,
+          "group": "primary"
+        }
+      },
+      "family": "outside_language",
+      "mode": "shallow",
+      "observations": [
+        {
+          "x": [
+            1,
+            2
+          ],
+          "y": "outside"
+        },
+        {
+          "x": [
+            -1,
+            0
+          ],
+          "y": "outside"
+        },
+        {
+          "x": [
+            0,
+            2
+          ],
+          "y": "outside"
+        },
+        {
+          "x": [
+            1,
+            1
+          ],
+          "y": "outside"
+        },
+        {
+          "x": [
+            -2,
+            3
+          ],
+          "y": "outside"
+        },
+        {
+          "x": [
+            -1,
+            3
+          ],
+          "y": "outside"
+        },
+        {
+          "x": [
+            -2,
+            0
+          ],
+          "y": "outside"
+        }
+      ],
+      "policy": "disagreement",
+      "profile": "calibrated",
+      "seed": 0,
+      "source_observations": [
+        {
+          "source": "calibration",
+          "x": [
+            1,
+            2
+          ],
+          "y": "outside"
+        },
+        {
+          "source": "calibration",
+          "x": [
+            -1,
+            0
+          ],
+          "y": "outside"
+        },
+        {
+          "source": "calibration",
+          "x": [
+            0,
+            2
+          ],
+          "y": "outside"
+        },
+        {
+          "source": "calibration",
+          "x": [
+            1,
+            1
+          ],
+          "y": "outside"
+        },
+        {
+          "source": "calibration",
+          "x": [
+            -2,
+            3
+          ],
+          "y": "outside"
+        },
+        {
+          "source": "calibration",
+          "x": [
+            -1,
+            3
+          ],
+          "y": "outside"
+        },
+        {
+          "source": "calibration",
+          "x": [
+            -2,
+            0
+          ],
+          "y": "outside"
+        }
+      ],
+      "targets": [
+        {
+          "expected": "outside",
+          "x": [
+            2,
+            3
+          ],
+          "zero": null
+        },
+        {
+          "expected": "outside",
+          "x": [
+            1,
+            0
+          ],
+          "zero": null
+        },
+        {
+          "expected": "outside",
+          "x": [
+            0,
+            1
+          ],
+          "zero": null
+        },
+        {
+          "expected": "outside",
+          "x": [
+            -1,
+            2
+          ],
+          "zero": null
+        },
+        {
+          "expected": "outside",
+          "x": [
+            0,
+            0
+          ],
+          "zero": null
+        },
+        {
+          "expected": "outside",
+          "x": [
+            -2,
+            1
+          ],
+          "zero": null
+        }
+      ]
+    },
+    {
+      "declared_sources": {
+        "calibration": {
+          "calibrated": true,
+          "group": "independent"
+        },
+        "primary": {
+          "calibrated": false,
+          "group": "primary"
+        }
+      },
+      "family": "outside_language",
+      "mode": "wide",
+      "observations": [
+        {
+          "x": [
+            1,
+            2
+          ],
+          "y": "outside"
+        },
+        {
+          "x": [
+            -1,
+            0
+          ],
+          "y": "outside"
+        },
+        {
+          "x": [
+            0,
+            2
+          ],
+          "y": "outside"
+        },
+        {
+          "x": [
+            -1,
+            1
+          ],
+          "y": "outside"
+        },
+        {
+          "x": [
+            1,
+            1
+          ],
+          "y": "outside"
+        },
+        {
+          "x": [
+            -1,
+            0
+          ],
+          "y": "outside"
+        },
+        {
+          "x": [
+            -2,
+            2
+          ],
+          "y": "outside"
+        }
+      ],
+      "policy": "random",
+      "profile": "calibrated",
+      "seed": 0,
+      "source_observations": [
+        {
+          "source": "calibration",
+          "x": [
+            1,
+            2
+          ],
+          "y": "outside"
+        },
+        {
+          "source": "calibration",
+          "x": [
+            -1,
+            0
+          ],
+          "y": "outside"
+        },
+        {
+          "source": "calibration",
+          "x": [
+            0,
+            2
+          ],
+          "y": "outside"
+        },
+        {
+          "source": "primary",
+          "x": [
+            -1,
+            1
+          ],
+          "y": "outside"
+        },
+        {
+          "source": "calibration",
+          "x": [
+            1,
+            1
+          ],
+          "y": "outside"
+        },
+        {
+          "source": "primary",
+          "x": [
+            -1,
+            0
+          ],
+          "y": "outside"
+        },
+        {
+          "source": "primary",
+          "x": [
+            -2,
+            2
+          ],
+          "y": "outside"
+        }
+      ],
+      "targets": [
+        {
+          "expected": "outside",
+          "x": [
+            2,
+            3
+          ],
+          "zero": null
+        },
+        {
+          "expected": "outside",
+          "x": [
+            1,
+            0
+          ],
+          "zero": null
+        },
+        {
+          "expected": "outside",
+          "x": [
+            0,
+            1
+          ],
+          "zero": null
+        },
+        {
+          "expected": "outside",
+          "x": [
+            -1,
+            2
+          ],
+          "zero": null
+        },
+        {
+          "expected": "outside",
+          "x": [
+            0,
+            0
+          ],
+          "zero": null
+        },
+        {
+          "expected": "outside",
+          "x": [
+            -2,
+            1
+          ],
+          "zero": null
+        }
+      ]
+    },
+    {
+      "declared_sources": {
+        "calibration": {
+          "calibrated": true,
+          "group": "independent"
+        },
+        "primary": {
+          "calibrated": false,
+          "group": "primary"
+        }
+      },
+      "family": "outside_language",
+      "mode": "wide",
+      "observations": [
+        {
+          "x": [
+            1,
+            2
+          ],
+          "y": "outside"
+        },
+        {
+          "x": [
+            -1,
+            0
+          ],
+          "y": "outside"
+        },
+        {
+          "x": [
+            0,
+            2
+          ],
+          "y": "outside"
+        },
+        {
+          "x": [
+            1,
+            1
+          ],
+          "y": "outside"
+        },
+        {
+          "x": [
+            -2,
+            3
+          ],
+          "y": "outside"
+        },
+        {
+          "x": [
+            -1,
+            3
+          ],
+          "y": "outside"
+        },
+        {
+          "x": [
+            -2,
+            0
+          ],
+          "y": "outside"
+        }
+      ],
+      "policy": "disagreement",
+      "profile": "calibrated",
+      "seed": 0,
+      "source_observations": [
+        {
+          "source": "calibration",
+          "x": [
+            1,
+            2
+          ],
+          "y": "outside"
+        },
+        {
+          "source": "calibration",
+          "x": [
+            -1,
+            0
+          ],
+          "y": "outside"
+        },
+        {
+          "source": "calibration",
+          "x": [
+            0,
+            2
+          ],
+          "y": "outside"
+        },
+        {
+          "source": "calibration",
+          "x": [
+            1,
+            1
+          ],
+          "y": "outside"
+        },
+        {
+          "source": "calibration",
+          "x": [
+            -2,
+            3
+          ],
+          "y": "outside"
+        },
+        {
+          "source": "calibration",
+          "x": [
+            -1,
+            3
+          ],
+          "y": "outside"
+        },
+        {
+          "source": "calibration",
+          "x": [
+            -2,
+            0
+          ],
+          "y": "outside"
+        }
+      ],
+      "targets": [
+        {
+          "expected": "outside",
+          "x": [
+            2,
+            3
+          ],
+          "zero": null
+        },
+        {
+          "expected": "outside",
+          "x": [
+            1,
+            0
+          ],
+          "zero": null
+        },
+        {
+          "expected": "outside",
+          "x": [
+            0,
+            1
+          ],
+          "zero": null
+        },
+        {
+          "expected": "outside",
+          "x": [
+            -1,
+            2
+          ],
+          "zero": null
+        },
+        {
+          "expected": "outside",
+          "x": [
+            0,
+            0
+          ],
+          "zero": null
+        },
+        {
+          "expected": "outside",
+          "x": [
+            -2,
+            1
+          ],
+          "zero": null
+        }
+      ]
+    },
+    {
+      "declared_sources": {
+        "calibration": {
+          "calibrated": true,
+          "group": "independent"
+        },
+        "primary": {
+          "calibrated": false,
+          "group": "primary"
+        }
+      },
+      "family": "outside_language",
+      "mode": "reconstruct",
+      "observations": [
+        {
+          "x": [
+            1,
+            2
+          ],
+          "y": "outside"
+        },
+        {
+          "x": [
+            -1,
+            0
+          ],
+          "y": "outside"
+        },
+        {
+          "x": [
+            0,
+            2
+          ],
+          "y": "outside"
+        },
+        {
+          "x": [
+            1,
+            1
+          ],
+          "y": "outside"
+        },
+        {
+          "x": [
+            -2,
+            3
+          ],
+          "y": "outside"
+        },
+        {
+          "x": [
+            -1,
+            3
+          ],
+          "y": "outside"
+        },
+        {
+          "x": [
+            -2,
+            0
+          ],
+          "y": "outside"
+        }
+      ],
+      "policy": "disagreement",
+      "profile": "calibrated",
+      "seed": 0,
+      "source_observations": [
+        {
+          "source": "calibration",
+          "x": [
+            1,
+            2
+          ],
+          "y": "outside"
+        },
+        {
+          "source": "calibration",
+          "x": [
+            -1,
+            0
+          ],
+          "y": "outside"
+        },
+        {
+          "source": "calibration",
+          "x": [
+            0,
+            2
+          ],
+          "y": "outside"
+        },
+        {
+          "source": "calibration",
+          "x": [
+            1,
+            1
+          ],
+          "y": "outside"
+        },
+        {
+          "source": "calibration",
+          "x": [
+            -2,
+            3
+          ],
+          "y": "outside"
+        },
+        {
+          "source": "calibration",
+          "x": [
+            -1,
+            3
+          ],
+          "y": "outside"
+        },
+        {
+          "source": "calibration",
+          "x": [
+            -2,
+            0
+          ],
+          "y": "outside"
+        }
+      ],
+      "targets": [
+        {
+          "expected": "outside",
+          "x": [
+            2,
+            3
+          ],
+          "zero": null
+        },
+        {
+          "expected": "outside",
+          "x": [
+            1,
+            0
+          ],
+          "zero": null
+        },
+        {
+          "expected": "outside",
+          "x": [
+            0,
+            1
+          ],
+          "zero": null
+        },
+        {
+          "expected": "outside",
+          "x": [
+            -1,
+            2
+          ],
+          "zero": null
+        },
+        {
+          "expected": "outside",
+          "x": [
+            0,
+            0
+          ],
+          "zero": null
+        },
+        {
+          "expected": "outside",
+          "x": [
+            -2,
+            1
+          ],
+          "zero": null
+        }
+      ]
+    },
+    {
+      "declared_sources": {
+        "copy": {
+          "calibrated": false,
+          "group": "primary"
+        },
+        "primary": {
+          "calibrated": false,
+          "group": "primary"
+        }
+      },
+      "family": "arithmetic",
+      "mode": "wide",
+      "observations": [
+        {
+          "x": [
+            1,
+            2
+          ],
+          "y": 4
+        },
+        {
+          "x": [
+            -1,
+            0
+          ],
+          "y": 0
+        },
+        {
+          "x": [
+            0,
+            2
+          ],
+          "y": 3
+        },
+        {
+          "x": [
+            -2,
+            3
+          ],
+          "y": 2
+        },
+        {
+          "x": [
+            -2,
+            3
+          ],
+          "y": 2
+        },
+        {
+          "x": [
+            -1,
+            3
+          ],
+          "y": 3
+        },
+        {
+          "x": [
+            -1,
+            3
+          ],
+          "y": 3
+        }
+      ],
+      "policy": "disagreement",
+      "profile": "duplicate",
+      "seed": 0,
+      "source_observations": [
+        {
+          "source": "copy",
+          "x": [
+            1,
+            2
+          ],
+          "y": 4
+        },
+        {
+          "source": "copy",
+          "x": [
+            -1,
+            0
+          ],
+          "y": 0
+        },
+        {
+          "source": "copy",
+          "x": [
+            0,
+            2
+          ],
+          "y": 3
+        },
+        {
+          "source": "primary",
+          "x": [
+            -2,
+            3
+          ],
+          "y": 2
+        },
+        {
+          "source": "copy",
+          "x": [
+            -2,
+            3
+          ],
+          "y": 2
+        },
+        {
+          "source": "primary",
+          "x": [
+            -1,
+            3
+          ],
+          "y": 3
+        },
+        {
+          "source": "copy",
+          "x": [
+            -1,
+            3
+          ],
+          "y": 3
+        }
+      ],
+      "targets": [
+        {
+          "expected": 5,
+          "x": [
+            2,
+            3
+          ],
+          "zero": null
+        },
+        {
+          "expected": 1,
+          "x": [
+            1,
+            0
+          ],
+          "zero": null
+        },
+        {
+          "expected": 1,
+          "x": [
+            0,
+            1
+          ],
+          "zero": null
+        },
+        {
+          "expected": 1,
+          "x": [
+            -1,
+            2
+          ],
+          "zero": null
+        },
+        {
+          "expected": 0,
+          "x": [
+            0,
+            0
+          ],
+          "zero": null
+        },
+        {
+          "expected": -1,
+          "x": [
+            -2,
+            1
+          ],
+          "zero": null
+        }
+      ]
+    },
+    {
+      "declared_sources": {
+        "copy": {
+          "calibrated": true,
+          "group": "primary"
+        },
+        "primary": {
+          "calibrated": true,
+          "group": "primary"
+        }
+      },
+      "family": "arithmetic",
+      "mode": "wide",
+      "observations": [
+        {
+          "x": [
+            1,
+            2
+          ],
+          "y": 4
+        },
+        {
+          "x": [
+            -1,
+            0
+          ],
+          "y": 0
+        },
+        {
+          "x": [
+            0,
+            2
+          ],
+          "y": 3
+        },
+        {
+          "x": [
+            1,
+            1
+          ],
+          "y": 3
+        },
+        {
+          "x": [
+            -2,
+            3
+          ],
+          "y": 2
+        },
+        {
+          "x": [
+            -1,
+            3
+          ],
+          "y": 3
+        },
+        {
+          "x": [
+            -2,
+            0
+          ],
+          "y": -1
+        }
+      ],
+      "policy": "disagreement",
+      "profile": "misdeclared",
+      "seed": 0,
+      "source_observations": [
+        {
+          "source": "copy",
+          "x": [
+            1,
+            2
+          ],
+          "y": 4
+        },
+        {
+          "source": "copy",
+          "x": [
+            -1,
+            0
+          ],
+          "y": 0
+        },
+        {
+          "source": "copy",
+          "x": [
+            0,
+            2
+          ],
+          "y": 3
+        },
+        {
+          "source": "primary",
+          "x": [
+            1,
+            1
+          ],
+          "y": 3
+        },
+        {
+          "source": "primary",
+          "x": [
+            -2,
+            3
+          ],
+          "y": 2
+        },
+        {
+          "source": "primary",
+          "x": [
+            -1,
+            3
+          ],
+          "y": 3
+        },
+        {
+          "source": "primary",
+          "x": [
+            -2,
+            0
+          ],
+          "y": -1
+        }
+      ],
+      "targets": [
+        {
+          "expected": 5,
+          "x": [
+            2,
+            3
+          ],
+          "zero": null
+        },
+        {
+          "expected": 1,
+          "x": [
+            1,
+            0
+          ],
+          "zero": null
+        },
+        {
+          "expected": 1,
+          "x": [
+            0,
+            1
+          ],
+          "zero": null
+        },
+        {
+          "expected": 1,
+          "x": [
+            -1,
+            2
+          ],
+          "zero": null
+        },
+        {
+          "expected": 0,
+          "x": [
+            0,
+            0
+          ],
+          "zero": null
+        },
+        {
+          "expected": -1,
+          "x": [
+            -2,
+            1
+          ],
+          "zero": null
+        }
+      ]
+    },
+    {
+      "declared_sources": {
+        "calibration": {
+          "calibrated": true,
+          "group": "independent"
+        },
+        "primary": {
+          "calibrated": false,
+          "group": "primary"
+        }
+      },
+      "family": "distinct",
+      "mode": "wide",
+      "observations": [
+        {
+          "x": [
+            0,
+            2,
+            2
+          ],
+          "y": 2
+        },
+        {
+          "x": [
+            2,
+            2,
+            2,
+            2
+          ],
+          "y": 1
+        },
+        {
+          "x": [
+            1,
+            0,
+            0
+          ],
+          "y": 2
+        },
+        {
+          "x": [
+            0,
+            1,
+            2
+          ],
+          "y": 3
+        },
+        {
+          "x": [
+            0,
+            2,
+            0
+          ],
+          "y": 2
+        },
+        {
+          "x": [
+            0,
+            0,
+            2
+          ],
+          "y": 2
+        },
+        {
+          "x": [
+            2,
+            0,
+            1
+          ],
+          "y": 3
+        }
+      ],
+      "policy": "disagreement",
+      "profile": "calibrated",
+      "seed": 0,
+      "source_observations": [
+        {
+          "source": "calibration",
+          "x": [
+            0,
+            2,
+            2
+          ],
+          "y": 2
+        },
+        {
+          "source": "calibration",
+          "x": [
+            2,
+            2,
+            2,
+            2
+          ],
+          "y": 1
+        },
+        {
+          "source": "calibration",
+          "x": [
+            1,
+            0,
+            0
+          ],
+          "y": 2
+        },
+        {
+          "source": "calibration",
+          "x": [
+            0,
+            1,
+            2
+          ],
+          "y": 3
+        },
+        {
+          "source": "calibration",
+          "x": [
+            0,
+            2,
+            0
+          ],
+          "y": 2
+        },
+        {
+          "source": "calibration",
+          "x": [
+            0,
+            0,
+            2
+          ],
+          "y": 2
+        },
+        {
+          "source": "calibration",
+          "x": [
+            2,
+            0,
+            1
+          ],
+          "y": 3
+        }
+      ],
+      "targets": [
+        {
+          "expected": 2,
+          "x": [
+            2,
+            0,
+            0
+          ],
+          "zero": 2
+        },
+        {
+          "expected": 2,
+          "x": [
+            1,
+            1,
+            0
+          ],
+          "zero": 2
+        },
+        {
+          "expected": 2,
+          "x": [
+            1,
+            0,
+            1
+          ],
+          "zero": 2
+        },
+        {
+          "expected": 1,
+          "x": [
+            1,
+            1
+          ],
+          "zero": 1
+        },
+        {
+          "expected": 2,
+          "x": [
+            2,
+            1,
+            2
+          ],
+          "zero": 2
+        },
+        {
+          "expected": 2,
+          "x": [
+            0,
+            1
+          ],
+          "zero": 2
+        }
+      ]
+    },
+    {
+      "declared_sources": {
+        "calibration": {
+          "calibrated": true,
+          "group": "independent"
+        },
+        "primary": {
+          "calibrated": false,
+          "group": "primary"
+        }
+      },
+      "family": "arithmetic",
+      "mode": "shallow",
+      "observations": [
+        {
+          "x": [
+            1,
+            0
+          ],
+          "y": 1
+        },
+        {
+          "x": [
+            1,
+            2
+          ],
+          "y": 3
+        },
+        {
+          "x": [
+            0,
+            2
+          ],
+          "y": 2
+        },
+        {
+          "x": [
+            2,
+            2
+          ],
+          "y": 4
+        },
+        {
+          "x": [
+            0,
+            0
+          ],
+          "y": 0
+        },
+        {
+          "x": [
+            -2,
+            1
+          ],
+          "y": -1
+        },
+        {
+          "x": [
+            -1,
+            0
+          ],
+          "y": -1
+        }
+      ],
+      "policy": "disagreement",
+      "profile": "calibrated",
+      "seed": 1,
+      "source_observations": [
+        {
+          "source": "calibration",
+          "x": [
+            1,
+            0
+          ],
+          "y": 1
+        },
+        {
+          "source": "calibration",
+          "x": [
+            1,
+            2
+          ],
+          "y": 3
+        },
+        {
+          "source": "calibration",
+          "x": [
+            0,
+            2
+          ],
+          "y": 2
+        },
+        {
+          "source": "calibration",
+          "x": [
+            2,
+            2
+          ],
+          "y": 4
+        },
+        {
+          "source": "calibration",
+          "x": [
+            0,
+            0
+          ],
+          "y": 0
+        },
+        {
+          "source": "calibration",
+          "x": [
+            -2,
+            1
+          ],
+          "y": -1
+        },
+        {
+          "source": "calibration",
+          "x": [
+            -1,
+            0
+          ],
+          "y": -1
+        }
+      ],
+      "targets": [
+        {
+          "expected": 3,
+          "x": [
+            2,
+            1
+          ],
+          "zero": 3
+        },
+        {
+          "expected": 2,
+          "x": [
+            1,
+            1
+          ],
+          "zero": 2
+        },
+        {
+          "expected": 2,
+          "x": [
+            -1,
+            3
+          ],
+          "zero": 2
+        },
+        {
+          "expected": 0,
+          "x": [
+            -1,
+            1
+          ],
+          "zero": 0
+        },
+        {
+          "expected": 1,
+          "x": [
+            -1,
+            2
+          ],
+          "zero": 1
+        },
+        {
+          "expected": -2,
+          "x": [
+            -2,
+            0
+          ],
+          "zero": -2
+        }
+      ]
+    },
+    {
+      "declared_sources": {
+        "calibration": {
+          "calibrated": true,
+          "group": "independent"
+        },
+        "primary": {
+          "calibrated": false,
+          "group": "primary"
+        }
+      },
+      "family": "arithmetic",
+      "mode": "wide",
+      "observations": [
+        {
+          "x": [
+            1,
+            0
+          ],
+          "y": 1
+        },
+        {
+          "x": [
+            1,
+            2
+          ],
+          "y": 3
+        },
+        {
+          "x": [
+            0,
+            2
+          ],
+          "y": 2
+        },
+        {
+          "x": [
+            -2,
+            1
+          ],
+          "y": 0
+        },
+        {
+          "x": [
+            2,
+            0
+          ],
+          "y": 2
+        },
+        {
+          "x": [
+            0,
+            2
+          ],
+          "y": 3
+        },
+        {
+          "x": [
+            0,
+            1
+          ],
+          "y": 2
+        }
+      ],
+      "policy": "random",
+      "profile": "calibrated",
+      "seed": 1,
+      "source_observations": [
+        {
+          "source": "calibration",
+          "x": [
+            1,
+            0
+          ],
+          "y": 1
+        },
+        {
+          "source": "calibration",
+          "x": [
+            1,
+            2
+          ],
+          "y": 3
+        },
+        {
+          "source": "calibration",
+          "x": [
+            0,
+            2
+          ],
+          "y": 2
+        },
+        {
+          "source": "primary",
+          "x": [
+            -2,
+            1
+          ],
+          "y": 0
+        },
+        {
+          "source": "calibration",
+          "x": [
+            2,
+            0
+          ],
+          "y": 2
+        },
+        {
+          "source": "primary",
+          "x": [
+            0,
+            2
+          ],
+          "y": 3
+        },
+        {
+          "source": "primary",
+          "x": [
+            0,
+            1
+          ],
+          "y": 2
+        }
+      ],
+      "targets": [
+        {
+          "expected": 3,
+          "x": [
+            2,
+            1
+          ],
+          "zero": 3
+        },
+        {
+          "expected": 2,
+          "x": [
+            1,
+            1
+          ],
+          "zero": null
+        },
+        {
+          "expected": 2,
+          "x": [
+            -1,
+            3
+          ],
+          "zero": null
+        },
+        {
+          "expected": 0,
+          "x": [
+            -1,
+            1
+          ],
+          "zero": null
+        },
+        {
+          "expected": 1,
+          "x": [
+            -1,
+            2
+          ],
+          "zero": null
+        },
+        {
+          "expected": -2,
+          "x": [
+            -2,
+            0
+          ],
+          "zero": null
+        }
+      ]
+    },
+    {
+      "declared_sources": {
+        "calibration": {
+          "calibrated": true,
+          "group": "independent"
+        },
+        "primary": {
+          "calibrated": false,
+          "group": "primary"
+        }
+      },
+      "family": "arithmetic",
+      "mode": "wide",
+      "observations": [
+        {
+          "x": [
+            1,
+            0
+          ],
+          "y": 1
+        },
+        {
+          "x": [
+            1,
+            2
+          ],
+          "y": 3
+        },
+        {
+          "x": [
+            0,
+            2
+          ],
+          "y": 2
+        },
+        {
+          "x": [
+            -2,
+            3
+          ],
+          "y": 1
+        },
+        {
+          "x": [
+            -2,
+            1
+          ],
+          "y": -1
+        },
+        {
+          "x": [
+            0,
+            0
+          ],
+          "y": 0
+        },
+        {
+          "x": [
+            2,
+            2
+          ],
+          "y": 4
+        }
+      ],
+      "policy": "disagreement",
+      "profile": "calibrated",
+      "seed": 1,
+      "source_observations": [
+        {
+          "source": "calibration",
+          "x": [
+            1,
+            0
+          ],
+          "y": 1
+        },
+        {
+          "source": "calibration",
+          "x": [
+            1,
+            2
+          ],
+          "y": 3
+        },
+        {
+          "source": "calibration",
+          "x": [
+            0,
+            2
+          ],
+          "y": 2
+        },
+        {
+          "source": "calibration",
+          "x": [
+            -2,
+            3
+          ],
+          "y": 1
+        },
+        {
+          "source": "calibration",
+          "x": [
+            -2,
+            1
+          ],
+          "y": -1
+        },
+        {
+          "source": "calibration",
+          "x": [
+            0,
+            0
+          ],
+          "y": 0
+        },
+        {
+          "source": "calibration",
+          "x": [
+            2,
+            2
+          ],
+          "y": 4
+        }
+      ],
+      "targets": [
+        {
+          "expected": 3,
+          "x": [
+            2,
+            1
+          ],
+          "zero": 3
+        },
+        {
+          "expected": 2,
+          "x": [
+            1,
+            1
+          ],
+          "zero": 2
+        },
+        {
+          "expected": 2,
+          "x": [
+            -1,
+            3
+          ],
+          "zero": 2
+        },
+        {
+          "expected": 0,
+          "x": [
+            -1,
+            1
+          ],
+          "zero": 0
+        },
+        {
+          "expected": 1,
+          "x": [
+            -1,
+            2
+          ],
+          "zero": 1
+        },
+        {
+          "expected": -2,
+          "x": [
+            -2,
+            0
+          ],
+          "zero": -2
+        }
+      ]
+    },
+    {
+      "declared_sources": {
+        "calibration": {
+          "calibrated": true,
+          "group": "independent"
+        },
+        "primary": {
+          "calibrated": false,
+          "group": "primary"
+        }
+      },
+      "family": "arithmetic",
+      "mode": "reconstruct",
+      "observations": [
+        {
+          "x": [
+            1,
+            0
+          ],
+          "y": 1
+        },
+        {
+          "x": [
+            1,
+            2
+          ],
+          "y": 3
+        },
+        {
+          "x": [
+            0,
+            2
+          ],
+          "y": 2
+        },
+        {
+          "x": [
+            2,
+            2
+          ],
+          "y": 4
+        },
+        {
+          "x": [
+            0,
+            0
+          ],
+          "y": 0
+        },
+        {
+          "x": [
+            -2,
+            1
+          ],
+          "y": -1
+        },
+        {
+          "x": [
+            -1,
+            0
+          ],
+          "y": -1
+        }
+      ],
+      "policy": "disagreement",
+      "profile": "calibrated",
+      "seed": 1,
+      "source_observations": [
+        {
+          "source": "calibration",
+          "x": [
+            1,
+            0
+          ],
+          "y": 1
+        },
+        {
+          "source": "calibration",
+          "x": [
+            1,
+            2
+          ],
+          "y": 3
+        },
+        {
+          "source": "calibration",
+          "x": [
+            0,
+            2
+          ],
+          "y": 2
+        },
+        {
+          "source": "calibration",
+          "x": [
+            2,
+            2
+          ],
+          "y": 4
+        },
+        {
+          "source": "calibration",
+          "x": [
+            0,
+            0
+          ],
+          "y": 0
+        },
+        {
+          "source": "calibration",
+          "x": [
+            -2,
+            1
+          ],
+          "y": -1
+        },
+        {
+          "source": "calibration",
+          "x": [
+            -1,
+            0
+          ],
+          "y": -1
+        }
+      ],
+      "targets": [
+        {
+          "expected": 3,
+          "x": [
+            2,
+            1
+          ],
+          "zero": 3
+        },
+        {
+          "expected": 2,
+          "x": [
+            1,
+            1
+          ],
+          "zero": 2
+        },
+        {
+          "expected": 2,
+          "x": [
+            -1,
+            3
+          ],
+          "zero": 2
+        },
+        {
+          "expected": 0,
+          "x": [
+            -1,
+            1
+          ],
+          "zero": 0
+        },
+        {
+          "expected": 1,
+          "x": [
+            -1,
+            2
+          ],
+          "zero": 1
+        },
+        {
+          "expected": -2,
+          "x": [
+            -2,
+            0
+          ],
+          "zero": -2
+        }
+      ]
+    },
+    {
+      "declared_sources": {
+        "calibration": {
+          "calibrated": true,
+          "group": "independent"
+        },
+        "primary": {
+          "calibrated": false,
+          "group": "primary"
+        }
+      },
+      "family": "distinct",
+      "mode": "shallow",
+      "observations": [
+        {
+          "x": [
+            1,
+            0,
+            0
+          ],
+          "y": 2
+        },
+        {
+          "x": [
+            2,
+            1,
+            0
+          ],
+          "y": 3
+        },
+        {
+          "x": [
+            0,
+            1,
+            1
+          ],
+          "y": 2
+        },
+        {
+          "x": [
+            1,
+            2,
+            2
+          ],
+          "y": 2
+        },
+        {
+          "x": [
+            2,
+            2,
+            2
+          ],
+          "y": 1
+        },
+        {
+          "x": [
+            2,
+            0,
+            1
+          ],
+          "y": 3
+        },
+        {
+          "x": [
+            0,
+            1,
+            2
+          ],
+          "y": 3
+        }
+      ],
+      "policy": "disagreement",
+      "profile": "calibrated",
+      "seed": 1,
+      "source_observations": [
+        {
+          "source": "calibration",
+          "x": [
+            1,
+            0,
+            0
+          ],
+          "y": 2
+        },
+        {
+          "source": "calibration",
+          "x": [
+            2,
+            1,
+            0
+          ],
+          "y": 3
+        },
+        {
+          "source": "calibration",
+          "x": [
+            0,
+            1,
+            1
+          ],
+          "y": 2
+        },
+        {
+          "source": "calibration",
+          "x": [
+            1,
+            2,
+            2
+          ],
+          "y": 2
+        },
+        {
+          "source": "calibration",
+          "x": [
+            2,
+            2,
+            2
+          ],
+          "y": 1
+        },
+        {
+          "source": "calibration",
+          "x": [
+            2,
+            0,
+            1
+          ],
+          "y": 3
+        },
+        {
+          "source": "calibration",
+          "x": [
+            0,
+            1,
+            2
+          ],
+          "y": 3
+        }
+      ],
+      "targets": [
+        {
+          "expected": 2,
+          "x": [
+            0,
+            0,
+            2
+          ],
+          "zero": null
+        },
+        {
+          "expected": 1,
+          "x": [
+            0,
+            0,
+            0
+          ],
+          "zero": null
+        },
+        {
+          "expected": 2,
+          "x": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "zero": null
+        },
+        {
+          "expected": 3,
+          "x": [
+            1,
+            0,
+            2
+          ],
+          "zero": null
+        },
+        {
+          "expected": 2,
+          "x": [
+            2,
+            2,
+            1
+          ],
+          "zero": null
+        },
+        {
+          "expected": 2,
+          "x": [
+            2,
+            1,
+            2
+          ],
+          "zero": null
+        }
+      ]
+    },
+    {
+      "declared_sources": {
+        "calibration": {
+          "calibrated": true,
+          "group": "independent"
+        },
+        "primary": {
+          "calibrated": false,
+          "group": "primary"
+        }
+      },
+      "family": "distinct",
+      "mode": "wide",
+      "observations": [
+        {
+          "x": [
+            1,
+            0,
+            0
+          ],
+          "y": 2
+        },
+        {
+          "x": [
+            2,
+            1,
+            0
+          ],
+          "y": 3
+        },
+        {
+          "x": [
+            0,
+            1,
+            1
+          ],
+          "y": 2
+        },
+        {
+          "x": [
+            1,
+            0,
+            1
+          ],
+          "y": 3
+        },
+        {
+          "x": [
+            1,
+            1,
+            1
+          ],
+          "y": 1
+        },
+        {
+          "x": [
+            2,
+            2,
+            2
+          ],
+          "y": 2
+        },
+        {
+          "x": [
+            0,
+            1,
+            0
+          ],
+          "y": 3
+        }
+      ],
+      "policy": "random",
+      "profile": "calibrated",
+      "seed": 1,
+      "source_observations": [
+        {
+          "source": "calibration",
+          "x": [
+            1,
+            0,
+            0
+          ],
+          "y": 2
+        },
+        {
+          "source": "calibration",
+          "x": [
+            2,
+            1,
+            0
+          ],
+          "y": 3
+        },
+        {
+          "source": "calibration",
+          "x": [
+            0,
+            1,
+            1
+          ],
+          "y": 2
+        },
+        {
+          "source": "primary",
+          "x": [
+            1,
+            0,
+            1
+          ],
+          "y": 3
+        },
+        {
+          "source": "calibration",
+          "x": [
+            1,
+            1,
+            1
+          ],
+          "y": 1
+        },
+        {
+          "source": "primary",
+          "x": [
+            2,
+            2,
+            2
+          ],
+          "y": 2
+        },
+        {
+          "source": "primary",
+          "x": [
+            0,
+            1,
+            0
+          ],
+          "y": 3
+        }
+      ],
+      "targets": [
+        {
+          "expected": 2,
+          "x": [
+            0,
+            0,
+            2
+          ],
+          "zero": 2
+        },
+        {
+          "expected": 1,
+          "x": [
+            0,
+            0,
+            0
+          ],
+          "zero": 1
+        },
+        {
+          "expected": 2,
+          "x": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "zero": 2
+        },
+        {
+          "expected": 3,
+          "x": [
+            1,
+            0,
+            2
+          ],
+          "zero": 3
+        },
+        {
+          "expected": 2,
+          "x": [
+            2,
+            2,
+            1
+          ],
+          "zero": 2
+        },
+        {
+          "expected": 2,
+          "x": [
+            2,
+            1,
+            2
+          ],
+          "zero": 2
+        }
+      ]
+    },
+    {
+      "declared_sources": {
+        "calibration": {
+          "calibrated": true,
+          "group": "independent"
+        },
+        "primary": {
+          "calibrated": false,
+          "group": "primary"
+        }
+      },
+      "family": "distinct",
+      "mode": "wide",
+      "observations": [
+        {
+          "x": [
+            1,
+            0,
+            0
+          ],
+          "y": 2
+        },
+        {
+          "x": [
+            2,
+            1,
+            0
+          ],
+          "y": 3
+        },
+        {
+          "x": [
+            0,
+            1,
+            1
+          ],
+          "y": 2
+        },
+        {
+          "x": [
+            1,
+            2,
+            2
+          ],
+          "y": 2
+        },
+        {
+          "x": [
+            2,
+            2,
+            2
+          ],
+          "y": 1
+        },
+        {
+          "x": [
+            2,
+            0,
+            1
+          ],
+          "y": 3
+        },
+        {
+          "x": [
+            0,
+            1,
+            2
+          ],
+          "y": 3
+        }
+      ],
+      "policy": "disagreement",
+      "profile": "calibrated",
+      "seed": 1,
+      "source_observations": [
+        {
+          "source": "calibration",
+          "x": [
+            1,
+            0,
+            0
+          ],
+          "y": 2
+        },
+        {
+          "source": "calibration",
+          "x": [
+            2,
+            1,
+            0
+          ],
+          "y": 3
+        },
+        {
+          "source": "calibration",
+          "x": [
+            0,
+            1,
+            1
+          ],
+          "y": 2
+        },
+        {
+          "source": "calibration",
+          "x": [
+            1,
+            2,
+            2
+          ],
+          "y": 2
+        },
+        {
+          "source": "calibration",
+          "x": [
+            2,
+            2,
+            2
+          ],
+          "y": 1
+        },
+        {
+          "source": "calibration",
+          "x": [
+            2,
+            0,
+            1
+          ],
+          "y": 3
+        },
+        {
+          "source": "calibration",
+          "x": [
+            0,
+            1,
+            2
+          ],
+          "y": 3
+        }
+      ],
+      "targets": [
+        {
+          "expected": 2,
+          "x": [
+            0,
+            0,
+            2
+          ],
+          "zero": 2
+        },
+        {
+          "expected": 1,
+          "x": [
+            0,
+            0,
+            0
+          ],
+          "zero": 1
+        },
+        {
+          "expected": 2,
+          "x": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "zero": 2
+        },
+        {
+          "expected": 3,
+          "x": [
+            1,
+            0,
+            2
+          ],
+          "zero": 3
+        },
+        {
+          "expected": 2,
+          "x": [
+            2,
+            2,
+            1
+          ],
+          "zero": 2
+        },
+        {
+          "expected": 2,
+          "x": [
+            2,
+            1,
+            2
+          ],
+          "zero": 2
+        }
+      ]
+    },
+    {
+      "declared_sources": {
+        "calibration": {
+          "calibrated": true,
+          "group": "independent"
+        },
+        "primary": {
+          "calibrated": false,
+          "group": "primary"
+        }
+      },
+      "family": "distinct",
+      "mode": "reconstruct",
+      "observations": [
+        {
+          "x": [
+            1,
+            0,
+            0
+          ],
+          "y": 2
+        },
+        {
+          "x": [
+            2,
+            1,
+            0
+          ],
+          "y": 3
+        },
+        {
+          "x": [
+            0,
+            1,
+            1
+          ],
+          "y": 2
+        },
+        {
+          "x": [
+            1,
+            2,
+            2
+          ],
+          "y": 2
+        },
+        {
+          "x": [
+            2,
+            2,
+            2
+          ],
+          "y": 1
+        },
+        {
+          "x": [
+            2,
+            0,
+            1
+          ],
+          "y": 3
+        },
+        {
+          "x": [
+            0,
+            1,
+            2
+          ],
+          "y": 3
+        }
+      ],
+      "policy": "disagreement",
+      "profile": "calibrated",
+      "seed": 1,
+      "source_observations": [
+        {
+          "source": "calibration",
+          "x": [
+            1,
+            0,
+            0
+          ],
+          "y": 2
+        },
+        {
+          "source": "calibration",
+          "x": [
+            2,
+            1,
+            0
+          ],
+          "y": 3
+        },
+        {
+          "source": "calibration",
+          "x": [
+            0,
+            1,
+            1
+          ],
+          "y": 2
+        },
+        {
+          "source": "calibration",
+          "x": [
+            1,
+            2,
+            2
+          ],
+          "y": 2
+        },
+        {
+          "source": "calibration",
+          "x": [
+            2,
+            2,
+            2
+          ],
+          "y": 1
+        },
+        {
+          "source": "calibration",
+          "x": [
+            2,
+            0,
+            1
+          ],
+          "y": 3
+        },
+        {
+          "source": "calibration",
+          "x": [
+            0,
+            1,
+            2
+          ],
+          "y": 3
+        }
+      ],
+      "targets": [
+        {
+          "expected": 2,
+          "x": [
+            0,
+            0,
+            2
+          ],
+          "zero": 2
+        },
+        {
+          "expected": 1,
+          "x": [
+            0,
+            0,
+            0
+          ],
+          "zero": 1
+        },
+        {
+          "expected": 2,
+          "x": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "zero": 2
+        },
+        {
+          "expected": 3,
+          "x": [
+            1,
+            0,
+            2
+          ],
+          "zero": 3
+        },
+        {
+          "expected": 2,
+          "x": [
+            2,
+            2,
+            1
+          ],
+          "zero": 2
+        },
+        {
+          "expected": 2,
+          "x": [
+            2,
+            1,
+            2
+          ],
+          "zero": 2
+        }
+      ]
+    },
+    {
+      "declared_sources": {
+        "calibration": {
+          "calibrated": true,
+          "group": "independent"
+        },
+        "primary": {
+          "calibrated": false,
+          "group": "primary"
+        }
+      },
+      "family": "remapped_order",
+      "mode": "shallow",
+      "observations": [
+        {
+          "x": [
+            0,
+            1
+          ],
+          "y": 0
+        },
+        {
+          "x": [
+            2,
+            1
+          ],
+          "y": 1
+        },
+        {
+          "x": [
+            2,
+            0
+          ],
+          "y": 1
+        },
+        {
+          "x": [
+            1,
+            -2
+          ],
+          "y": 1
+        },
+        {
+          "x": [
+            2,
+            2
+          ],
+          "y": 0
+        },
+        {
+          "x": [
+            0,
+            0
+          ],
+          "y": 0
+        },
+        {
+          "x": [
+            0,
+            -1
+          ],
+          "y": 1
+        }
+      ],
+      "policy": "disagreement",
+      "profile": "calibrated",
+      "seed": 1,
+      "source_observations": [
+        {
+          "source": "calibration",
+          "x": [
+            0,
+            1
+          ],
+          "y": 0
+        },
+        {
+          "source": "calibration",
+          "x": [
+            2,
+            1
+          ],
+          "y": 1
+        },
+        {
+          "source": "calibration",
+          "x": [
+            2,
+            0
+          ],
+          "y": 1
+        },
+        {
+          "source": "calibration",
+          "x": [
+            1,
+            -2
+          ],
+          "y": 1
+        },
+        {
+          "source": "calibration",
+          "x": [
+            2,
+            2
+          ],
+          "y": 0
+        },
+        {
+          "source": "calibration",
+          "x": [
+            0,
+            0
+          ],
+          "y": 0
+        },
+        {
+          "source": "calibration",
+          "x": [
+            0,
+            -1
+          ],
+          "y": 1
+        }
+      ],
+      "targets": [
+        {
+          "expected": 0,
+          "x": [
+            1,
+            2
+          ],
+          "zero": 0
+        },
+        {
+          "expected": 0,
+          "x": [
+            1,
+            1
+          ],
+          "zero": 0
+        },
+        {
+          "expected": 1,
+          "x": [
+            3,
+            -1
+          ],
+          "zero": 1
+        },
+        {
+          "expected": 1,
+          "x": [
+            1,
+            -1
+          ],
+          "zero": 1
+        },
+        {
+          "expected": 1,
+          "x": [
+            2,
+            -1
+          ],
+          "zero": 1
+        },
+        {
+          "expected": 1,
+          "x": [
+            0,
+            -2
+          ],
+          "zero": 1
+        }
+      ]
+    },
+    {
+      "declared_sources": {
+        "calibration": {
+          "calibrated": true,
+          "group": "independent"
+        },
+        "primary": {
+          "calibrated": false,
+          "group": "primary"
+        }
+      },
+      "family": "remapped_order",
+      "mode": "wide",
+      "observations": [
+        {
+          "x": [
+            0,
+            1
+          ],
+          "y": 0
+        },
+        {
+          "x": [
+            2,
+            1
+          ],
+          "y": 1
+        },
+        {
+          "x": [
+            2,
+            0
+          ],
+          "y": 1
+        },
+        {
+          "x": [
+            1,
+            -2
+          ],
+          "y": 2
+        },
+        {
+          "x": [
+            0,
+            2
+          ],
+          "y": 0
+        },
+        {
+          "x": [
+            2,
+            0
+          ],
+          "y": 2
+        },
+        {
+          "x": [
+            1,
+            0
+          ],
+          "y": 2
+        }
+      ],
+      "policy": "random",
+      "profile": "calibrated",
+      "seed": 1,
+      "source_observations": [
+        {
+          "source": "calibration",
+          "x": [
+            0,
+            1
+          ],
+          "y": 0
+        },
+        {
+          "source": "calibration",
+          "x": [
+            2,
+            1
+          ],
+          "y": 1
+        },
+        {
+          "source": "calibration",
+          "x": [
+            2,
+            0
+          ],
+          "y": 1
+        },
+        {
+          "source": "primary",
+          "x": [
+            1,
+            -2
+          ],
+          "y": 2
+        },
+        {
+          "source": "calibration",
+          "x": [
+            0,
+            2
+          ],
+          "y": 0
+        },
+        {
+          "source": "primary",
+          "x": [
+            2,
+            0
+          ],
+          "y": 2
+        },
+        {
+          "source": "primary",
+          "x": [
+            1,
+            0
+          ],
+          "y": 2
+        }
+      ],
+      "targets": [
+        {
+          "expected": 0,
+          "x": [
+            1,
+            2
+          ],
+          "zero": null
+        },
+        {
+          "expected": 0,
+          "x": [
+            1,
+            1
+          ],
+          "zero": null
+        },
+        {
+          "expected": 1,
+          "x": [
+            3,
+            -1
+          ],
+          "zero": null
+        },
+        {
+          "expected": 1,
+          "x": [
+            1,
+            -1
+          ],
+          "zero": null
+        },
+        {
+          "expected": 1,
+          "x": [
+            2,
+            -1
+          ],
+          "zero": 1
+        },
+        {
+          "expected": 1,
+          "x": [
+            0,
+            -2
+          ],
+          "zero": null
+        }
+      ]
+    },
+    {
+      "declared_sources": {
+        "calibration": {
+          "calibrated": true,
+          "group": "independent"
+        },
+        "primary": {
+          "calibrated": false,
+          "group": "primary"
+        }
+      },
+      "family": "remapped_order",
+      "mode": "wide",
+      "observations": [
+        {
+          "x": [
+            0,
+            1
+          ],
+          "y": 0
+        },
+        {
+          "x": [
+            2,
+            1
+          ],
+          "y": 1
+        },
+        {
+          "x": [
+            2,
+            0
+          ],
+          "y": 1
+        },
+        {
+          "x": [
+            1,
+            -2
+          ],
+          "y": 1
+        },
+        {
+          "x": [
+            2,
+            2
+          ],
+          "y": 0
+        },
+        {
+          "x": [
+            0,
+            0
+          ],
+          "y": 0
+        },
+        {
+          "x": [
+            0,
+            -1
+          ],
+          "y": 1
+        }
+      ],
+      "policy": "disagreement",
+      "profile": "calibrated",
+      "seed": 1,
+      "source_observations": [
+        {
+          "source": "calibration",
+          "x": [
+            0,
+            1
+          ],
+          "y": 0
+        },
+        {
+          "source": "calibration",
+          "x": [
+            2,
+            1
+          ],
+          "y": 1
+        },
+        {
+          "source": "calibration",
+          "x": [
+            2,
+            0
+          ],
+          "y": 1
+        },
+        {
+          "source": "calibration",
+          "x": [
+            1,
+            -2
+          ],
+          "y": 1
+        },
+        {
+          "source": "calibration",
+          "x": [
+            2,
+            2
+          ],
+          "y": 0
+        },
+        {
+          "source": "calibration",
+          "x": [
+            0,
+            0
+          ],
+          "y": 0
+        },
+        {
+          "source": "calibration",
+          "x": [
+            0,
+            -1
+          ],
+          "y": 1
+        }
+      ],
+      "targets": [
+        {
+          "expected": 0,
+          "x": [
+            1,
+            2
+          ],
+          "zero": 0
+        },
+        {
+          "expected": 0,
+          "x": [
+            1,
+            1
+          ],
+          "zero": 0
+        },
+        {
+          "expected": 1,
+          "x": [
+            3,
+            -1
+          ],
+          "zero": 1
+        },
+        {
+          "expected": 1,
+          "x": [
+            1,
+            -1
+          ],
+          "zero": 1
+        },
+        {
+          "expected": 1,
+          "x": [
+            2,
+            -1
+          ],
+          "zero": 1
+        },
+        {
+          "expected": 1,
+          "x": [
+            0,
+            -2
+          ],
+          "zero": 1
+        }
+      ]
+    },
+    {
+      "declared_sources": {
+        "calibration": {
+          "calibrated": true,
+          "group": "independent"
+        },
+        "primary": {
+          "calibrated": false,
+          "group": "primary"
+        }
+      },
+      "family": "remapped_order",
+      "mode": "reconstruct",
+      "observations": [
+        {
+          "x": [
+            0,
+            1
+          ],
+          "y": 0
+        },
+        {
+          "x": [
+            2,
+            1
+          ],
+          "y": 1
+        },
+        {
+          "x": [
+            2,
+            0
+          ],
+          "y": 1
+        },
+        {
+          "x": [
+            1,
+            -2
+          ],
+          "y": 1
+        },
+        {
+          "x": [
+            2,
+            2
+          ],
+          "y": 0
+        },
+        {
+          "x": [
+            0,
+            0
+          ],
+          "y": 0
+        },
+        {
+          "x": [
+            0,
+            -1
+          ],
+          "y": 1
+        }
+      ],
+      "policy": "disagreement",
+      "profile": "calibrated",
+      "seed": 1,
+      "source_observations": [
+        {
+          "source": "calibration",
+          "x": [
+            0,
+            1
+          ],
+          "y": 0
+        },
+        {
+          "source": "calibration",
+          "x": [
+            2,
+            1
+          ],
+          "y": 1
+        },
+        {
+          "source": "calibration",
+          "x": [
+            2,
+            0
+          ],
+          "y": 1
+        },
+        {
+          "source": "calibration",
+          "x": [
+            1,
+            -2
+          ],
+          "y": 1
+        },
+        {
+          "source": "calibration",
+          "x": [
+            2,
+            2
+          ],
+          "y": 0
+        },
+        {
+          "source": "calibration",
+          "x": [
+            0,
+            0
+          ],
+          "y": 0
+        },
+        {
+          "source": "calibration",
+          "x": [
+            0,
+            -1
+          ],
+          "y": 1
+        }
+      ],
+      "targets": [
+        {
+          "expected": 0,
+          "x": [
+            1,
+            2
+          ],
+          "zero": 0
+        },
+        {
+          "expected": 0,
+          "x": [
+            1,
+            1
+          ],
+          "zero": 0
+        },
+        {
+          "expected": 1,
+          "x": [
+            3,
+            -1
+          ],
+          "zero": 1
+        },
+        {
+          "expected": 1,
+          "x": [
+            1,
+            -1
+          ],
+          "zero": 1
+        },
+        {
+          "expected": 1,
+          "x": [
+            2,
+            -1
+          ],
+          "zero": 1
+        },
+        {
+          "expected": 1,
+          "x": [
+            0,
+            -2
+          ],
+          "zero": 1
+        }
+      ]
+    },
+    {
+      "declared_sources": {
+        "calibration": {
+          "calibrated": true,
+          "group": "independent"
+        },
+        "primary": {
+          "calibrated": false,
+          "group": "primary"
+        }
+      },
+      "family": "outside_language",
+      "mode": "shallow",
+      "observations": [
+        {
+          "x": [
+            1,
+            0
+          ],
+          "y": "outside"
+        },
+        {
+          "x": [
+            1,
+            2
+          ],
+          "y": "outside"
+        },
+        {
+          "x": [
+            0,
+            2
+          ],
+          "y": "outside"
+        },
+        {
+          "x": [
+            0,
+            0
+          ],
+          "y": "outside"
+        },
+        {
+          "x": [
+            -2,
+            1
+          ],
+          "y": "outside"
+        },
+        {
+          "x": [
+            2,
+            2
+          ],
+          "y": "outside"
+        },
+        {
+          "x": [
+            -1,
+            0
+          ],
+          "y": "outside"
+        }
+      ],
+      "policy": "disagreement",
+      "profile": "calibrated",
+      "seed": 1,
+      "source_observations": [
+        {
+          "source": "calibration",
+          "x": [
+            1,
+            0
+          ],
+          "y": "outside"
+        },
+        {
+          "source": "calibration",
+          "x": [
+            1,
+            2
+          ],
+          "y": "outside"
+        },
+        {
+          "source": "calibration",
+          "x": [
+            0,
+            2
+          ],
+          "y": "outside"
+        },
+        {
+          "source": "calibration",
+          "x": [
+            0,
+            0
+          ],
+          "y": "outside"
+        },
+        {
+          "source": "calibration",
+          "x": [
+            -2,
+            1
+          ],
+          "y": "outside"
+        },
+        {
+          "source": "calibration",
+          "x": [
+            2,
+            2
+          ],
+          "y": "outside"
+        },
+        {
+          "source": "calibration",
+          "x": [
+            -1,
+            0
+          ],
+          "y": "outside"
+        }
+      ],
+      "targets": [
+        {
+          "expected": "outside",
+          "x": [
+            2,
+            1
+          ],
+          "zero": null
+        },
+        {
+          "expected": "outside",
+          "x": [
+            1,
+            1
+          ],
+          "zero": null
+        },
+        {
+          "expected": "outside",
+          "x": [
+            -1,
+            3
+          ],
+          "zero": null
+        },
+        {
+          "expected": "outside",
+          "x": [
+            -1,
+            1
+          ],
+          "zero": null
+        },
+        {
+          "expected": "outside",
+          "x": [
+            -1,
+            2
+          ],
+          "zero": null
+        },
+        {
+          "expected": "outside",
+          "x": [
+            -2,
+            0
+          ],
+          "zero": null
+        }
+      ]
+    },
+    {
+      "declared_sources": {
+        "calibration": {
+          "calibrated": true,
+          "group": "independent"
+        },
+        "primary": {
+          "calibrated": false,
+          "group": "primary"
+        }
+      },
+      "family": "outside_language",
+      "mode": "wide",
+      "observations": [
+        {
+          "x": [
+            1,
+            0
+          ],
+          "y": "outside"
+        },
+        {
+          "x": [
+            1,
+            2
+          ],
+          "y": "outside"
+        },
+        {
+          "x": [
+            0,
+            2
+          ],
+          "y": "outside"
+        },
+        {
+          "x": [
+            -2,
+            1
+          ],
+          "y": "outside"
+        },
+        {
+          "x": [
+            2,
+            0
+          ],
+          "y": "outside"
+        },
+        {
+          "x": [
+            0,
+            2
+          ],
+          "y": "outside"
+        },
+        {
+          "x": [
+            0,
+            1
+          ],
+          "y": "outside"
+        }
+      ],
+      "policy": "random",
+      "profile": "calibrated",
+      "seed": 1,
+      "source_observations": [
+        {
+          "source": "calibration",
+          "x": [
+            1,
+            0
+          ],
+          "y": "outside"
+        },
+        {
+          "source": "calibration",
+          "x": [
+            1,
+            2
+          ],
+          "y": "outside"
+        },
+        {
+          "source": "calibration",
+          "x": [
+            0,
+            2
+          ],
+          "y": "outside"
+        },
+        {
+          "source": "primary",
+          "x": [
+            -2,
+            1
+          ],
+          "y": "outside"
+        },
+        {
+          "source": "calibration",
+          "x": [
+            2,
+            0
+          ],
+          "y": "outside"
+        },
+        {
+          "source": "primary",
+          "x": [
+            0,
+            2
+          ],
+          "y": "outside"
+        },
+        {
+          "source": "primary",
+          "x": [
+            0,
+            1
+          ],
+          "y": "outside"
+        }
+      ],
+      "targets": [
+        {
+          "expected": "outside",
+          "x": [
+            2,
+            1
+          ],
+          "zero": null
+        },
+        {
+          "expected": "outside",
+          "x": [
+            1,
+            1
+          ],
+          "zero": null
+        },
+        {
+          "expected": "outside",
+          "x": [
+            -1,
+            3
+          ],
+          "zero": null
+        },
+        {
+          "expected": "outside",
+          "x": [
+            -1,
+            1
+          ],
+          "zero": null
+        },
+        {
+          "expected": "outside",
+          "x": [
+            -1,
+            2
+          ],
+          "zero": null
+        },
+        {
+          "expected": "outside",
+          "x": [
+            -2,
+            0
+          ],
+          "zero": null
+        }
+      ]
+    },
+    {
+      "declared_sources": {
+        "calibration": {
+          "calibrated": true,
+          "group": "independent"
+        },
+        "primary": {
+          "calibrated": false,
+          "group": "primary"
+        }
+      },
+      "family": "outside_language",
+      "mode": "wide",
+      "observations": [
+        {
+          "x": [
+            1,
+            0
+          ],
+          "y": "outside"
+        },
+        {
+          "x": [
+            1,
+            2
+          ],
+          "y": "outside"
+        },
+        {
+          "x": [
+            0,
+            2
+          ],
+          "y": "outside"
+        },
+        {
+          "x": [
+            0,
+            0
+          ],
+          "y": "outside"
+        },
+        {
+          "x": [
+            -2,
+            1
+          ],
+          "y": "outside"
+        },
+        {
+          "x": [
+            2,
+            2
+          ],
+          "y": "outside"
+        },
+        {
+          "x": [
+            -1,
+            0
+          ],
+          "y": "outside"
+        }
+      ],
+      "policy": "disagreement",
+      "profile": "calibrated",
+      "seed": 1,
+      "source_observations": [
+        {
+          "source": "calibration",
+          "x": [
+            1,
+            0
+          ],
+          "y": "outside"
+        },
+        {
+          "source": "calibration",
+          "x": [
+            1,
+            2
+          ],
+          "y": "outside"
+        },
+        {
+          "source": "calibration",
+          "x": [
+            0,
+            2
+          ],
+          "y": "outside"
+        },
+        {
+          "source": "calibration",
+          "x": [
+            0,
+            0
+          ],
+          "y": "outside"
+        },
+        {
+          "source": "calibration",
+          "x": [
+            -2,
+            1
+          ],
+          "y": "outside"
+        },
+        {
+          "source": "calibration",
+          "x": [
+            2,
+            2
+          ],
+          "y": "outside"
+        },
+        {
+          "source": "calibration",
+          "x": [
+            -1,
+            0
+          ],
+          "y": "outside"
+        }
+      ],
+      "targets": [
+        {
+          "expected": "outside",
+          "x": [
+            2,
+            1
+          ],
+          "zero": null
+        },
+        {
+          "expected": "outside",
+          "x": [
+            1,
+            1
+          ],
+          "zero": null
+        },
+        {
+          "expected": "outside",
+          "x": [
+            -1,
+            3
+          ],
+          "zero": null
+        },
+        {
+          "expected": "outside",
+          "x": [
+            -1,
+            1
+          ],
+          "zero": null
+        },
+        {
+          "expected": "outside",
+          "x": [
+            -1,
+            2
+          ],
+          "zero": null
+        },
+        {
+          "expected": "outside",
+          "x": [
+            -2,
+            0
+          ],
+          "zero": null
+        }
+      ]
+    },
+    {
+      "declared_sources": {
+        "calibration": {
+          "calibrated": true,
+          "group": "independent"
+        },
+        "primary": {
+          "calibrated": false,
+          "group": "primary"
+        }
+      },
+      "family": "outside_language",
+      "mode": "reconstruct",
+      "observations": [
+        {
+          "x": [
+            1,
+            0
+          ],
+          "y": "outside"
+        },
+        {
+          "x": [
+            1,
+            2
+          ],
+          "y": "outside"
+        },
+        {
+          "x": [
+            0,
+            2
+          ],
+          "y": "outside"
+        },
+        {
+          "x": [
+            0,
+            0
+          ],
+          "y": "outside"
+        },
+        {
+          "x": [
+            -2,
+            1
+          ],
+          "y": "outside"
+        },
+        {
+          "x": [
+            2,
+            2
+          ],
+          "y": "outside"
+        },
+        {
+          "x": [
+            -1,
+            0
+          ],
+          "y": "outside"
+        }
+      ],
+      "policy": "disagreement",
+      "profile": "calibrated",
+      "seed": 1,
+      "source_observations": [
+        {
+          "source": "calibration",
+          "x": [
+            1,
+            0
+          ],
+          "y": "outside"
+        },
+        {
+          "source": "calibration",
+          "x": [
+            1,
+            2
+          ],
+          "y": "outside"
+        },
+        {
+          "source": "calibration",
+          "x": [
+            0,
+            2
+          ],
+          "y": "outside"
+        },
+        {
+          "source": "calibration",
+          "x": [
+            0,
+            0
+          ],
+          "y": "outside"
+        },
+        {
+          "source": "calibration",
+          "x": [
+            -2,
+            1
+          ],
+          "y": "outside"
+        },
+        {
+          "source": "calibration",
+          "x": [
+            2,
+            2
+          ],
+          "y": "outside"
+        },
+        {
+          "source": "calibration",
+          "x": [
+            -1,
+            0
+          ],
+          "y": "outside"
+        }
+      ],
+      "targets": [
+        {
+          "expected": "outside",
+          "x": [
+            2,
+            1
+          ],
+          "zero": null
+        },
+        {
+          "expected": "outside",
+          "x": [
+            1,
+            1
+          ],
+          "zero": null
+        },
+        {
+          "expected": "outside",
+          "x": [
+            -1,
+            3
+          ],
+          "zero": null
+        },
+        {
+          "expected": "outside",
+          "x": [
+            -1,
+            1
+          ],
+          "zero": null
+        },
+        {
+          "expected": "outside",
+          "x": [
+            -1,
+            2
+          ],
+          "zero": null
+        },
+        {
+          "expected": "outside",
+          "x": [
+            -2,
+            0
+          ],
+          "zero": null
+        }
+      ]
+    },
+    {
+      "declared_sources": {
+        "copy": {
+          "calibrated": false,
+          "group": "primary"
+        },
+        "primary": {
+          "calibrated": false,
+          "group": "primary"
+        }
+      },
+      "family": "arithmetic",
+      "mode": "wide",
+      "observations": [
+        {
+          "x": [
+            1,
+            0
+          ],
+          "y": 2
+        },
+        {
+          "x": [
+            1,
+            2
+          ],
+          "y": 4
+        },
+        {
+          "x": [
+            0,
+            2
+          ],
+          "y": 3
+        },
+        {
+          "x": [
+            -2,
+            3
+          ],
+          "y": 2
+        },
+        {
+          "x": [
+            -2,
+            3
+          ],
+          "y": 2
+        },
+        {
+          "x": [
+            2,
+            3
+          ],
+          "y": 6
+        },
+        {
+          "x": [
+            2,
+            3
+          ],
+          "y": 6
+        }
+      ],
+      "policy": "disagreement",
+      "profile": "duplicate",
+      "seed": 1,
+      "source_observations": [
+        {
+          "source": "copy",
+          "x": [
+            1,
+            0
+          ],
+          "y": 2
+        },
+        {
+          "source": "copy",
+          "x": [
+            1,
+            2
+          ],
+          "y": 4
+        },
+        {
+          "source": "copy",
+          "x": [
+            0,
+            2
+          ],
+          "y": 3
+        },
+        {
+          "source": "primary",
+          "x": [
+            -2,
+            3
+          ],
+          "y": 2
+        },
+        {
+          "source": "copy",
+          "x": [
+            -2,
+            3
+          ],
+          "y": 2
+        },
+        {
+          "source": "primary",
+          "x": [
+            2,
+            3
+          ],
+          "y": 6
+        },
+        {
+          "source": "copy",
+          "x": [
+            2,
+            3
+          ],
+          "y": 6
+        }
+      ],
+      "targets": [
+        {
+          "expected": 3,
+          "x": [
+            2,
+            1
+          ],
+          "zero": null
+        },
+        {
+          "expected": 2,
+          "x": [
+            1,
+            1
+          ],
+          "zero": null
+        },
+        {
+          "expected": 2,
+          "x": [
+            -1,
+            3
+          ],
+          "zero": null
+        },
+        {
+          "expected": 0,
+          "x": [
+            -1,
+            1
+          ],
+          "zero": null
+        },
+        {
+          "expected": 1,
+          "x": [
+            -1,
+            2
+          ],
+          "zero": null
+        },
+        {
+          "expected": -2,
+          "x": [
+            -2,
+            0
+          ],
+          "zero": null
+        }
+      ]
+    },
+    {
+      "declared_sources": {
+        "copy": {
+          "calibrated": true,
+          "group": "primary"
+        },
+        "primary": {
+          "calibrated": true,
+          "group": "primary"
+        }
+      },
+      "family": "arithmetic",
+      "mode": "wide",
+      "observations": [
+        {
+          "x": [
+            1,
+            0
+          ],
+          "y": 2
+        },
+        {
+          "x": [
+            1,
+            2
+          ],
+          "y": 4
+        },
+        {
+          "x": [
+            0,
+            2
+          ],
+          "y": 3
+        },
+        {
+          "x": [
+            0,
+            0
+          ],
+          "y": 1
+        },
+        {
+          "x": [
+            -2,
+            1
+          ],
+          "y": 0
+        },
+        {
+          "x": [
+            2,
+            2
+          ],
+          "y": 5
+        },
+        {
+          "x": [
+            -1,
+            0
+          ],
+          "y": 0
+        }
+      ],
+      "policy": "disagreement",
+      "profile": "misdeclared",
+      "seed": 1,
+      "source_observations": [
+        {
+          "source": "copy",
+          "x": [
+            1,
+            0
+          ],
+          "y": 2
+        },
+        {
+          "source": "copy",
+          "x": [
+            1,
+            2
+          ],
+          "y": 4
+        },
+        {
+          "source": "copy",
+          "x": [
+            0,
+            2
+          ],
+          "y": 3
+        },
+        {
+          "source": "primary",
+          "x": [
+            0,
+            0
+          ],
+          "y": 1
+        },
+        {
+          "source": "primary",
+          "x": [
+            -2,
+            1
+          ],
+          "y": 0
+        },
+        {
+          "source": "primary",
+          "x": [
+            2,
+            2
+          ],
+          "y": 5
+        },
+        {
+          "source": "primary",
+          "x": [
+            -1,
+            0
+          ],
+          "y": 0
+        }
+      ],
+      "targets": [
+        {
+          "expected": 3,
+          "x": [
+            2,
+            1
+          ],
+          "zero": null
+        },
+        {
+          "expected": 2,
+          "x": [
+            1,
+            1
+          ],
+          "zero": null
+        },
+        {
+          "expected": 2,
+          "x": [
+            -1,
+            3
+          ],
+          "zero": null
+        },
+        {
+          "expected": 0,
+          "x": [
+            -1,
+            1
+          ],
+          "zero": null
+        },
+        {
+          "expected": 1,
+          "x": [
+            -1,
+            2
+          ],
+          "zero": null
+        },
+        {
+          "expected": -2,
+          "x": [
+            -2,
+            0
+          ],
+          "zero": null
+        }
+      ]
+    },
+    {
+      "declared_sources": {
+        "calibration": {
+          "calibrated": true,
+          "group": "independent"
+        },
+        "primary": {
+          "calibrated": false,
+          "group": "primary"
+        }
+      },
+      "family": "distinct",
+      "mode": "wide",
+      "observations": [
+        {
+          "x": [
+            0,
+            1,
+            1
+          ],
+          "y": 2
+        },
+        {
+          "x": [
+            2,
+            1,
+            0
+          ],
+          "y": 3
+        },
+        {
+          "x": [
+            1,
+            0,
+            0
+          ],
+          "y": 2
+        },
+        {
+          "x": [
+            1,
+            2,
+            2
+          ],
+          "y": 2
+        },
+        {
+          "x": [
+            2,
+            2,
+            2
+          ],
+          "y": 1
+        },
+        {
+          "x": [
+            2,
+            0,
+            1
+          ],
+          "y": 3
+        },
+        {
+          "x": [
+            0,
+            1,
+            2
+          ],
+          "y": 3
+        }
+      ],
+      "policy": "disagreement",
+      "profile": "calibrated",
+      "seed": 1,
+      "source_observations": [
+        {
+          "source": "calibration",
+          "x": [
+            0,
+            1,
+            1
+          ],
+          "y": 2
+        },
+        {
+          "source": "calibration",
+          "x": [
+            2,
+            1,
+            0
+          ],
+          "y": 3
+        },
+        {
+          "source": "calibration",
+          "x": [
+            1,
+            0,
+            0
+          ],
+          "y": 2
+        },
+        {
+          "source": "calibration",
+          "x": [
+            1,
+            2,
+            2
+          ],
+          "y": 2
+        },
+        {
+          "source": "calibration",
+          "x": [
+            2,
+            2,
+            2
+          ],
+          "y": 1
+        },
+        {
+          "source": "calibration",
+          "x": [
+            2,
+            0,
+            1
+          ],
+          "y": 3
+        },
+        {
+          "source": "calibration",
+          "x": [
+            0,
+            1,
+            2
+          ],
+          "y": 3
+        }
+      ],
+      "targets": [
+        {
+          "expected": 2,
+          "x": [
+            0,
+            0,
+            2
+          ],
+          "zero": 2
+        },
+        {
+          "expected": 1,
+          "x": [
+            0,
+            0,
+            0
+          ],
+          "zero": 1
+        },
+        {
+          "expected": 2,
+          "x": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "zero": 2
+        },
+        {
+          "expected": 3,
+          "x": [
+            1,
+            0,
+            2
+          ],
+          "zero": 3
+        },
+        {
+          "expected": 2,
+          "x": [
+            2,
+            2,
+            1
+          ],
+          "zero": 2
+        },
+        {
+          "expected": 2,
+          "x": [
+            2,
+            1,
+            2
+          ],
+          "zero": 2
+        }
+      ]
+    },
+    {
+      "declared_sources": {
+        "calibration": {
+          "calibrated": true,
+          "group": "independent"
+        },
+        "primary": {
+          "calibrated": false,
+          "group": "primary"
+        }
+      },
+      "family": "distinct",
+      "mode": "wide",
+      "observations": [
+        {
+          "x": [
+            1,
+            0,
+            0
+          ],
+          "y": 2
+        },
+        {
+          "x": [
+            0,
+            0,
+            0
+          ],
+          "y": 1
+        },
+        {
+          "x": [
+            1,
+            2,
+            0
+          ],
+          "y": 3
+        },
+        {
+          "x": [
+            1,
+            2,
+            2
+          ],
+          "y": 3
+        },
+        {
+          "x": [
+            2,
+            2,
+            1
+          ],
+          "y": 2
+        },
+        {
+          "x": [
+            1,
+            2,
+            0
+          ],
+          "y": 4
+        },
+        {
+          "x": [
+            2,
+            1,
+            2
+          ],
+          "y": 3
+        }
+      ],
+      "policy": "random",
+      "profile": "calibrated",
+      "seed": 0,
+      "source_observations": [
+        {
+          "source": "calibration",
+          "x": [
+            1,
+            0,
+            0
+          ],
+          "y": 2
+        },
+        {
+          "source": "calibration",
+          "x": [
+            0,
+            0,
+            0
+          ],
+          "y": 1
+        },
+        {
+          "source": "calibration",
+          "x": [
+            1,
+            2,
+            0
+          ],
+          "y": 3
+        },
+        {
+          "source": "primary",
+          "x": [
+            1,
+            2,
+            2
+          ],
+          "y": 3
+        },
+        {
+          "source": "calibration",
+          "x": [
+            2,
+            2,
+            1
+          ],
+          "y": 2
+        },
+        {
+          "source": "primary",
+          "x": [
+            1,
+            2,
+            0
+          ],
+          "y": 4
+        },
+        {
+          "source": "primary",
+          "x": [
+            2,
+            1,
+            2
+          ],
+          "y": 3
+        }
+      ],
+      "targets": [
+        {
+          "expected": 2,
+          "x": [
+            2,
+            1,
+            1
+          ],
+          "zero": 2
+        },
+        {
+          "expected": 2,
+          "x": [
+            0,
+            1,
+            1
+          ],
+          "zero": 2
+        },
+        {
+          "expected": 2,
+          "x": [
+            2,
+            0,
+            2
+          ],
+          "zero": 2
+        },
+        {
+          "expected": 3,
+          "x": [
+            2,
+            1,
+            0
+          ],
+          "zero": 3
+        },
+        {
+          "expected": 2,
+          "x": [
+            0,
+            1
+          ],
+          "zero": 2
+        },
+        {
+          "expected": 2,
+          "x": [
+            0,
+            2,
+            0
+          ],
+          "zero": 2
+        }
+      ]
+    },
+    {
+      "declared_sources": {
+        "calibration": {
+          "calibrated": true,
+          "group": "independent"
+        },
+        "primary": {
+          "calibrated": false,
+          "group": "primary"
+        }
+      },
+      "family": "distinct",
+      "mode": "wide",
+      "observations": [
+        {
+          "x": [
+            1,
+            0,
+            0
+          ],
+          "y": 2
+        },
+        {
+          "x": [
+            0,
+            0,
+            0
+          ],
+          "y": 1
+        },
+        {
+          "x": [
+            1,
+            2,
+            0
+          ],
+          "y": 3
+        },
+        {
+          "x": [
+            0,
+            2,
+            2
+          ],
+          "y": 2
+        },
+        {
+          "x": [
+            2,
+            2,
+            1
+          ],
+          "y": 2
+        },
+        {
+          "x": [
+            0,
+            1,
+            2
+          ],
+          "y": 3
+        },
+        {
+          "x": [
+            0,
+            0,
+            2
+          ],
+          "y": 2
+        }
+      ],
+      "policy": "disagreement",
+      "profile": "calibrated",
+      "seed": 0,
+      "source_observations": [
+        {
+          "source": "calibration",
+          "x": [
+            1,
+            0,
+            0
+          ],
+          "y": 2
+        },
+        {
+          "source": "calibration",
+          "x": [
+            0,
+            0,
+            0
+          ],
+          "y": 1
+        },
+        {
+          "source": "calibration",
+          "x": [
+            1,
+            2,
+            0
+          ],
+          "y": 3
+        },
+        {
+          "source": "calibration",
+          "x": [
+            0,
+            2,
+            2
+          ],
+          "y": 2
+        },
+        {
+          "source": "calibration",
+          "x": [
+            2,
+            2,
+            1
+          ],
+          "y": 2
+        },
+        {
+          "source": "calibration",
+          "x": [
+            0,
+            1,
+            2
+          ],
+          "y": 3
+        },
+        {
+          "source": "calibration",
+          "x": [
+            0,
+            0,
+            2
+          ],
+          "y": 2
+        }
+      ],
+      "targets": [
+        {
+          "expected": 2,
+          "x": [
+            2,
+            1,
+            1
+          ],
+          "zero": 2
+        },
+        {
+          "expected": 2,
+          "x": [
+            0,
+            1,
+            1
+          ],
+          "zero": 2
+        },
+        {
+          "expected": 2,
+          "x": [
+            2,
+            0,
+            2
+          ],
+          "zero": 2
+        },
+        {
+          "expected": 3,
+          "x": [
+            2,
+            1,
+            0
+          ],
+          "zero": 3
+        },
+        {
+          "expected": 2,
+          "x": [
+            0,
+            1
+          ],
+          "zero": 2
+        },
+        {
+          "expected": 2,
+          "x": [
+            0,
+            2,
+            0
+          ],
+          "zero": 2
+        }
+      ]
+    },
+    {
+      "declared_sources": {
+        "calibration": {
+          "calibrated": true,
+          "group": "independent"
+        },
+        "primary": {
+          "calibrated": false,
+          "group": "primary"
+        }
+      },
+      "family": "distinct",
+      "mode": "wide",
+      "observations": [
+        {
+          "x": [
+            1,
+            0,
+            0
+          ],
+          "y": 2
+        },
+        {
+          "x": [
+            0,
+            0,
+            0
+          ],
+          "y": 1
+        },
+        {
+          "x": [
+            1,
+            2,
+            0
+          ],
+          "y": 3
+        },
+        {
+          "x": [
+            0,
+            2,
+            2
+          ],
+          "y": 2
+        },
+        {
+          "x": [
+            2,
+            2,
+            1
+          ],
+          "y": 2
+        },
+        {
+          "x": [
+            0,
+            1,
+            2
+          ],
+          "y": 3
+        },
+        {
+          "x": [
+            0,
+            0,
+            2
+          ],
+          "y": 2
+        }
+      ],
+      "policy": "disagreement",
+      "profile": "calibrated",
+      "seed": 0,
+      "source_observations": [
+        {
+          "source": "calibration",
+          "x": [
+            1,
+            0,
+            0
+          ],
+          "y": 2
+        },
+        {
+          "source": "calibration",
+          "x": [
+            0,
+            0,
+            0
+          ],
+          "y": 1
+        },
+        {
+          "source": "calibration",
+          "x": [
+            1,
+            2,
+            0
+          ],
+          "y": 3
+        },
+        {
+          "source": "calibration",
+          "x": [
+            0,
+            2,
+            2
+          ],
+          "y": 2
+        },
+        {
+          "source": "calibration",
+          "x": [
+            2,
+            2,
+            1
+          ],
+          "y": 2
+        },
+        {
+          "source": "calibration",
+          "x": [
+            0,
+            1,
+            2
+          ],
+          "y": 3
+        },
+        {
+          "source": "calibration",
+          "x": [
+            0,
+            0,
+            2
+          ],
+          "y": 2
+        }
+      ],
+      "targets": [
+        {
+          "expected": 2,
+          "x": [
+            2,
+            1,
+            1
+          ],
+          "zero": 2
+        },
+        {
+          "expected": 2,
+          "x": [
+            0,
+            1,
+            1
+          ],
+          "zero": 2
+        },
+        {
+          "expected": 2,
+          "x": [
+            2,
+            0,
+            2
+          ],
+          "zero": 2
+        },
+        {
+          "expected": 3,
+          "x": [
+            2,
+            1,
+            0
+          ],
+          "zero": 3
+        },
+        {
+          "expected": 2,
+          "x": [
+            0,
+            1
+          ],
+          "zero": 2
+        },
+        {
+          "expected": 2,
+          "x": [
+            0,
+            2,
+            0
+          ],
+          "zero": 2
+        }
+      ]
+    },
+    {
+      "declared_sources": {
+        "calibration": {
+          "calibrated": true,
+          "group": "independent"
+        },
+        "primary": {
+          "calibrated": false,
+          "group": "primary"
+        }
+      },
+      "family": "distinct",
+      "mode": "wide",
+      "observations": [
+        {
+          "x": [
+            1,
+            2,
+            0
+          ],
+          "y": 3
+        },
+        {
+          "x": [
+            0,
+            1,
+            0,
+            2
+          ],
+          "y": 3
+        },
+        {
+          "x": [
+            0,
+            2,
+            0
+          ],
+          "y": 2
+        },
+        {
+          "x": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "y": 3
+        },
+        {
+          "x": [
+            1,
+            1
+          ],
+          "y": 1
+        },
+        {
+          "x": [
+            0,
+            0,
+            2
+          ],
+          "y": 3
+        },
+        {
+          "x": [
+            0,
+            2,
+            1
+          ],
+          "y": 4
+        }
+      ],
+      "policy": "random",
+      "profile": "calibrated",
+      "seed": 1,
+      "source_observations": [
+        {
+          "source": "calibration",
+          "x": [
+            1,
+            2,
+            0
+          ],
+          "y": 3
+        },
+        {
+          "source": "calibration",
+          "x": [
+            0,
+            1,
+            0,
+            2
+          ],
+          "y": 3
+        },
+        {
+          "source": "calibration",
+          "x": [
+            0,
+            2,
+            0
+          ],
+          "y": 2
+        },
+        {
+          "source": "primary",
+          "x": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "y": 3
+        },
+        {
+          "source": "calibration",
+          "x": [
+            1,
+            1
+          ],
+          "y": 1
+        },
+        {
+          "source": "primary",
+          "x": [
+            0,
+            0,
+            2
+          ],
+          "y": 3
+        },
+        {
+          "source": "primary",
+          "x": [
+            0,
+            2,
+            1
+          ],
+          "y": 4
+        }
+      ],
+      "targets": [
+        {
+          "expected": 2,
+          "x": [
+            2,
+            0,
+            2
+          ],
+          "zero": 2
+        },
+        {
+          "expected": 3,
+          "x": [
+            2,
+            0,
+            1
+          ],
+          "zero": 3
+        },
+        {
+          "expected": 2,
+          "x": [
+            0,
+            1,
+            1
+          ],
+          "zero": 2
+        },
+        {
+          "expected": 2,
+          "x": [
+            1,
+            1,
+            2
+          ],
+          "zero": 2
+        },
+        {
+          "expected": 1,
+          "x": [
+            1,
+            1,
+            1
+          ],
+          "zero": 1
+        },
+        {
+          "expected": 1,
+          "x": [
+            0,
+            0,
+            0
+          ],
+          "zero": 1
+        }
+      ]
+    },
+    {
+      "declared_sources": {
+        "calibration": {
+          "calibrated": true,
+          "group": "independent"
+        },
+        "primary": {
+          "calibrated": false,
+          "group": "primary"
+        }
+      },
+      "family": "distinct",
+      "mode": "wide",
+      "observations": [
+        {
+          "x": [
+            1,
+            2,
+            0
+          ],
+          "y": 3
+        },
+        {
+          "x": [
+            0,
+            1,
+            0,
+            2
+          ],
+          "y": 3
+        },
+        {
+          "x": [
+            0,
+            2,
+            0
+          ],
+          "y": 2
+        },
+        {
+          "x": [
+            2,
+            2,
+            2,
+            2
+          ],
+          "y": 1
+        },
+        {
+          "x": [
+            0,
+            0,
+            2
+          ],
+          "y": 2
+        },
+        {
+          "x": [
+            1,
+            0,
+            1
+          ],
+          "y": 2
+        },
+        {
+          "x": [
+            2,
+            1,
+            0
+          ],
+          "y": 3
+        }
+      ],
+      "policy": "disagreement",
+      "profile": "calibrated",
+      "seed": 1,
+      "source_observations": [
+        {
+          "source": "calibration",
+          "x": [
+            1,
+            2,
+            0
+          ],
+          "y": 3
+        },
+        {
+          "source": "calibration",
+          "x": [
+            0,
+            1,
+            0,
+            2
+          ],
+          "y": 3
+        },
+        {
+          "source": "calibration",
+          "x": [
+            0,
+            2,
+            0
+          ],
+          "y": 2
+        },
+        {
+          "source": "calibration",
+          "x": [
+            2,
+            2,
+            2,
+            2
+          ],
+          "y": 1
+        },
+        {
+          "source": "calibration",
+          "x": [
+            0,
+            0,
+            2
+          ],
+          "y": 2
+        },
+        {
+          "source": "calibration",
+          "x": [
+            1,
+            0,
+            1
+          ],
+          "y": 2
+        },
+        {
+          "source": "calibration",
+          "x": [
+            2,
+            1,
+            0
+          ],
+          "y": 3
+        }
+      ],
+      "targets": [
+        {
+          "expected": 2,
+          "x": [
+            2,
+            0,
+            2
+          ],
+          "zero": 2
+        },
+        {
+          "expected": 3,
+          "x": [
+            2,
+            0,
+            1
+          ],
+          "zero": 3
+        },
+        {
+          "expected": 2,
+          "x": [
+            0,
+            1,
+            1
+          ],
+          "zero": 2
+        },
+        {
+          "expected": 2,
+          "x": [
+            1,
+            1,
+            2
+          ],
+          "zero": 2
+        },
+        {
+          "expected": 1,
+          "x": [
+            1,
+            1,
+            1
+          ],
+          "zero": 1
+        },
+        {
+          "expected": 1,
+          "x": [
+            0,
+            0,
+            0
+          ],
+          "zero": 1
+        }
+      ]
+    },
+    {
+      "declared_sources": {
+        "calibration": {
+          "calibrated": true,
+          "group": "independent"
+        },
+        "primary": {
+          "calibrated": false,
+          "group": "primary"
+        }
+      },
+      "family": "distinct",
+      "mode": "wide",
+      "observations": [
+        {
+          "x": [
+            1,
+            2,
+            0
+          ],
+          "y": 3
+        },
+        {
+          "x": [
+            0,
+            1,
+            0,
+            2
+          ],
+          "y": 3
+        },
+        {
+          "x": [
+            0,
+            2,
+            0
+          ],
+          "y": 2
+        },
+        {
+          "x": [
+            2,
+            2,
+            2,
+            2
+          ],
+          "y": 1
+        },
+        {
+          "x": [
+            0,
+            0,
+            2
+          ],
+          "y": 2
+        },
+        {
+          "x": [
+            1,
+            0,
+            1
+          ],
+          "y": 2
+        },
+        {
+          "x": [
+            2,
+            1,
+            0
+          ],
+          "y": 3
+        }
+      ],
+      "policy": "disagreement",
+      "profile": "calibrated",
+      "seed": 1,
+      "source_observations": [
+        {
+          "source": "calibration",
+          "x": [
+            1,
+            2,
+            0
+          ],
+          "y": 3
+        },
+        {
+          "source": "calibration",
+          "x": [
+            0,
+            1,
+            0,
+            2
+          ],
+          "y": 3
+        },
+        {
+          "source": "calibration",
+          "x": [
+            0,
+            2,
+            0
+          ],
+          "y": 2
+        },
+        {
+          "source": "calibration",
+          "x": [
+            2,
+            2,
+            2,
+            2
+          ],
+          "y": 1
+        },
+        {
+          "source": "calibration",
+          "x": [
+            0,
+            0,
+            2
+          ],
+          "y": 2
+        },
+        {
+          "source": "calibration",
+          "x": [
+            1,
+            0,
+            1
+          ],
+          "y": 2
+        },
+        {
+          "source": "calibration",
+          "x": [
+            2,
+            1,
+            0
+          ],
+          "y": 3
+        }
+      ],
+      "targets": [
+        {
+          "expected": 2,
+          "x": [
+            2,
+            0,
+            2
+          ],
+          "zero": 2
+        },
+        {
+          "expected": 3,
+          "x": [
+            2,
+            0,
+            1
+          ],
+          "zero": 3
+        },
+        {
+          "expected": 2,
+          "x": [
+            0,
+            1,
+            1
+          ],
+          "zero": 2
+        },
+        {
+          "expected": 2,
+          "x": [
+            1,
+            1,
+            2
+          ],
+          "zero": 2
+        },
+        {
+          "expected": 1,
+          "x": [
+            1,
+            1,
+            1
+          ],
+          "zero": 1
+        },
+        {
+          "expected": 1,
+          "x": [
+            0,
+            0,
+            0
+          ],
+          "zero": 1
+        }
+      ]
+    }
+  ],
+  "scope": "Neutral observations and evaluator labels from independently obtained Zero v9 campaign. No Zero code, program witnesses, weights, policies or runtime dependency. Original policy arms repeat some targets.",
+  "source_policy_note": "Original host-declared calibration and grouping transcribed from the supplied evaluator protocol. The learner receives source declarations and receipt source IDs, but never the profile/family names or evaluator labels.",
+  "source_sha256": "e9e97b8c5bcf700dd3611e650d3fc72c66b67294237d50efeba9f1740e18ea1c"
+}

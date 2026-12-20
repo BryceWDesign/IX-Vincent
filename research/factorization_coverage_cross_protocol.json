@@ -1,0 +1,8 @@
+{
+ "protocol":"vincent-session10-cross-slot-coverage-confirmation-20261217",
+ "status":"Fresh confirmation declared after the first coverage follow-up: test hidden conjunctions spanning both unknown local factors (the earlier within-slot pair condition could already be represented by a local factor). Preserve first follow-up outcomes.",
+ "seeds":[10601,10602,10603,10604,10605,10606,10607,10608,10609,10610,10611,10612],
+ "profiles":["cross_slot_pair","cross_slot_triple"],
+ "train":32,"audit":16,"queries":16,"coverage_order":3,
+ "design":"Relative to independently shuffled evaluator channels, change the XOR law only on both selectors being one, or both selectors and a selected data port being one. No changed-condition rows enter development/audit. Same exact three-order projection gate, no tuning to query labels."
+}

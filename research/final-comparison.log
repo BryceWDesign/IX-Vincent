@@ -1,0 +1,126 @@
+{
+  "numeric": {
+    "vincent_full": {
+      "correct": 137,
+      "withheld": 95,
+      "wrong": 8
+    },
+    "vincent_preferred": {
+      "correct": 192,
+      "withheld": 35,
+      "wrong": 13
+    },
+    "zero_full": {
+      "withheld": 232,
+      "correct": 4,
+      "wrong": 4
+    },
+    "zero_preferred": {
+      "withheld": 232,
+      "correct": 4,
+      "wrong": 4
+    }
+  },
+  "binary": {
+    "vincent_full_prior": {
+      "withheld": 355,
+      "correct": 27,
+      "wrong": 2
+    },
+    "vincent_full_audited": {
+      "withheld": 384
+    },
+    "zero_tree_prior": {
+      "correct": 198,
+      "wrong": 186
+    },
+    "zero_tree_audited": {
+      "correct": 55,
+      "withheld": 300,
+      "wrong": 29
+    },
+    "zero_table_prior": {
+      "correct": 144,
+      "withheld": 142,
+      "wrong": 98
+    },
+    "zero_table_audited": {
+      "correct": 46,
+      "withheld": 318,
+      "wrong": 20
+    }
+  },
+  "raw_pair": {
+    "vincent_full_prior": {
+      "withheld": 256
+    },
+    "vincent_full_audited": {
+      "withheld": 256
+    },
+    "vincent_preferred_prior": {
+      "withheld": 256
+    },
+    "vincent_preferred_audited": {
+      "withheld": 256
+    },
+    "zero_tree_prior": {
+      "wrong": 109,
+      "correct": 147
+    },
+    "zero_tree_audited": {
+      "withheld": 256
+    },
+    "zero_table_prior": {
+      "withheld": 256
+    },
+    "zero_table_audited": {
+      "withheld": 256
+    }
+  },
+  "capability:1": {
+    "vincent_full": {
+      "correct": 160
+    },
+    "vincent_preferred": {
+      "correct": 160
+    },
+    "zero_audited": {
+      "withheld": 160
+    }
+  },
+  "capability:2": {
+    "vincent_full": {
+      "correct": 160
+    },
+    "vincent_preferred": {
+      "correct": 160
+    },
+    "zero_audited": {
+      "withheld": 160
+    }
+  },
+  "capability:3": {
+    "vincent_full": {
+      "correct": 160
+    },
+    "vincent_preferred": {
+      "correct": 160
+    },
+    "zero_audited": {
+      "withheld": 144,
+      "correct": 16
+    }
+  },
+  "capability:4": {
+    "vincent_full": {
+      "correct": 64
+    },
+    "vincent_preferred": {
+      "correct": 64
+    },
+    "zero_audited": {
+      "withheld": 64
+    }
+  }
+}
+External runner errors: []

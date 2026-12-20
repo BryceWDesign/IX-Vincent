@@ -1,0 +1,15 @@
+{
+ "protocol":"vincent-session7-hidden-history-20261217",
+ "development_seeds":[1701,1702,1703,1704,1705,1706],
+ "validation_seeds":[2701,2702,2703,2704,2705,2706,2707,2708],
+ "families":["toggle","latch","cycle","gate","random_two","random_three"],
+ "train_traces":6,
+ "pool_traces":10,
+ "query_traces":8,
+ "trace_length":7,
+ "extra_traces":3,
+ "max_states":4,
+ "search_limit":60000,
+ "scoring":"Whole response-sequence exact match from a declared reset. Learner receives only action symbols and observed response sequences, never state IDs or transition table. Compare minimal-state consensus, stateless k=1 control, targeted inquiry vs random equal trace count. Unknown transitions and exhausted search withhold; no extrapolation guarantee from minimum state count.",
+ "negative":"No-reset contradiction, novel action, state count beyond bound. Evaluate raw predictions and retain failure. Authored families and generated controls; not independent AGI benchmark."
+}
